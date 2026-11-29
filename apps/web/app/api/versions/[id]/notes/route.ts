@@ -1,5 +1,5 @@
 import { handle } from "@/lib/http";
-import { addGenerationNote } from "@/lib/service";
+import { addGenerationNote } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
 export const POST = async (req: Request, { params }: { params: Promise<{ id: string }> }) => {

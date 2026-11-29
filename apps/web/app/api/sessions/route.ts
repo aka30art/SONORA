@@ -1,5 +1,5 @@
 import { handle } from "@/lib/http";
-import { startSession } from "@/lib/service";
+import { startSession } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
 /** NEW BEAT */

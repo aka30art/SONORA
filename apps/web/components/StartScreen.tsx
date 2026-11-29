@@ -2,6 +2,8 @@
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { parseInput } from "@sonora/reference-analysis";
+import { client, errorMessage } from "@/lib/client";
+import { studioHref } from "@/lib/routes";
 
 /** NEW BEAT: one input. Mode is resolved from it; the user can switch before Q1. */
 export function StartScreen() {
@@ -16,11 +18,13 @@ export function StartScreen() {
 
   async function start(blank = false) {
     setBusy(true); setError(null);
-    const res = await fetch("/api/sessions", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(blank ? { text: "", mode: "blank_canvas" } : { text, mode: override }) });
-    const data = await res.json();
-    setBusy(false);
-    if (!res.ok) return setError(data.error ?? "Could not start the session.");
-    router.push(`/studio/${data.session.id}`);
+    try {
+      const view = await client.startSession(blank ? { text: "", mode: "blank_canvas" } : { text, mode: override });
+      router.push(studioHref(view.session.id));
+    } catch (e) {
+      setError(errorMessage(e));
+      setBusy(false);
+    }
   }
 
   return (
