@@ -17,6 +17,12 @@ const fams = (id: string) => findCatalogueOption(id)?.option.families ?? [];
 const SEEDS = Array.from({ length: 25 }, (_, i) => 1000 + i * 7919);
 
 describe("RANDOMISER", () => {
+  it("a genre word that is also a case-sensitive name (\"future house\") survives at the start of the prompt", () => {
+    const r = roll("surprise", 5);
+    expect(ids(r.session.state, "subgenre")).toEqual(["sg-future-house"]);
+    expect(r.delivery!.C.text.startsWith("Original future house instrumental composition")).toBe(true);
+  });
+
   it("is deterministic: same mode + seed → same blueprint and prompt", () => {
     for (const mode of ["perfect", "surprise", "chaos"] as const) {
       expect(roll(mode, 42).delivery!.C.text).toBe(roll(mode, 42).delivery!.C.text);
