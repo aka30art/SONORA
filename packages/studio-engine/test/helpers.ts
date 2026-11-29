@@ -1,3 +1,4 @@
+import { conflictsWithin } from "@sonora/question-engine";
 import { dispatch, newSession, type Command, type Env, type StudioSession } from "../src";
 
 export function testEnv(): Env {
@@ -23,7 +24,7 @@ export function answer(session: StudioSession, env: Env, pick: number | string[]
   const meaningful = q.options.filter((o) => o.kind === "option");
   const max = q.selection.kind === "single" ? 1 : q.selection.max;
   const ids = typeof pick === "number"
-    ? meaningful.slice(0, Math.min(pick, max)).map((o) => o.id)
+    ? meaningful.reduce<string[]>((acc, o) => (acc.length < Math.min(pick, max) && conflictsWithin([...acc, o.id]).length === 0 ? [...acc, o.id] : acc), [])
     : pick.map((p) => (q.options.find((o) => o.id === p || o.label === p) ?? (() => { throw new Error(`no option ${p} in ${q.category}`); })()).id);
   let s = dispatch(session, { type: "SELECT", questionId: q.id, optionIds: ids }, env).session;
   s = dispatch(s, { type: "CONFIRM" }, env).session;

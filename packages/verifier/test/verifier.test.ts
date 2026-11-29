@@ -92,3 +92,11 @@ describe("prompt-language QC", () => {
     expect(promptLanguageQc(PLAN_PROMPT).filter((i) => i.severity === "error")).toEqual([]);
   });
 });
+
+describe("name filter debris", () => {
+  it("removes connectives left around removed names", () => {
+    const names = [{ name: "Travis Scott" }, { name: "MY EYES" }, { name: "Joji" }];
+    expect(filterNames("like Travis Scott on MY EYES", names).text).toBe("");
+    expect(filterNames("pads from Travis Scott and Joji, with tape hiss", names).text).toBe("pads, with tape hiss");
+  });
+});

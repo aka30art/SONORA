@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { CATEGORY_IDS, MANUAL_OPTION_LABEL, MAX_QUESTIONS, RuleViolation, applyEvent, replay } from "@sonora/blueprint";
-import { CATALOGUE, buildQuestion } from "@sonora/question-engine";
+import { CATALOGUE, buildQuestion, conflictsWithin } from "@sonora/question-engine";
 import { canCopy, containsSettingsLanguage, findNames, verifyStylePrompt } from "@sonora/verifier";
 import { INSTRUMENTAL_CLAUSE, compileSunoPrompt } from "@sonora/prompt-compiler";
 import { STUDIO_COMMANDS, SYMPTOMS, dispatch, namesFor, type StudioSession } from "../src";
@@ -273,7 +273,7 @@ describe("compiler guarantees", () => {
     while (s.state.openQuestion && guard++ < 20) {
       const q = s.state.openQuestion;
       const max = q.selection.kind === "single" ? 1 : q.selection.max;
-      const ids = q.category === "finalDirection" ? ["f-instrumental-only", "f-no-samples"] : q.options.filter((o) => o.kind === "option").slice(0, max).map((o) => o.id);
+      const ids = q.category === "finalDirection" ? ["f-instrumental-only", "f-no-samples"] : q.options.filter((o) => o.kind === "option").reduce<string[]>((acc, o) => (acc.length < max && conflictsWithin([...acc, o.id]).length === 0 ? [...acc, o.id] : acc), []);
       s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ids }, env).session;
       s = dispatch(s, { type: "MANUAL", category: q.category, questionId: q.id, text: long, mode: "supplement" }, env).session;
       s = dispatch(s, { type: "CONFIRM" }, env).session;
@@ -324,6 +324,15 @@ describe("commands", () => {
     const { s } = walk(start("Future — Mask Off", env).session, env);
     const s2 = dispatch(s, { type: "ACCEPT_RECOMMENDATIONS", categories: "all" }, env).session;
     expect(replay(s2.events)).toEqual(s2.state);
+  });
+  it("refuses contradictory selections within one question", () => {
+    const env = testEnv();
+    let s = start("", env).session;
+    s = dispatch(s, { type: "DIRECT", text: "dark melodic trap" }, env).session;
+    s = dispatch(s, { type: "CONFIRM_MAPPING" }, env).session;
+    while (s.state.openQuestion && s.state.openQuestion.category !== "bass") s = dispatch(s, { type: "SKIP" }, env).session;
+    expect(s.state.openQuestion?.category).toBe("bass");
+    expect(() => dispatch(s, { type: "SELECT", questionId: s.state.openQuestion!.id, optionIds: ["b-long-808", "b-short-808"] }, env)).toThrow(/contradiction/);
   });
   it("rule violations are thrown, never silently applied", () => {
     const env = testEnv();

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "@sonora/ui/theme.css";
+
+@source "../components";
+@source "../app";
+
+:root { color-scheme: dark; }
+html, body { background: var(--color-obsidian); color: var(--color-bone); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in srgb, var(--color-cyan) 30%, transparent); }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-steel); }
+.panel { background: var(--color-graphite); border: 1px solid var(--color-graphite-raised); border-radius: 10px; }
+.btn { display: inline-flex; align-items: center; gap: .4rem; border-radius: 8px; padding: .5rem .9rem; font-size: .85rem; border: 1px solid var(--color-graphite-raised); background: var(--color-graphite-raised); color: var(--color-bone); transition: border-color .15s, opacity .15s; }
+.btn:hover:not(:disabled) { border-color: var(--color-steel); }
+.btn:disabled { opacity: .35; cursor: not-allowed; }
+.btn-primary { background: var(--color-bone); color: var(--color-obsidian); border-color: var(--color-bone); font-weight: 600; }
+.btn-ghost { background: transparent; }
+.input { width: 100%; background: var(--color-obsidian); border: 1px solid var(--color-graphite-raised); border-radius: 8px; padding: .6rem .75rem; color: var(--color-bone); font-size: .9rem; }
+.input:focus { outline: none; border-color: var(--color-steel); }
+/* State styles: cyan ONLY for live / confirmed / locked. */
+.is-locked { border-color: var(--color-cyan) !important; }
+.text-locked { color: var(--color-cyan); }
+.is-recommended { border: 1px dashed var(--color-steel) !important; }
+.is-pending { border-color: var(--color-bone) !important; box-shadow: inset 0 0 0 1px var(--color-bone); }
