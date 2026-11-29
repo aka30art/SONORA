@@ -1,6 +1,7 @@
 "use client";
 import type { Project, PromptVersion } from "@sonora/blueprint";
 import { BrowserRepository } from "./browser-store";
+import { createAuth, type Auth } from "./auth";
 import { createService, type ClientCommand, type SessionView, type StudioService } from "./service";
 
 /**
@@ -22,6 +23,8 @@ export interface SonoraClient {
   listProjects(): Promise<ProjectSummary[]>;
   projectDetail(id: string): Promise<ProjectDetail | null>;
   updateProject(id: string, patch: Partial<Pick<Project, "name" | "tags" | "status" | "notes">>): Promise<Project | null>;
+  /** Deletes the project with its sessions and versions; null if it was not found. */
+  deleteProject(id: string): Promise<{ deleted: string } | null>;
   startSession(input: StartInput): Promise<SessionView>;
   getSessionView(id: string): Promise<SessionView | null>;
   runCommand(sessionId: string, cmd: ClientCommand): Promise<SessionView>;
@@ -48,6 +51,7 @@ export const httpClient: SonoraClient = {
   listProjects: async () => (await http<ProjectSummary[]>("/api/projects")) ?? [],
   projectDetail: (id) => http(`/api/projects/${encodeURIComponent(id)}`),
   updateProject: (id, patch) => http(`/api/projects/${encodeURIComponent(id)}`, { method: "PATCH", body: patch }),
+  deleteProject: (id) => http(`/api/projects/${encodeURIComponent(id)}`, { method: "DELETE" }),
   startSession: async (input) => must(await http<SessionView>("/api/sessions", { method: "POST", body: input }), "Project"),
   getSessionView: (id) => http(`/api/sessions/${encodeURIComponent(id)}`),
   runCommand: async (id, cmd) => must(await http<SessionView>(`/api/sessions/${encodeURIComponent(id)}/commands`, { method: "POST", body: cmd }), "Session"),
@@ -57,11 +61,18 @@ export const httpClient: SonoraClient = {
 
 let local: StudioService | null = null;
 let localRepo: BrowserRepository | null = null;
+let localAuth: Auth | null = null;
+function repo(): BrowserRepository {
+  if (!localRepo) localRepo = new BrowserRepository(window.localStorage);
+  return localRepo;
+}
+/** Browser accounts (static build only). Projects are scoped to the account signed in on this browser. */
+export function browserAuth(): Auth {
+  if (!localAuth) localAuth = createAuth({ repo: repo(), storage: window.localStorage });
+  return localAuth;
+}
 function localService(): StudioService {
-  if (!local) {
-    localRepo = new BrowserRepository(window.localStorage);
-    local = createService(() => localRepo!);
-  }
+  if (!local) local = createService(repo, { owner: () => browserAuth().signedInId() });
   return local;
 }
 
@@ -69,6 +80,7 @@ export const browserClient: SonoraClient = {
   listProjects: () => localService().listProjects(),
   projectDetail: (id) => localService().projectDetail(id),
   updateProject: (id, patch) => localService().updateProject(id, patch),
+  deleteProject: (id) => localService().deleteProject(id),
   startSession: (input) => localService().startSession(input),
   getSessionView: (id) => localService().getSessionView(id),
   runCommand: (id, cmd) => localService().runCommand(id, cmd),

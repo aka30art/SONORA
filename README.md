@@ -21,6 +21,8 @@ Start from a blank canvas or from artist/song references (Reference-Led: song be
 - The public site is a **static build**: the same rule engine and 1,000-character verifier run in your browser. No server, no AI key, no login.
 - **Projects, sessions and prompt versions are saved in your browser on that device** (localStorage). They are not synced, and clearing site data removes them. Another browser or device starts empty.
 - It still does not connect to SUNO: copy the prompt into your own SUNO account.
+- **Accounts (Pages version only).** The first visit in a browser shows a one-time setup that creates the admin account. After that, the studio needs a sign-in, and each account sees only its own projects. The admin opens **Administration** (`/SONORA/admin/`) to add, rename, re-password or remove users. Removing a user also deletes that user's projects. Projects saved before accounts existed are given to the admin. Projects can be deleted from the project list or the project page.
+- Accounts live in this browser only, next to the projects. Passwords are kept only as a salted PBKDF2-SHA-256 hash. The public Pages URL is not locked by a server: anyone can open it in another browser and set up their own accounts there, and a page-side check can be bypassed. The local server build (`pnpm dev` / `pnpm start`) has no accounts.
 - **The interface is available in English, Czech and German** (switch EN / CS / DE in the header); the SUNO prompt itself always stays in English.
 
 ## Run it locally

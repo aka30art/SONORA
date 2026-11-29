@@ -4,6 +4,7 @@ import { DbRepository, emptyDb, type Db } from "./repository";
 export interface KeyValueStorage {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
+  removeItem(key: string): void;
 }
 
 export const BROWSER_STORAGE_KEY = "sonora:db:v1";

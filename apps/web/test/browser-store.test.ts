@@ -1,13 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { verifyStylePrompt } from "@sonora/verifier";
-import { BrowserRepository, BROWSER_STORAGE_KEY, type KeyValueStorage } from "../lib/browser-store";
+import { BrowserRepository, BROWSER_STORAGE_KEY } from "../lib/browser-store";
 import { createService } from "../lib/service";
-
-class MemoryStorage implements KeyValueStorage {
-  data = new Map<string, string>();
-  getItem(k: string) { return this.data.get(k) ?? null; }
-  setItem(k: string, v: string) { this.data.set(k, v); }
-}
+import { MemoryStorage } from "./memory-storage";
 
 describe("BrowserRepository (GitHub Pages runtime)", () => {
   it("persists the same JSON shape as the file store and survives a reload", async () => {
