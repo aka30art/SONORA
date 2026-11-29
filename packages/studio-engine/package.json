@@ -1,0 +1,17 @@
+{
+  "name": "@sonora/studio-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Session state machine: the ten commands, confirm-to-lock, refinement and variations.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": { "@sonora/blueprint": "workspace:*", "@sonora/question-engine": "workspace:*", "@sonora/reference-analysis": "workspace:*", "@sonora/prompt-compiler": "workspace:*", "@sonora/verifier": "workspace:*" },
+  "devDependencies": { "@sonora/config": "workspace:*", "typescript": "5.9.3", "vitest": "^5.1.2", "@types/node": "^24.0.0" }
+}

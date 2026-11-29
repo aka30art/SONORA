@@ -1,0 +1,13 @@
+/* SONORA Tailwind v4 theme. Import after `@import "tailwindcss";`. */
+@theme {
+  --color-obsidian: #0b0b0d;
+  --color-graphite: #1a1a1d;
+  --color-graphite-raised: #2a2b30;
+  --color-steel: #6b7280;
+  --color-bone: #e6e7ea;
+  --color-cyan: #00e5ff;
+  --color-warning: #f5b841;
+  --color-error: #ff5c6c;
+  --font-sans: "Avenir Next", "Futura PT", Futura, "Century Gothic", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
