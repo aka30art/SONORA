@@ -31,24 +31,6 @@ export interface Repository {
   saveVersion(v: PromptVersion): Promise<void>;
   /** Removes a project with all of its sessions and prompt versions. Returns false if it did not exist. */
   deleteProject(id: string): Promise<boolean>;
-  listUsers(): Promise<UserRecord[]>;
-  saveUser(u: UserRecord): Promise<void>;
-  /** Removes an account and every project it owns (with their sessions and versions). */
-  deleteUser(id: string): Promise<boolean>;
-  /** Gives every project without an owner to `ownerId`. Returns how many were attached. */
-  claimUnownedProjects(ownerId: string): Promise<number>;
-}
-
-export type UserRole = "admin" | "user";
-
-/** A browser account. Only a PBKDF2 salt + hash are stored, never the password. */
-export interface UserRecord {
-  id: string;
-  username: string;
-  role: UserRole;
-  password: { algorithm: "PBKDF2-SHA-256"; iterations: number; salt: string; hash: string };
-  createdAt: string;
-  updatedAt: string;
 }
 
 export interface Db {
@@ -56,8 +38,6 @@ export interface Db {
   projects: Project[];
   sessions: SessionRecord[];
   versions: PromptVersion[];
-  /** Browser accounts (static build). Optional so older saved data still loads. */
-  users?: UserRecord[];
 }
 
 export const emptyDb = (): Db => ({ schemaVersion: 1, projects: [], sessions: [], versions: [] });
@@ -103,22 +83,5 @@ export abstract class DbRepository implements Repository {
     let found = false;
     await this.write((db) => { found = db.projects.some((p) => p.id === id); if (found) this.removeProjects(db, new Set([id])); });
     return found;
-  }
-  async listUsers() { return [...((await this.load()).users ?? [])].sort((a, b) => a.createdAt.localeCompare(b.createdAt)); }
-  saveUser(u: UserRecord) { return this.write((db) => this.upsert((db.users ??= []), u)); }
-  async deleteUser(id: string) {
-    let found = false;
-    await this.write((db) => {
-      found = (db.users ?? []).some((u) => u.id === id);
-      if (!found) return;
-      db.users = db.users!.filter((u) => u.id !== id);
-      this.removeProjects(db, new Set(db.projects.filter((p) => p.ownerId === id).map((p) => p.id)));
-    });
-    return found;
-  }
-  async claimUnownedProjects(ownerId: string) {
-    let n = 0;
-    await this.write((db) => { for (const p of db.projects) if (!p.ownerId) { p.ownerId = ownerId; n++; } });
-    return n;
   }
 }

@@ -2,14 +2,11 @@
 import Link from "next/link";
 import { LOCALES, LOCALE_NAMES } from "@sonora/i18n";
 import { useI18n } from "@/lib/i18n";
-import { useAuth } from "@/lib/auth-context";
 
 const STATIC = process.env.NEXT_PUBLIC_SONORA_RUNTIME === "static";
 
 export function SiteHeader() {
   const { t, locale, setLocale } = useI18n();
-  const { status, user, logout } = useAuth();
-  const open = status === "disabled" || status === "ready";
   return (
     <header className="border-b border-graphite-raised">
       <div className="mx-auto flex max-w-[1500px] flex-wrap items-center justify-between gap-3 px-5 py-3">
@@ -18,19 +15,10 @@ export function SiteHeader() {
           <span className="hidden text-xs text-steel sm:inline">{t("brand.tagline")}</span>
         </Link>
         <div className="flex items-center gap-4">
-          {open && (
-            <nav className="flex items-center gap-4 text-sm text-steel">
-              <Link href="/" className="hover:text-bone" data-testid="nav-new-beat">{t("nav.newBeat")}</Link>
-              <Link href="/projects" className="hover:text-bone" data-testid="nav-projects">{t("nav.projects")}</Link>
-              {user?.role === "admin" && <Link href="/admin" className="hover:text-bone" data-testid="nav-admin">{t("nav.admin")}</Link>}
-            </nav>
-          )}
-          {user && (
-            <div className="flex items-center gap-2 text-xs text-steel">
-              <span className="mono" title={t("auth.signedInAs", { name: user.username })} data-testid="signed-in-user">{user.username}</span>
-              <button type="button" className="btn btn-ghost px-2 py-0.5 text-xs" onClick={logout} data-testid="logout">{t("auth.logout")}</button>
-            </div>
-          )}
+          <nav className="flex items-center gap-4 text-sm text-steel">
+            <Link href="/" className="hover:text-bone" data-testid="nav-new-beat">{t("nav.newBeat")}</Link>
+            <Link href="/projects" className="hover:text-bone" data-testid="nav-projects">{t("nav.projects")}</Link>
+          </nav>
           <div role="group" aria-label={t("lang.label")} className="flex overflow-hidden rounded border border-graphite-raised" data-testid="lang-switch">
             {LOCALES.map((l) => (
               <button key={l} type="button" lang={l === "en" ? "en-GB" : l} title={LOCALE_NAMES[l]} aria-label={LOCALE_NAMES[l]} aria-pressed={locale === l}
