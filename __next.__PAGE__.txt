@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/SONORA/_next/static/chunks/3aj8654waph04.js"
+3:I[27996,["$2"],""]
+4:I[84977,["$2"],"default"]
+5:I[59322,["$2"],"default"]
+9:"/SONORA/_next/static/chunks/29q7ilhcak335.js"
+a:"/SONORA/_next/static/chunks/2l4hnaxowi-a-.js"
+b:I[50234,["$2","$9","$a"],"StartScreen"]
+c:I[92020,["$2","$9","$a"],"ProjectList"]
+d:I[23945,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[23945,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[23945,["$2"],"$13"]
+15:I[28911,["$2"],"IconMark"]
+:HL["/SONORA/_next/static/chunks/26xxpl_5fasm0.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"grid gap-8 lg:grid-cols-[1fr_360px]","children":[["$","$Lb",null,{}],["$","aside",null,{"className":"space-y-3","children":[["$","div",null,{"className":"eyebrow","children":"Recent projects"}],["$","$Lc",null,{"variant":"recent","limit":6}]]}]]}],[["$","script","script-0",{"src":"/SONORA/_next/static/chunks/29q7ilhcak335.js","async":true}],["$","script","script-1",{"src":"/SONORA/_next/static/chunks/2l4hnaxowi-a-.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$7"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/SONORA/_next/static/chunks/26xxpl_5fasm0.css","precedence":"next"}],["$","script","script-0",{"src":"/SONORA/_next/static/chunks/3aj8654waph04.js","async":true}]],["$","html",null,{"lang":"en-GB","children":["$","body",null,{"className":"min-h-screen","children":[["$","header",null,{"className":"border-b border-graphite-raised","children":["$","div",null,{"className":"mx-auto flex max-w-[1500px] items-center justify-between px-5 py-3","children":[["$","$L3",null,{"href":"/","className":"flex items-baseline gap-3","children":[["$","span",null,{"className":"text-lg font-semibold tracking-[0.35em]","children":"SONORA"}],["$","span",null,{"className":"hidden text-xs text-steel sm:inline","children":"Shape the Sound. Build the Music."}]]}],["$","nav",null,{"className":"flex items-center gap-4 text-sm text-steel","children":[["$","$L3",null,{"href":"/","className":"hover:text-bone","children":"New Beat"}],["$","$L3",null,{"href":"/projects","className":"hover:text-bone","children":"Projects"}]]}]]}]}],["$","main",null,{"className":"mx-auto max-w-[1500px] px-5 py-6","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"panel max-w-xl space-y-3 p-6","data-testid":"page-not-found","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var m=location.pathname.match(/\\/(studio|projects)\\/([A-Za-z0-9_-]+)\\/?$/);if(m){location.replace(\"/SONORA\"+(m[1]===\"studio\"?\"/studio/?id=\":\"/project/?id=\")+encodeURIComponent(m[2])+location.hash);}})();"}}],["$","h1",null,{"className":"text-lg font-semibold","children":"Page not found"}],["$","p",null,{"className":"text-sm text-steel","children":"If you followed a session or project link, it is opening now. Otherwise start a new beat."}],["$","div",null,{"className":"flex gap-2","children":[["$","$L3",null,{"href":"/","className":"btn btn-primary","children":"New Beat"}],["$","$L3",null,{"href":"/projects","className":"btn","children":"Projects"}]]}]]}],[]]}]}],["$","footer",null,{"className":"mx-auto max-w-[1500px] px-5 pb-8 text-xs text-steel","children":["SONORA is a prompt builder only. It does not connect to SUNO, generate audio or automate any service. SUNO is a separate subscription you hold with Suno.",["$","span",null,{"data-testid":"storage-note","className":"mt-1 block","children":"Your projects are saved in this browser on this device only — no account, nothing sent to a server."}]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SONORA — Beat Builder Prompt Studio"}],["$","meta","1",{"name":"description","content":"Shape the Sound. Build the Music. A prompt builder for SUNO Style of Music prompts."}],["$","link","2",{"rel":"icon","href":"/SONORA/icon.svg?icon.15hak80j05rds.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","3",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$7"}},"a":"$@17","u":"$@18","b":"LohIvKqKocR_uPo_VElsj"}
+f:null
+7:300
+18:true
+7:C
+17:0
+6:"$undefined"
+16:"$undefined"
+10:"$undefined"
