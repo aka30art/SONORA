@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { CATEGORY_IDS, type CategoryId, type SessionState } from "@sonora/blueprint";
 import { CATALOGUE, findCatalogueOption, randomiseBlueprint, tagClashes, type Family } from "@sonora/question-engine";
-import { qualityControl } from "@sonora/prompt-compiler";
-import { forbiddenNames } from "@sonora/reference-analysis";
+import { compileSunoPrompt, qualityControl } from "@sonora/prompt-compiler";
+import { analyseReferences, forbiddenNames } from "@sonora/reference-analysis";
 import { dispatch, newSession, type StudioSession } from "../src";
 import { answer, start, testEnv } from "./helpers";
 
@@ -17,10 +17,29 @@ const fams = (id: string) => findCatalogueOption(id)?.option.families ?? [];
 const SEEDS = Array.from({ length: 25 }, (_, i) => 1000 + i * 7919);
 
 describe("RANDOMISER", () => {
-  it("a genre word that is also a case-sensitive name (\"future house\") survives at the start of the prompt", () => {
+  it("“future house” keeps its genre word: Future is not filtered from prompts unless it is a reference", () => {
     const r = roll("surprise", 5);
     expect(ids(r.session.state, "subgenre")).toEqual(["sg-future-house"]);
-    expect(r.delivery!.C.text.startsWith("Original future house instrumental composition")).toBe(true);
+    expect(r.delivery!.C.text.startsWith("Future house instrumental, original composition")).toBe(true);
+    // With the artist Future referenced in the session, capitalising must still not strip the genre word.
+    const refs = analyseReferences("Future type beat").references;
+    const text = compileSunoPrompt(r.session.state, { names: forbiddenNames(refs) }).text;
+    expect(text.startsWith("Original future house instrumental composition")).toBe(true);
+    expect(/\bFuture\b/.test(text)).toBe(false);
+  });
+
+  it("the always-on name list changes no Blank Canvas or Randomiser prompt (seeds 11, 222, 3333 per mode)", () => {
+    const states: SessionState[] = [];
+    for (const mode of ["perfect", "surprise", "chaos"] as const) for (const seed of [11, 222, 3333, 5]) states.push(roll(mode, seed).session.state);
+    const env = testEnv();
+    let s = start("", env, "blank_canvas").session;
+    for (let i = 0; i < 20 && s.state.openQuestion; i++) s = answer(s, env, 2);
+    states.push(s.state);
+    for (const st of states) {
+      const withList = compileSunoPrompt(st, { names: forbiddenNames(st.references) }).text;
+      const without = compileSunoPrompt(st, { names: [] }).text;
+      expect(withList).toBe(without);
+    }
   });
 
   it("is deterministic: same mode + seed → same blueprint and prompt", () => {

@@ -50,7 +50,11 @@ export function filterNames(text: string, names: readonly NameEntry[]): NameFilt
   let out = foldAccents(text);
   const removed: string[] = [];
   const sorted = [...names].filter((n) => n.name.trim().length > 1).sort((a, b) => b.name.length - a.name.length);
+  let lower = out.toLowerCase();
   for (const entry of sorted) {
+    // Fast path: skip names whose first word does not occur at all (keeps long name lists cheap).
+    const head = foldAccents(entry.name.trim()).toLowerCase().split(/\s+/)[0]!;
+    if (!lower.includes(head)) continue;
     const base = namePattern(entry).source;
     const flags = entry.caseSensitive ? "gu" : "giu";
     const lead = `(?:(?:${LEAD_INS.map(escapeRegExp).join("|")})\\s+)?`;
@@ -59,6 +63,7 @@ export function filterNames(text: string, names: readonly NameEntry[]): NameFilt
     if (full.test(out)) {
       removed.push(entry.name);
       out = out.replace(new RegExp(`${lead}${base}${trail}`, flags), MARK);
+      lower = out.toLowerCase();
     }
   }
   if (removed.length) {

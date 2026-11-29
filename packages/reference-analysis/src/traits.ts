@@ -1,5 +1,7 @@
 import type { CategoryId } from "@sonora/blueprint";
 import { findCatalogueOption } from "@sonora/question-engine";
+import { LIBRARY_ARTISTS } from "./library/artists";
+import { LIBRARY_SONGS } from "./library/songs";
 
 /**
  * Small curated reference-trait catalogue (Phase 1, no LLM). Traits are
@@ -17,8 +19,16 @@ export interface ArtistEntry {
   id: string;
   name: string;
   aliases: string[];
-  /** Common-word names are filtered case-sensitively. */
+  /** Common-word names are matched case-sensitively and only filtered when referenced in the session. */
   ambiguous?: boolean;
+  /**
+   * Name filter: the artist name is filtered from every prompt ("always-on") unless it is
+   * ambiguous or listed here; aliases are always session-only (filtered only when this
+   * artist is a reference in the session). See forbiddenNames().
+   */
+  sessionOnly?: readonly string[];
+  /** Main genre (mg-*) the entry is filed under; defaults to the first genre trait. */
+  main?: string;
   traits: TraitSet;
 }
 
@@ -29,6 +39,12 @@ export interface SongEntry {
   aliases: string[];
   /** Distinctive titles can be recognised without the artist name. */
   distinctive: boolean;
+  /**
+   * Name filter: song titles are session-only by default (filtered only when the song or its
+   * artist is a reference). Set for titles that cannot collide with ordinary or catalogue
+   * language, so they are filtered from every prompt. Aliases stay session-only.
+   */
+  alwaysOn?: boolean;
   traits: TraitSet;
 }
 
@@ -47,7 +63,7 @@ const t = (options: TraitSet["options"], notes: TraitSet["notes"]): TraitSet => 
   };
 };
 
-export const ARTISTS: readonly ArtistEntry[] = [
+const CORE_ARTISTS: readonly ArtistEntry[] = [
   { id: "travis-scott", name: "Travis Scott", aliases: ["La Flame"], traits: t(
     { genre: ["g-dark-trap"], atmosphere: ["a-nocturnal", "a-dreamy"], instrumentation: ["i-analogue-pads", "i-fm-bells"], drums: ["d-hard-hitting", "d-rolling-hats"], bass: ["b-long-808"], productionAesthetic: ["p-hazy", "p-dark-heavy"], soundDesign: ["s-deep-reverb", "s-vocal-ad"] },
     { genre: "psychedelic, dark trap identity", atmosphere: "hazy, late-night atmosphere", drums: "hard, saturated drums", bass: "long distorted 808s", productionAesthetic: "washed, heavy low-mids", soundDesign: "long reverb tails and vocal textures" }) },
@@ -84,13 +100,13 @@ export const ARTISTS: readonly ArtistEntry[] = [
   { id: "nf", name: "NF", aliases: [], ambiguous: true, traits: t(
     { genre: ["g-cinematic", "g-pop-rap"], atmosphere: ["a-tense", "a-melancholic"], melodicIdentity: ["m-string-theme"], instrumentation: ["i-strings", "i-felt-piano"], drums: ["d-hard-hitting"] },
     { genre: "cinematic, intense rap production", atmosphere: "tense and confessional", instrumentation: "piano and strings" }) },
-  { id: "drake", name: "Drake", aliases: [], traits: t(
+  { id: "drake", name: "Drake", aliases: [], sessionOnly: ["Drake"], traits: t(
     { genre: ["g-alt-rnb", "g-pop-rap"], atmosphere: ["a-nocturnal", "a-cold"], instrumentation: ["i-analogue-pads"], drums: ["d-sparse"], bass: ["b-clean-sub"], productionAesthetic: ["p-hazy"] },
     { genre: "moody, minimal R&B-rap", atmosphere: "late-night, detached", productionAesthetic: "muffled, underwater haze" }) },
   { id: "nujabes", name: "Nujabes", aliases: [], traits: t(
     { genre: ["g-lofi"], atmosphere: ["a-warm-nostalgic"], melodicIdentity: ["m-sampled-soul"], instrumentation: ["i-rhodes", "i-flute"], drums: ["d-boombap"], harmony: ["h-jazzy-ext"] },
     { genre: "jazzy instrumental hip-hop", harmony: "jazz extensions", drums: "swung, dusty drums" }) },
-  { id: "daft-punk", name: "Daft Punk", aliases: [], traits: t(
+  { id: "daft-punk", name: "Daft Punk", aliases: [], sessionOnly: ["Daft Punk"], traits: t(
     { genre: ["g-deep-house"], melodicIdentity: ["m-vocal-chop"], drums: ["d-four-floor"], soundDesign: ["s-filter-sweeps"], mixing: ["x-sidechain"] },
     { genre: "filtered French house", soundDesign: "filter sweeps", mixing: "pumping sidechain" }) },
   { id: "hans-zimmer", name: "Hans Zimmer", aliases: ["Zimmer"], traits: t(
@@ -102,13 +118,13 @@ export const ARTISTS: readonly ArtistEntry[] = [
   { id: "central-cee", name: "Central Cee", aliases: ["Cench"], traits: t(
     { genre: ["g-uk-drill"], atmosphere: ["a-menacing"], melodicIdentity: ["m-guitar-riff"], drums: ["d-drill-slides"], bass: ["b-sliding-808"], tempo: ["t-144-drill"] },
     { genre: "melodic UK drill", melodicIdentity: "sampled guitar melodies", bass: "sliding 808s", tempo: "drill tempo" }) },
-  { id: "pop-smoke", name: "Pop Smoke", aliases: [], traits: t(
+  { id: "pop-smoke", name: "Pop Smoke", aliases: [], sessionOnly: ["Pop Smoke"], traits: t(
     { genre: ["g-uk-drill"], atmosphere: ["a-menacing"], melodicIdentity: ["m-dark-choir"], drums: ["d-drill-slides"], bass: ["b-sliding-808"], tempo: ["t-144-drill"] },
     { genre: "Brooklyn drill", bass: "heavy sliding 808s", melodicIdentity: "dark choral samples" }) },
 ];
 
-export const SONGS: readonly SongEntry[] = [
-  { id: "fein", artistId: "travis-scott", title: "FE!N", aliases: ["FEIN", "FE!N"], distinctive: true, traits: t(
+const CORE_SONGS: readonly SongEntry[] = [
+  { id: "fein", artistId: "travis-scott", title: "FE!N", aliases: ["FEIN", "FE!N"], distinctive: true, alwaysOn: true, traits: t(
     { genre: ["g-rage-trap"], atmosphere: ["a-aggressive", "a-hypnotic"], drums: ["d-rolling-hats", "d-hard-hitting"], bass: ["b-long-808"], melodicIdentity: ["m-synth-lead"], energy: ["e-constant"], tempo: ["t-150-rage"] },
     { genre: "rage-leaning trap", drums: "relentless hi-hat drive", melodicIdentity: "one repeated synth figure", energy: "constant, hypnotic intensity", tempo: "fast, pushed tempo" }) },
   { id: "my-eyes", artistId: "travis-scott", title: "MY EYES", aliases: ["My Eyes"], distinctive: false, traits: t(
@@ -123,7 +139,7 @@ export const SONGS: readonly SongEntry[] = [
   { id: "no-idea", artistId: "don-toliver", title: "No Idea", aliases: [], distinctive: false, traits: t(
     { genre: ["g-alt-rnb"], atmosphere: ["a-dreamy"], melodicIdentity: ["m-melodic-rnb"] },
     { melodicIdentity: "sing-song, syncopated contour", atmosphere: "dreamy" }) },
-  { id: "love-yourz", artistId: "j-cole", title: "Love Yourz", aliases: ["Love Yours"], distinctive: true, traits: t(
+  { id: "love-yourz", artistId: "j-cole", title: "Love Yourz", aliases: ["Love Yours"], distinctive: true, alwaysOn: true, traits: t(
     { genre: ["g-boombap"], atmosphere: ["a-intimate", "a-warm-nostalgic"], melodicIdentity: ["m-piano-ostinato"], instrumentation: ["i-felt-piano"] },
     { melodicIdentity: "reflective piano-led identity", atmosphere: "intimate and warm" }) },
   { id: "call-out-my-name", artistId: "the-weeknd", title: "Call Out My Name", aliases: [], distinctive: true, traits: t(
@@ -135,7 +151,7 @@ export const SONGS: readonly SongEntry[] = [
   { id: "slow-dancing", artistId: "joji", title: "SLOW DANCING IN THE DARK", aliases: ["Slow Dancing in the Dark"], distinctive: true, traits: t(
     { genre: ["g-alt-rnb"], atmosphere: ["a-melancholic", "a-intimate"], energy: ["e-slow-burn"] },
     { atmosphere: "restrained, aching melancholy", energy: "slow burn to a big release" }) },
-  { id: "jocelyn-flores", artistId: "xxxtentacion", title: "Jocelyn Flores", aliases: [], distinctive: true, traits: t(
+  { id: "jocelyn-flores", artistId: "xxxtentacion", title: "Jocelyn Flores", aliases: [], distinctive: true, alwaysOn: true, traits: t(
     { melodicIdentity: ["m-piano-ostinato"], instrumentation: ["i-felt-piano"], atmosphere: ["a-melancholic"], drums: ["d-sparse"], productionAesthetic: ["p-lofi-degraded"] },
     { melodicIdentity: "simple, emotive piano loop", drums: "sparse, understated drums" }) },
   { id: "lucid-dreams", artistId: "juice-wrld", title: "Lucid Dreams", aliases: [], distinctive: true, traits: t(
@@ -148,3 +164,7 @@ export const SONGS: readonly SongEntry[] = [
     { instrumentation: ["i-felt-piano", "i-strings"], atmosphere: ["a-melancholic", "a-tense"], melodicIdentity: ["m-piano-ostinato"], drums: ["d-hard-hitting"] },
     { instrumentation: "piano and strings", atmosphere: "confessional tension" }) },
 ];
+
+/** The curated reference library: the original entries plus batch 1 (src/library). */
+export const ARTISTS: readonly ArtistEntry[] = [...CORE_ARTISTS, ...LIBRARY_ARTISTS];
+export const SONGS: readonly SongEntry[] = [...CORE_SONGS, ...LIBRARY_SONGS];
