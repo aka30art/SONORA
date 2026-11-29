@@ -99,7 +99,7 @@ describe("categories, sections, symptoms", () => {
 });
 
 describe("UI dictionary", () => {
-  const UI_SAME_OK = new Set(["project.eyebrow"]); // "Projekt" is CS/DE, differs from EN already
+  const UI_SAME_OK = new Set(["project.eyebrow", "rnd.chaos"]); // "Projekt" is CS/DE, differs from EN already; "Chaos" is the word in CS and DE
   it("has every key in every language, with the same placeholders", () => {
     for (const [k, t] of Object.entries(UI)) {
       nonEmpty(t, k);
@@ -212,8 +212,19 @@ describe("engine text is translated at display time, never in the engine", () =>
         if (vr?.versions?.[0]) run(del.session, { type: "PROMOTE_VARIATION", variation: vr.versions[0] }, e);
         run(del.session, { type: "UNLOCK", category: "drums" }, e);
       }
+      // RANDOMISER on this session (keeps locks) and on fresh beats, every mode, several seeds.
+      for (const mode of ["perfect", "surprise", "chaos"] as const) {
+        run(s, { type: "RANDOMISE", mode, seed: 11 }, e);
+        for (const seed of [1, 2, 3, 4, 5, 6]) {
+          const f = run(newSession(), { type: "NEW_BEAT", projectId: "prj", input: "", mode: "blank_canvas", randomiser: true }, e)!;
+          const rr = run(f.session, { type: "RANDOMISE", mode, seed }, e);
+          if (rr) run(rr.session, { type: "QUALITY_CONTROL" }, e);
+        }
+      }
       run(s, { type: "RESET" }, e);
     }
+    seen.add("Unknown randomiser mode.");
+    seen.add("Randomiser · Perfect (seed 9): 14 departments locked from options that suit the drum & bass family. No suitable option for: Harmony & Musical Key, Mixing Character. Prompt built.");
     // Rule violations that are hard to reach by normal play.
     seen.add("Question has 11 meaningful options; at least 12 are required.");
     seen.add("This question allows up to 3 selections.");

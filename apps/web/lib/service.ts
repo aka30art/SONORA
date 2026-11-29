@@ -1,12 +1,13 @@
 import { MAX_QUESTIONS, RuleViolation, replay, type CategoryId, type Project, type PromptVersion, type SessionState } from "@sonora/blueprint";
 import { blueprintView, type BlueprintSectionView, type QcReport } from "@sonora/prompt-compiler";
-import { planNext } from "@sonora/question-engine";
+import { planNext, type RandomiserMode } from "@sonora/question-engine";
 import { dispatch, defaultEnv, newSession, type Command, type StudioSession } from "@sonora/studio-engine";
 import { canCopy, verifyStylePrompt } from "@sonora/verifier";
 import type { Repository, SessionRecord } from "./repository";
 
 export type ClientCommand =
-  | Exclude<Command, { type: "NEW_BEAT" } | { type: "PROMPT_REFINEMENT" } | { type: "PROMPT_VARIATIONS" } | { type: "PROMOTE_VARIATION" } | { type: "SUNO_PROMPT" }>
+  | Exclude<Command, { type: "NEW_BEAT" } | { type: "PROMPT_REFINEMENT" } | { type: "PROMPT_VARIATIONS" } | { type: "PROMOTE_VARIATION" } | { type: "SUNO_PROMPT" } | { type: "RANDOMISE" }>
+  | { type: "RANDOMISE"; mode: RandomiserMode; seed: number }
   | { type: "SUNO_PROMPT" }
   | { type: "PROMPT_REFINEMENT"; parentVersionId: string; symptoms: string[]; note?: string }
   | { type: "PROMPT_VARIATIONS"; parentVersionId: string; categories: CategoryId[]; count: number }
@@ -72,15 +73,22 @@ export function createService(getRepo: () => Repository) {
     return next;
   }
 
-  async function startSession(input: { projectId?: string; projectName?: string; text?: string; mode?: "auto" | "blank_canvas" | "reference_led" }) {
+  /** NEW BEAT. With `randomise`, a fresh blank beat is created and RANDOMISE runs at once (no questions asked). */
+  async function startSession(input: { projectId?: string; projectName?: string; text?: string; mode?: "auto" | "blank_canvas" | "reference_led"; randomise?: { mode: RandomiserMode; seed: number } }) {
     const repo = repository();
-    const project = input.projectId ? await findProject(input.projectId) : await createProject(input.projectName || deriveName(input.text));
+    const rnd = input.randomise;
+    if (rnd && !["perfect", "surprise", "chaos"].includes(rnd.mode)) throw new RuleViolation("invalid-command", "Unknown randomiser mode.");
+    const name = input.projectName || (rnd ? `Randomiser · ${rnd.mode === "perfect" ? "Perfect" : rnd.mode === "surprise" ? "Surprise" : "Chaos"} · ${new Date().toLocaleDateString("en-GB")}` : deriveName(input.text));
+    const project = input.projectId ? await findProject(input.projectId) : await createProject(name);
     if (!project) throw new RuleViolation("invalid-command", "Project not found.");
-    const r = dispatch(newSession(), { type: "NEW_BEAT", projectId: project.id, input: input.text ?? "", mode: input.mode ?? "auto" });
+    const r = dispatch(newSession(), rnd
+      ? { type: "NEW_BEAT", projectId: project.id, input: "", mode: "blank_canvas", randomiser: true }
+      : { type: "NEW_BEAT", projectId: project.id, input: input.text ?? "", mode: input.mode ?? "auto" });
     const t = now();
     const rec: SessionRecord = { id: r.session.state.id, projectId: project.id, createdAt: t, updatedAt: t, events: r.session.events, meta: r.session.meta };
     await repo.saveSession(rec);
     await repo.saveProject({ ...project, sessionIds: [...project.sessionIds, rec.id], status: "In session", updatedAt: t });
+    if (rnd) return runCommand(rec.id, { type: "RANDOMISE", mode: rnd.mode, seed: rnd.seed });
     return view(rec, { message: r.message });
   }
 
@@ -109,6 +117,7 @@ export function createService(getRepo: () => Repository) {
     let engineCmd: Command;
     switch (cmd.type) {
       case "SUNO_PROMPT": engineCmd = { type: "SUNO_PROMPT", versionNumber: nextNumber }; break;
+      case "RANDOMISE": engineCmd = { type: "RANDOMISE", mode: cmd.mode, seed: cmd.seed, versionNumber: nextNumber }; break;
       case "PROMPT_REFINEMENT": engineCmd = { type: "PROMPT_REFINEMENT", parent: await need(cmd.parentVersionId), symptoms: cmd.symptoms, ...(cmd.note ? { note: cmd.note } : {}) }; break;
       case "PROMPT_VARIATIONS": engineCmd = { type: "PROMPT_VARIATIONS", parent: await need(cmd.parentVersionId), categories: cmd.categories, count: cmd.count, startNumber: nextNumber }; break;
       case "PROMOTE_VARIATION": engineCmd = { type: "PROMOTE_VARIATION", variation: await need(cmd.versionId) }; break;

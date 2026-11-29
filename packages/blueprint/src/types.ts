@@ -65,7 +65,8 @@ export type Provenance =
   | { kind: "reference"; referenceId: string; trait: string }
   | { kind: "producer"; reason: string }
   | { kind: "variation"; parentVersionId: string }
-  | { kind: "refinement"; symptom: string };
+  | { kind: "refinement"; symptom: string }
+  | { kind: "randomiser"; mode: "perfect" | "surprise" | "chaos"; seed: number; unusual?: boolean };
 
 export type FieldState = "empty" | "recommended" | "pending" | "locked";
 

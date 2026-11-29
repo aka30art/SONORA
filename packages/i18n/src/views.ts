@@ -4,6 +4,7 @@ import { OPTION_COPY } from "./options";
 import { OPTION_USE } from "./uses";
 import { localiseLabel } from "./messages";
 import { ui } from "./format";
+import type { UiKey } from "./ui";
 import { DE_KEEP_C, DE_LOWER_C } from "./options-c";
 import { findCatalogueOption } from "@sonora/question-engine";
 
@@ -93,7 +94,10 @@ export function projectName(name: string, l: Locale): string {
   if (l === "en") return name;
   if (name === "Untitled beat") return ui("project.untitled", l);
   const m = /^Blank Canvas · (.+)$/.exec(name);
-  return m ? `${ui("start.card.blank.title", l)} · ${m[1]}` : name;
+  if (m) return `${ui("start.card.blank.title", l)} · ${m[1]}`;
+  const r = /^Randomiser · (Perfect|Surprise|Chaos) · (.+)$/.exec(name);
+  if (r) return `${ui("rnd.projectName", l)} · ${ui(`rnd.${r[1]!.toLowerCase()}` as UiKey, l)} · ${r[2]}`;
+  return name;
 }
 
 const locked = (fields: Record<CategoryId, BlueprintField>, c: CategoryId) => fields[c]?.state === "locked" && !!fields[c]?.value;

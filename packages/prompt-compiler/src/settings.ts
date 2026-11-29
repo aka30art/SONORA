@@ -16,9 +16,16 @@ export function recommendSettings(s: SessionState): SettingRecommendation[] {
   const experimental = [...ids].filter((id) => /glitch|experimental|modular|granular|unpredictable|wobble/.test(id)).length + (tags.has("experimental") ? 1 : 0);
   const conventional = tags.has("conventional") || ids.has("f-keep-tight");
 
-  let weirdness = 35 + experimental * 10 + (ids.has("f-push-experimental") ? 15 : 0) - (conventional ? 5 : 0);
-  weirdness = clamp(weirdness, 15, 80);
-  const wReason = weirdness >= 55
+  // Randomiser mode (from the provenance of locked fields): Chaos and Surprise ask SUNO for more risk.
+  const rnd = locked.flatMap((c) => s.fields[c].provenance).find((p) => p.kind === "randomiser");
+  const randomMode = rnd?.kind === "randomiser" ? rnd.mode : null;
+  let weirdness = 35 + experimental * 10 + (ids.has("f-push-experimental") ? 15 : 0) - (conventional ? 5 : 0) + (randomMode === "chaos" ? 30 : randomMode === "surprise" ? 10 : 0);
+  weirdness = clamp(weirdness, 15, randomMode === "chaos" ? 90 : 80);
+  const wReason = randomMode === "chaos"
+    ? "Chaos randomiser: unrelated departments were combined on purpose; a high value lets SUNO lean into the collisions."
+    : randomMode === "surprise"
+      ? "Surprise randomiser: half the departments contrast with the genre; a little extra lets SUNO commit to the unusual pairings."
+      : weirdness >= 55
     ? "Experimental choices are locked; a higher value lets SUNO take unconventional turns."
     : weirdness <= 30
       ? "Conventional, controlled structure; keep generations close to the written form."
@@ -30,7 +37,7 @@ export function recommendSettings(s: SessionState): SettingRecommendation[] {
     ? `The style text is detailed (${locked.length} locked decisions) and should be followed closely.`
     : `Fewer decisions are locked (${locked.length}); allow SUNO more interpretation.`;
 
-  let variety = 35 + experimental * 10 - (ids.has("f-hard-quantised") || conventional ? 10 : 0) + (ids.has("f-push-experimental") ? 10 : 0);
+  let variety = 35 + experimental * 10 - (ids.has("f-hard-quantised") || conventional ? 10 : 0) + (ids.has("f-push-experimental") ? 10 : 0) + (randomMode === "chaos" ? 20 : 0);
   variety = clamp(variety, 10, 70);
   const vReason = variety <= 30
     ? "Keeps generations consistent with the prompt."

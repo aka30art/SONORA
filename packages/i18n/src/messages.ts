@@ -189,6 +189,17 @@ const EXACT: Record<string, Pair> = {
   "Your direct instruction": { cs: "Váš přímý pokyn", de: "Ihre direkte Anweisung" },
   "Reference trait": { cs: "Vlastnost z reference", de: "Merkmal aus der Referenz" },
   "Producer recommendation": { cs: "Doporučení producenta", de: "Empfehlung des Produzenten" },
+  "Randomiser · Perfect": { cs: "Náhodný generátor · Dokonalý", de: "Zufallsgenerator · Perfekt" },
+  "Randomiser · Surprise (contrast)": { cs: "Náhodný generátor · Překvapení (kontrast)", de: "Zufallsgenerator · Überraschung (Kontrast)" },
+  "Randomiser · Surprise (in family)": { cs: "Náhodný generátor · Překvapení (v rodině)", de: "Zufallsgenerator · Überraschung (in der Familie)" },
+  "Randomiser · Chaos": { cs: "Náhodný generátor · Chaos", de: "Zufallsgenerator · Chaos" },
+  "Randomiser: in-family pick.": { cs: "Náhodný generátor: volba ze stejné rodiny.", de: "Zufallsgenerator: Auswahl aus derselben Familie." },
+  "Randomiser: deliberate contrast pick.": { cs: "Náhodný generátor: záměrně kontrastní volba.", de: "Zufallsgenerator: bewusst kontrastierende Auswahl." },
+  "Randomiser: random pick.": { cs: "Náhodný generátor: náhodná volba.", de: "Zufallsgenerator: zufällige Auswahl." },
+  "Randomiser: fresh beat.": { cs: "Náhodný generátor: nový beat.", de: "Zufallsgenerator: neuer Beat." },
+  "Unknown randomiser mode.": { cs: "Neznámý režim náhodného generátoru.", de: "Unbekannter Modus des Zufallsgenerators." },
+  "Chaos randomiser: unrelated departments were combined on purpose; a high value lets SUNO lean into the collisions.": { cs: "Náhodný generátor v režimu Chaos: nesouvisející oblasti se spojily záměrně; vysoká hodnota dovolí SUNO se do těch střetů opřít.", de: "Zufallsgenerator im Chaos-Modus: Unzusammenhängende Bereiche wurden bewusst kombiniert; ein hoher Wert lässt SUNO die Zusammenstöße auskosten." },
+  "Surprise randomiser: half the departments contrast with the genre; a little extra lets SUNO commit to the unusual pairings.": { cs: "Náhodný generátor v režimu Překvapení: polovina oblastí s žánrem kontrastuje; o něco vyšší hodnota pomůže SUNO neobvyklá spojení opravdu použít.", de: "Zufallsgenerator im Überraschungs-Modus: Die Hälfte der Bereiche kontrastiert mit dem Genre; etwas mehr hilft SUNO, die ungewöhnlichen Kombinationen wirklich umzusetzen." },
   "Promoted variation": { cs: "Povýšená varianta", de: "Übernommene Variante" },
   "Producer Mode": { cs: "Režim producenta", de: "Produzenten-Modus" },
 };
@@ -204,6 +215,33 @@ const ACTIONS: Record<string, Pair> = {
 };
 
 const T = (l: L2, cs: string, de: string) => (l === "cs" ? cs : de);
+const FAMILY_NAMES: Record<string, Pair> = {
+  "trap": { cs: "trap", de: "Trap" },
+  "drill": { cs: "drill", de: "Drill" },
+  "boom bap": { cs: "boom bap", de: "Boom-Bap" },
+  "lo-fi": { cs: "lo-fi", de: "Lo-Fi" },
+  "R&B": { cs: "R&B", de: "R&B" },
+  "pop": { cs: "pop", de: "Pop" },
+  "house": { cs: "house", de: "House" },
+  "drum & bass": { cs: "drum & bass", de: "Drum & Bass" },
+  "synthwave": { cs: "synthwave", de: "Synthwave" },
+  "Afro": { cs: "afro", de: "Afro" },
+  "cinematic": { cs: "filmová hudba", de: "Filmmusik" },
+  "ambient": { cs: "ambient", de: "Ambient" },
+  "organic": { cs: "akustická hudba", de: "akustische Musik" },
+  "experimental": { cs: "experimentální hudba", de: "experimentelle Musik" },
+  "techno": { cs: "techno", de: "Techno" },
+  "garage": { cs: "garage", de: "Garage" },
+  "reggae": { cs: "reggae", de: "Reggae" },
+  "Latin": { cs: "latinská hudba", de: "Latin" },
+  "jazz": { cs: "jazz", de: "Jazz" },
+  "funk": { cs: "funk", de: "Funk" },
+  "rock": { cs: "rock", de: "Rock" },
+  "folk": { cs: "folk", de: "Folk" },
+  "gospel": { cs: "gospel", de: "Gospel" },
+};
+const famList = (x: string, l: L2) => x.split("/").map((f) => FAMILY_NAMES[f]?.[l] ?? f).join("/");
+
 const mk = (re: RegExp, f: (m: RegExpMatchArray, l: L2) => string): Tpl => ({ re, cs: f, de: f });
 
 /** Templates applied to the whole text before sentence splitting (they may contain full stops). */
@@ -244,6 +282,27 @@ function reasonText(r: string, l: L2): string {
 
 /** Per-sentence templates. */
 const SENT: Tpl[] = [
+  mk(/^Randomiser · (Perfect|Surprise) \(seed (\d+)\): (\d+) departments? locked from options that suit the (.+) family\.$/, (m, l) => T(l,
+    `Náhodný generátor · ${m[1] === "Perfect" ? "Dokonalý" : "Překvapení"} (seed ${m[2]}): oblasti zamčené z možností pro rodinu ${famList(m[4]!, l)}: ${m[3]}.`,
+    `Zufallsgenerator · ${m[1] === "Perfect" ? "Perfekt" : "Überraschung"} (Seed ${m[2]}): ${m[3]} ${m[3] === "1" ? "Bereich" : "Bereiche"} aus Optionen gesperrt, die zur Familie ${famList(m[4]!, l)} passen.`)),
+  mk(/^Randomiser · Surprise \(seed (\d+)\): (\d+) of (\d+) departments follow the (.+) family; (\d+) deliberately borrow from (.+?): (.+)\.$/, (m, l) => T(l,
+    `Náhodný generátor · Překvapení (seed ${m[1]}): oblasti z rodiny ${famList(m[4]!, l)}: ${m[2]} z ${m[3]}; záměrně z rodiny ${famList(m[6]!, l)}: ${m[5]} (${localiseTitles(m[7]!, l)}).`,
+    `Zufallsgenerator · Überraschung (Seed ${m[1]}): Bereiche aus der Familie ${famList(m[4]!, l)}: ${m[2]} von ${m[3]}; bewusst aus der Familie ${famList(m[6]!, l)} entlehnt: ${m[5]} (${localiseTitles(m[7]!, l)}).`)),
+  mk(/^Randomiser · Chaos \(seed (\d+)\): (\d+) departments? picked at random, ignoring families and compatibility\.$/, (m, l) => T(l,
+    `Náhodný generátor · Chaos (seed ${m[1]}): oblasti vylosované náhodně, bez ohledu na rodiny a slučitelnost: ${m[2]}.`,
+    `Zufallsgenerator · Chaos (Seed ${m[1]}): ${m[2]} ${m[2] === "1" ? "Bereich" : "Bereiche"} zufällig gewählt, ohne Rücksicht auf Familien und Verträglichkeit.`)),
+  mk(/^(\d+) locked decisions? kept\.$/, (m, l) => T(l, `Zamčená rozhodnutí zachována: ${m[1]}.`, `Gesperrte Entscheidungen beibehalten: ${m[1]}.`)),
+  mk(/^Randomiser: every department is already locked, so nothing was rolled\.$/, (_m, l) => T(l, "Náhodný generátor: všechny oblasti už jsou zamčené, nic se nelosovalo.", "Zufallsgenerator: Alle Bereiche sind bereits gesperrt, es wurde nichts gewürfelt.")),
+  mk(/^Unlock departments to re-roll them\.$/, (_m, l) => T(l, "Oblasti, které chcete losovat znovu, nejprve odemkněte.", "Entsperren Sie die Bereiche, die neu gewürfelt werden sollen.")),
+  mk(/^Randomiser · Surprise \(seed (\d+)\): (\d+) of (\d+) departments follow the (.+) family; (\d+) deliberately borrow from (.+?): (.+)\.$/, (m, l) => T(l,
+    `Náhodný generátor · Překvapení (seed ${m[1]}): ${m[2]} z ${m[3]} oblastí se drží rodiny ${famList(m[4]!, l)}; ${m[5]} si záměrně půjčuje z rodiny ${famList(m[6]!, l)}: ${localiseTitles(m[7]!, l)}.`,
+    `Zufallsgenerator · Überraschung (Seed ${m[1]}): ${m[2]} von ${m[3]} Bereichen folgen der Familie ${famList(m[4]!, l)}; ${m[5]} bedienen sich bewusst bei ${famList(m[6]!, l)}: ${localiseTitles(m[7]!, l)}.`)),
+  mk(/^Randomiser · Chaos \(seed (\d+)\): (\d+) departments picked at random, ignoring families and compatibility\.$/, (m, l) => T(l,
+    `Náhodný generátor · Chaos (seed ${m[1]}): ${m[2]} oblastí vylosováno náhodně, bez ohledu na rodiny a slučitelnost.`,
+    `Zufallsgenerator · Chaos (Seed ${m[1]}): ${m[2]} Bereiche zufällig gewählt, ohne Rücksicht auf Familien und Verträglichkeit.`)),
+  mk(/^No suitable option for: (.+)\.$/, (m, l) => T(l, `Bez vhodné možnosti: ${localiseTitles(m[1]!, l)}.`, `Keine passende Option für: ${localiseTitles(m[1]!, l)}.`)),
+  mk(/^Nothing was corrected; Quality Control lists the clashes\.$/, (_m, l) => T(l, "Nic se neopravovalo; střety uvádí kontrola kvality.", "Es wurde nichts korrigiert; die Qualitätskontrolle listet die Zusammenstöße auf.")),
+  mk(/^Prompt built\.$/, (_m, l) => T(l, "Prompt je sestaven.", "Prompt erstellt.")),
   mk(/^Reopened: (.+)\.$/, (m, l) => T(l, `Znovu otevřeno: ${localiseTitles(m[1]!, l)}.`, `Wieder geöffnet: ${localiseTitles(m[1]!, l)}.`)),
   mk(/^(\d+) other locked decisions preserved\.$/, (m, l) => T(l, `Ostatní zamčená rozhodnutí zachována: ${m[1]}.`, `${m[1]} weitere gesperrte Entscheidungen bleiben erhalten.`)),
   mk(/^(\d+) sibling directions\.$/, (m, l) => T(l, `Alternativní směry: ${m[1]}.`, `${m[1]} alternative Richtungen.`)),

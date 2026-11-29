@@ -12,6 +12,12 @@ SONORA is a professional Beat Builder **prompt studio** for SUNO users. A guided
 
 Start from a blank canvas or from artist/song references (Reference-Led: song beats artist, multiple references are blended, names never reach the prompt). Producer Mode, Manual Mode, Prompt Refinement, Prompt Variations, Quality Control and versioned projects are included. Runs fully without any LLM or API key.
 
+**Randomiser** (start page, or the RANDOMISER command in a session) rolls every department of the blueprint with a seeded random generator and builds the prompt straight away. Every pick is locked like an accepted recommendation, so it can be unlocked, refined or continued. In a session, decisions you already locked are kept.
+
+- **Perfect** — a random main genre and sub-genre, then every department from options annotated with the same style families (sub-genre families first), with no declared conflicts, no opposed tags (slow/fast, soft/aggressive, dark/bright…) and re-rolled until Quality Control raises no warnings and the prompt is 850–950 characters. Coherence is only as good as the catalogue's family and tag annotations.
+- **Surprise** — half the departments (a seeded shuffle, never Main Genre, Sub-Genre or Final Direction) deliberately borrow from one contrasting family; the other half follow the genre. Declared conflicts are still avoided.
+- **Chaos** — every department picked independently from the whole catalogue; nothing is corrected (Quality Control lists the clashes) and a higher Weirdness is recommended outside the prompt.
+
 > **SONORA is a prompt builder only. It does not connect to SUNO**, does not generate audio and does not automate or scrape any service. Copy the prompt into your own SUNO account and set the sliders there.
 
 ## Use it online

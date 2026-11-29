@@ -149,5 +149,17 @@ check(!/travis|scott|my eyes|la flame/i.test(ref.lastDelivery.C.text), "Referenc
 writeFileSync(new URL("reference-delivery.json", out), JSON.stringify(ref.lastDelivery, null, 2));
 console.log(`\n  Prompt (${ref.lastDelivery.C.countLabel}):\n  ${ref.lastDelivery.C.text}\n`);
 
+console.log("\n4. Randomiser: a fresh beat per mode");
+for (const mode of ["perfect", "surprise", "chaos"]) {
+  for (const seed of [11, 222, 3333]) {
+    const r = await api("/api/sessions", { randomise: { mode, seed } });
+    check(r.session.questionsAsked === 0 && r.session.phase === "delivered", `${mode} ${seed}: no questions, delivered`);
+    const n = checkDelivery(r, `${mode} ${seed}`);
+    check(r.message.startsWith(`Randomiser · ${mode[0].toUpperCase()}${mode.slice(1)} (seed ${seed})`), `${mode} ${seed}: “${r.message.slice(0, 80)}…”`);
+    if (mode !== "chaos") check(n >= 850 && n <= 950, `${mode} ${seed}: ${n} characters in the 850–950 band`);
+    if (seed === 11) { console.log(`  ${mode} prompt (${r.lastDelivery.C.countLabel}): ${r.lastDelivery.C.text}`); writeFileSync(new URL(`randomiser-${mode}.json`, out), JSON.stringify({ message: r.message, delivery: r.lastDelivery }, null, 2)); }
+  }
+}
+
 console.log(failures ? `\n${failures} check(s) failed.` : "\nAll e2e checks passed.");
 process.exit(failures ? 1 : 0);

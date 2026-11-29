@@ -5,6 +5,7 @@ import { parseInput } from "@sonora/reference-analysis";
 import { client, errorMessage } from "@/lib/client";
 import { studioHref } from "@/lib/routes";
 import { useI18n } from "@/lib/i18n";
+import { RANDOMISER_MODES, newSeed, type RandomiserModeId } from "@/lib/seed";
 
 /** NEW BEAT: one input. Mode is resolved from it; the user can switch before Q1. */
 export function StartScreen() {
@@ -17,6 +18,20 @@ export function StartScreen() {
   const parsed = useMemo(() => parseInput(text), [text]);
   const auto = parsed.references.length > 0 ? "reference_led" : "blank_canvas";
   const mode = override === "auto" ? auto : override;
+
+  async function startRandom(mode: RandomiserModeId) {
+    setBusy(true); setError(null);
+    try {
+      const view = await client.startSession({ randomise: { mode, seed: newSeed() } });
+      if (view.message) {
+        try { sessionStorage.setItem(`sonora:message:${view.session.id}`, view.message); } catch { /* storage unavailable: message is optional */ }
+      }
+      router.push(studioHref(view.session.id));
+    } catch (e) {
+      setError(m(errorMessage(e)));
+      setBusy(false);
+    }
+  }
 
   async function start(blank = false) {
     setBusy(true); setError(null);
@@ -55,6 +70,22 @@ export function StartScreen() {
         <div className="flex flex-wrap gap-3">
           <button className="btn btn-primary" data-testid="start" disabled={busy || !text.trim()} onClick={() => start(false)}>{t("start.start")}</button>
           <button className="btn" data-testid="start-blank" disabled={busy} onClick={() => start(true)}>{t("start.blank")}</button>
+        </div>
+      </div>
+      <div className="panel space-y-3 p-5" data-testid="start-randomiser">
+        <div>
+          <div className="eyebrow">{t("rnd.eyebrow")}</div>
+          <h2 className="mt-1 text-lg font-semibold tracking-tight">{t("rnd.startTitle")}</h2>
+          <p className="mt-1 text-sm text-steel">{t("rnd.startBody")}</p>
+        </div>
+        <div className="grid gap-2 sm:grid-cols-3">
+          {RANDOMISER_MODES.map((mode) => (
+            <button key={mode} type="button" data-testid={`start-random-${mode}`} disabled={busy} onClick={() => void startRandom(mode)}
+              className="rounded-lg border border-graphite-raised p-3 text-left transition hover:border-steel">
+              <span className="font-medium">{t(`rnd.${mode}`)}</span>
+              <span className="mt-1 block text-xs leading-relaxed text-steel">{t(`rnd.${mode}Body`)}</span>
+            </button>
+          ))}
         </div>
       </div>
       <div className="grid gap-3 text-sm sm:grid-cols-3">

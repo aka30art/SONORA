@@ -39,6 +39,7 @@ function sourceOf(s: SessionState, c: CategoryId): string {
     case "producer": return "Producer recommendation";
     case "variation": return "Promoted variation";
     case "refinement": return `Refinement · ${p.symptom}`;
+    case "randomiser": return `Randomiser · ${p.mode === "perfect" ? "Perfect" : p.mode === "surprise" ? (p.unusual ? "Surprise (contrast)" : "Surprise (in family)") : "Chaos"}`;
   }
 }
 
