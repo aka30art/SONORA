@@ -2,7 +2,7 @@ import {
   CATEGORIES, CATEGORY_IDS, MAX_QUESTIONS, RuleViolation, applyEvent, diffBlueprints, diffPrompts, initialState, isCategoryId, snapshotFields,
   type CategoryId, type FieldValue, type PromptVersion, type SessionEvent, type SessionState,
 } from "@sonora/blueprint";
-import { CATALOGUE, buildQuestion, conflictingIds, familyScore, parseDirectInstruction, planNext, sessionFamilies, type CatalogueOption } from "@sonora/question-engine";
+import { CATALOGUE, buildQuestion, conflictingIds, conflictsWithin, familyScore, parseDirectInstruction, planNext, sessionFamilies, type CatalogueOption } from "@sonora/question-engine";
 import { analyseReferences, forbiddenNames } from "@sonora/reference-analysis";
 import { blueprintView, buildDelivery, qualityControl, compileSunoPrompt, recommendSettings, type Delivery, type QcReport, type BlueprintSectionView } from "@sonora/prompt-compiler";
 import { diagnose } from "./refinement";
@@ -254,6 +254,11 @@ export function dispatch(session: StudioSession, cmd: Command, env: Env = defaul
       return { session: advance({ ...emit(session, [{ type: "SessionReset", at }]), meta: {} }, env), message: "Session reset. Saved prompt versions are kept in the project." };
 
     case "SELECT": {
+      const clash = conflictsWithin(cmd.optionIds)[0];
+      if (clash) {
+        const [a, b] = clash.map((id) => s.openQuestion?.options.find((o) => o.id === id)?.label ?? id);
+        throw new RuleViolation("contradiction", `“${a}” contradicts “${b}”. Pick one.`);
+      }
       return { session: emit(session, [{ type: "OptionSelected", at, questionId: cmd.questionId, optionIds: cmd.optionIds }]) };
     }
     case "MANUAL": {

@@ -38,6 +38,8 @@ const LEAD_INS = [
 
 const TRAILERS = ["-style", " style", " type beat", "-type beat", " type", "-esque", "'s", "’s"];
 
+const MARK = "\u0000";
+
 export interface NameFilterResult {
   text: string;
   removed: string[];
@@ -56,10 +58,21 @@ export function filterNames(text: string, names: readonly NameEntry[]): NameFilt
     const full = new RegExp(`${lead}${base}${trail}`, flags);
     if (full.test(out)) {
       removed.push(entry.name);
-      out = out.replace(new RegExp(`${lead}${base}${trail}`, flags), " ");
+      out = out.replace(new RegExp(`${lead}${base}${trail}`, flags), MARK);
     }
   }
-  if (removed.length) out = tidyPunctuation(out);
+  if (removed.length) {
+    // Remove connective debris left around a removed name ("on", "from", "and", "feat.").
+    let prev = "";
+    while (prev !== out) {
+      prev = out;
+      out = out
+        .replace(/(?<![\p{L}])(?:on|from|in|of|the|by|with|and|feat\.?|ft\.?|x|vs\.?)\s*\u0000/giu, MARK)
+        .replace(/\u0000\s*(?:on|from|and|feat\.?|ft\.?|x|vs\.?)(?![\p{L}])/giu, MARK)
+        .replace(/\u0000(?:\s*\u0000)+/g, MARK);
+    }
+    out = tidyPunctuation(out.replace(/\u0000/g, " "));
+  }
   return { text: removed.length ? out : text, removed };
 }
 

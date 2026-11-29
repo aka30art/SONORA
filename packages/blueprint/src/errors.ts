@@ -11,7 +11,8 @@ export type RuleCode =
   | "unknown-option"
   | "no-open-question"
   | "invalid-command"
-  | "not-within-limit";
+  | "not-within-limit"
+  | "contradiction";
 
 /** Thrown whenever an action would break a master-prompt rule. */
 export class RuleViolation extends Error {

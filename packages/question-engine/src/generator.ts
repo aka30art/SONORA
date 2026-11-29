@@ -63,3 +63,13 @@ export function buildQuestion(s: SessionState, category: CategoryId, reason: str
     ...(opts.refinement ? { refinement: true } : {}),
   };
 }
+
+/** Pairs of option ids in one selection that contradict each other. */
+export function conflictsWithin(ids: readonly string[]): [string, string][] {
+  const out: [string, string][] = [];
+  for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) {
+    const a = findCatalogueOption(ids[i]!)?.option, b = findCatalogueOption(ids[j]!)?.option;
+    if (a?.conflicts?.includes(ids[j]!) || b?.conflicts?.includes(ids[i]!)) out.push([ids[i]!, ids[j]!]);
+  }
+  return out;
+}
