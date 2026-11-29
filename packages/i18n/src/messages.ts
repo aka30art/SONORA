@@ -59,7 +59,7 @@ const GROUPS: Record<string, Pair> = {
   tempo: { cs: "tempo", de: "Tempo" },
   instrumentation: { cs: "nástroje", de: "Instrumentierung" },
   drumsBass: { cs: "bicí a basy", de: "Drums und Bass" },
-  melodyHarmony: { cs: "melodie a harmonie", de: "Melodie und Harmonik" },
+  melodyHarmony: { cs: "melodie a harmonie", de: "Melodie und Harmonie" },
   atmosphereSoundDesign: { cs: "atmosféra a zvukový design", de: "Atmosphäre und Sounddesign" },
   arrangement: { cs: "aranžmá", de: "Arrangement" },
   production: { cs: "produkce", de: "Produktion" },
@@ -72,9 +72,9 @@ const EXACT: Record<string, Pair> = {
   // engine
   "Reference-Led: review the initial direction, keep the traits you want, then continue.": { cs: "Podle reference: projděte úvodní směr, ponechte si vlastnosti, které chcete, a pokračujte.", de: "Referenzbasiert: Prüfen Sie die erste Richtung, behalten Sie die gewünschten Merkmale und fahren Sie dann fort." },
   "Blank Canvas: nothing assumed.": { cs: "Čisté plátno: nic se nepředpokládá.", de: "Leere Leinwand: Nichts wird vorausgesetzt." },
-  "Producer Mode: delegated fields are proposed as recommendations.": { cs: "Režim producenta: svěřená pole se navrhují jako doporučení.", de: "Producer-Modus: Übertragene Felder werden als Empfehlungen vorgeschlagen." },
+  "Producer Mode: delegated fields are proposed as recommendations.": { cs: "Režim producenta: svěřená pole se navrhují jako doporučení.", de: "Produzenten-Modus: Übertragene Felder werden als Empfehlungen vorgeschlagen." },
   "Nothing locks until you accept.": { cs: "Nic se nezamkne, dokud to nepřijmete.", de: "Nichts wird gesperrt, bis Sie zustimmen." },
-  "Producer Mode off.": { cs: "Režim producenta vypnut.", de: "Producer-Modus aus." },
+  "Producer Mode off.": { cs: "Režim producenta vypnut.", de: "Produzenten-Modus aus." },
   "Manual Mode: write fields directly, then confirm each one.": { cs: "Ruční režim: vyplňte pole sami a každé potvrďte.", de: "Manueller Modus: Füllen Sie die Felder direkt aus und bestätigen Sie jedes einzeln." },
   "Manual Mode off.": { cs: "Ruční režim vypnut.", de: "Manueller Modus aus." },
   "No artist or song reference recognised.": { cs: "Nebyl rozpoznán žádný interpret ani skladba.", de: "Kein Künstler und kein Song erkannt." },
@@ -129,10 +129,10 @@ const EXACT: Record<string, Pair> = {
   "Intentional hybrids are fine.": { cs: "Záměrné kombinace jsou v pořádku.", de: "Bewusste Hybride sind in Ordnung." },
   "Rolling 1/32 hats at a slow tempo will smear.": { cs: "Valivé 1/32 hi-haty v pomalém tempu splývají.", de: "Rollende 1/32-Hi-Hats verschwimmen bei langsamem Tempo." },
   "Use a half-time trap tempo or a swung pocket.": { cs: "Použijte trapové half-time tempo nebo swingový groove.", de: "Verwenden Sie ein Half-Time-Trap-Tempo oder einen swingenden Groove." },
-  "Half-time feel against a four-on-the-floor kick pulls in two directions.": { cs: "Half-time pocit proti kopáku na každou dobu táhne dvěma směry.", de: "Half-Time-Feeling gegen eine Four-on-the-Floor-Kick zieht in zwei Richtungen." },
-  "Dark harmony under a bright atmosphere.": { cs: "Temná harmonie pod jasnou náladou.", de: "Dunkle Harmonik unter einer hellen Stimmung." },
+  "Half-time feel against a four-on-the-floor kick pulls in two directions.": { cs: "Dojem polovičního tempa (half-time) proti kopáku na každou dobu táhne dvěma směry.", de: "Half-Time-Gefühl gegen einen Four-on-the-Floor-Kick zieht in zwei Richtungen." },
+  "Dark harmony under a bright atmosphere.": { cs: "Temná harmonie pod jasnou náladou.", de: "Dunkle Harmonie unter einer hellen Stimmung." },
   "Choose a major or Dorian colour, or a darker atmosphere.": { cs: "Zvolte durovou nebo dórskou barvu, případně temnější náladu.", de: "Wählen Sie eine Dur- oder dorische Färbung oder eine dunklere Stimmung." },
-  "Bright harmony under a dark atmosphere.": { cs: "Jasná harmonie pod temnou náladou.", de: "Helle Harmonik unter einer dunklen Stimmung." },
+  "Bright harmony under a dark atmosphere.": { cs: "Jasná harmonie pod temnou náladou.", de: "Helle Harmonie unter einer dunklen Stimmung." },
   "Consider Aeolian, Phrygian or harmonic minor.": { cs: "Zvažte aiolskou, frygickou nebo harmonickou moll.", de: "Erwägen Sie Äolisch, Phrygisch oder harmonisches Moll." },
   "No lead identity or palette locked; SUNO will choose one.": { cs: "Není zamčená hlavní melodie ani nástroje; SUNO je zvolí samo.", de: "Weder Leitmelodie noch Klangpalette festgelegt; SUNO wählt selbst." },
   "Sub-bass and a melodic bass instrument are both leading.": { cs: "Sub-bas i melodický basový nástroj se oba derou dopředu.", de: "Sub-Bass und ein melodisches Bassinstrument führen beide." },
@@ -182,9 +182,9 @@ const EXACT: Record<string, Pair> = {
   "Your manual input": { cs: "Vaše vlastní zadání", de: "Ihre eigene Eingabe" },
   "Your direct instruction": { cs: "Váš přímý pokyn", de: "Ihre direkte Anweisung" },
   "Reference trait": { cs: "Vlastnost z reference", de: "Merkmal aus der Referenz" },
-  "Producer recommendation": { cs: "Doporučení producenta", de: "Empfehlung des Producers" },
+  "Producer recommendation": { cs: "Doporučení producenta", de: "Empfehlung des Produzenten" },
   "Promoted variation": { cs: "Povýšená varianta", de: "Übernommene Variante" },
-  "Producer Mode": { cs: "Režim producenta", de: "Producer-Modus" },
+  "Producer Mode": { cs: "Režim producenta", de: "Produzenten-Modus" },
 };
 for (const s of Object.values(SYMPTOM_COPY)) EXACT[s.explanation.en] = { cs: s.explanation.cs, de: s.explanation.de };
 
@@ -213,7 +213,7 @@ const WHOLE: Tpl[] = [
       labels.push(OPTION_COPY[meaningToOpt.get(parts.slice(i, j).join("; "))!]!.label[l]);
       i = j;
     }
-    return T(l, `Návrh producenta pro tento směr: ${labels.join("; ")}.`, `Vorschlag des Producers für diese Richtung: ${labels.join("; ")}.`);
+    return T(l, `Návrh producenta pro tento směr: ${labels.join("; ")}.`, `Vorschlag des Produzenten für diese Richtung: ${labels.join("; ")}.`);
   }),
   mk(/^From (.+?)(?:: .*)?\.$/s, (m, l) => T(l, `Z reference: ${m[1]}.`, `Aus der Referenz: ${m[1]}.`)),
   mk(/^Fix for “(.+?)”: (.+)$/s, (m, l) => {
