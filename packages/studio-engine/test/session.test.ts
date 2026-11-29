@@ -30,7 +30,7 @@ function walk(s: StudioSession, env: ReturnType<typeof testEnv>, pick: (cat: str
 
 /** A realistic dark trap session used for delivery checks. */
 const TRAP: Record<string, string[]> = {
-  genre: ["g-dark-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"],
+  genre: ["mg-trap"], subgenre: ["g-dark-trap", "sg-cinematic-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"],
   drums: ["d-punchy-kick-clap", "d-rolling-hats", "d-rimshot-shaker"], melodicIdentity: ["m-bell-motif"], bass: ["b-long-808", "b-saturated-sub"],
   atmosphere: ["a-nocturnal", "a-melancholic"], arrangement: ["ar-atmos-intro", "ar-drums-hook", "ar-mid-breakdown"], soundDesign: ["s-vinyl", "s-risers", "s-tape-stop"],
   harmony: ["h-aeolian"], productionAesthetic: ["p-warm-tape"], melodicArrangement: ["ma-counter-piano"], mixing: ["x-clean-transients", "x-wide-top"],
@@ -107,13 +107,13 @@ describe("confirm-to-lock", () => {
     const env = testEnv();
     let s = start("", env).session;
     const q = s.state.openQuestion!;
-    s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ["g-uk-drill"] }, env).session;
+    s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ["mg-drill"] }, env).session;
     expect(s.state.fields.genre.state).toBe("pending");
     expect(s.state.openQuestion!.id).toBe(q.id); // no next question until Confirm
     expect(compileSunoPrompt(s.state).text).not.toMatch(/drill/i);
     s = dispatch(s, { type: "CHANGE" }, env).session;
     expect(s.state.fields.genre.state).toBe("empty");
-    s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ["g-uk-drill"] }, env).session;
+    s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ["mg-drill"] }, env).session;
     s = dispatch(s, { type: "CONFIRM" }, env).session;
     expect(s.state.fields.genre.state).toBe("locked");
     expect(s.state.fields.genre.lockedAt).toBeTruthy();
@@ -121,7 +121,7 @@ describe("confirm-to-lock", () => {
 
   it("Producer Mode proposes but never locks", () => {
     const env = testEnv();
-    let s = answer(start("", env).session, env, ["g-deep-house"]);
+    let s = answer(start("", env).session, env, ["mg-house"]);
     s = dispatch(s, { type: "PRODUCER_MODE", enabled: true, scope: ["soundDesign", "mixing"] }, env).session;
     expect(s.state.fields.soundDesign.state).toBe("recommended");
     expect(s.state.fields.mixing.state).toBe("recommended");
@@ -182,7 +182,7 @@ describe("Reference-Led session", () => {
 
   it("REFERENCE MODE mid-session refines without touching locks", () => {
     const env = testEnv();
-    let s = answer(start("", env).session, env, ["g-boombap"]);
+    let s = answer(start("", env).session, env, ["mg-hiphop"]);
     const before = structuredClone(s.state.fields.genre);
     s = dispatch(s, { type: "REFERENCE_MODE", input: "Nujabes" }, env).session;
     expect(s.state.fields.genre).toEqual(before);
@@ -197,14 +197,14 @@ describe("Manual Mode", () => {
     let s = start("", env).session;
     s = dispatch(s, { type: "MANUAL_MODE", enabled: true }, env).session;
     const { seen } = walk(s, env, () => 1);
-    expect(seen.every((c) => ["genre", "tempo", "instrumentation"].includes(c))).toBe(true);
+    expect(seen.every((c) => ["genre", "subgenre", "tempo", "instrumentation"].includes(c))).toBe(true);
   });
 });
 
 describe("Prompt Refinement", () => {
   it("reopens only the affected fields, preserves other locks, re-verifies and diffs", () => {
     const env = testEnv();
-    let { s } = (() => { const st = start("", env).session; return walk(st, env, (c) => (["genre", "tempo", "drums", "bass"].includes(c) ? TRAP[c]! : 1)); })();
+    let { s } = (() => { const st = start("", env).session; return walk(st, env, (c) => (["genre", "subgenre", "tempo", "drums", "bass"].includes(c) ? TRAP[c]! : 1)); })();
     const first = dispatch(s, { type: "SUNO_PROMPT" }, env);
     s = first.session;
     const v1 = first.versions![0]!;
@@ -257,7 +257,7 @@ describe("compiler guarantees", () => {
     const env = testEnv();
     let s = start("", env).session;
     const q = s.state.openQuestion!;
-    s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ["g-dark-trap"] }, env).session;
+    s = dispatch(s, { type: "SELECT", questionId: q.id, optionIds: ["mg-trap"] }, env).session;
     s = dispatch(s, { type: "MANUAL", category: "genre", questionId: q.id, text: "weirdness 70%, style influence 90 percent, with eerie choirs", mode: "supplement" }, env).session;
     s = dispatch(s, { type: "CONFIRM" }, env).session;
     const text = compileSunoPrompt(s.state).text;
@@ -306,14 +306,14 @@ describe("commands", () => {
   });
   it("QUALITY CONTROL flags musical conflicts", () => {
     const env = testEnv();
-    const pick: Record<string, string[]> = { genre: ["g-lofi"], tempo: ["t-70-laidback"], drums: ["d-rolling-hats"], productionAesthetic: ["p-crisp-modern"], soundDesign: ["s-vinyl"] };
+    const pick: Record<string, string[]> = { genre: ["mg-lofi"], subgenre: ["g-lofi"], tempo: ["t-70-laidback"], drums: ["d-rolling-hats"], productionAesthetic: ["p-crisp-modern"], soundDesign: ["s-vinyl"] };
     const { s } = walk(start("", env).session, env, (c) => pick[c] ?? 1);
     const qc = dispatch(s, { type: "QUALITY_CONTROL" }, env).qc!;
     expect(qc.issues.map((i) => i.code)).toEqual(expect.arrayContaining(["hat-rate", "lofi-vs-crisp"]));
   });
   it("RESET clears creative selections for the session only", () => {
     const env = testEnv();
-    let s = answer(start("", env).session, env, ["g-uk-drill"]);
+    let s = answer(start("", env).session, env, ["mg-drill"]);
     s = dispatch(s, { type: "RESET" }, env).session;
     expect(CATEGORY_IDS.every((c) => s.state.fields[c].state === "empty")).toBe(true);
     expect(s.state.questionsAsked).toBe(1);

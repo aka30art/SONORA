@@ -21,22 +21,27 @@ const KEYWORD_FAMILIES: [RegExp, Family][] = [
   [/afro|amapiano|dancehall|reggaeton/i, "afro"], [/cinematic|orchestral|film|score|epic/i, "cinematic"],
   [/ambient|downtempo|drone/i, "ambient"], [/acoustic|live band|guitar|organic|folk/i, "organic"],
   [/experimental|glitch|idm|hyperpop/i, "experimental"],
+  [/techno/i, "techno"], [/garage|2.?step|grime|bassline/i, "garage"], [/reggae|dancehall|\bdub\b|ska\b/i, "reggae"],
+  [/latin|reggaeton|salsa|baile|cumbia|bachata|dembow/i, "latin"], [/jazz|swing|bebop/i, "jazz"], [/\bfunk|disco|boogie/i, "funk"],
+  [/rock|metal|punk|grunge|blues/i, "rock"], [/folk|country|bluegrass|americana/i, "folk"], [/gospel|church|worship/i, "gospel"],
 ];
 
 export function familiesFromText(text: string): Family[] {
   return [...new Set(KEYWORD_FAMILIES.filter(([re]) => re.test(text)).map(([, f]) => f))];
 }
 
-/** Genre families for the session, from the (locked or proposed) genre field. */
+/** Genre families for the session, from the (locked or proposed) main genre and sub-genre fields. */
 export function sessionFamilies(s: SessionState): Family[] {
-  const v = effectiveValue(s, "genre");
-  if (!v) return [];
   const fams = new Set<Family>();
-  for (const sel of v.selections) {
-    const found = CATALOGUE.genre.find((g) => g.id === sel.optionId);
-    found?.defines?.forEach((f) => fams.add(f));
+  for (const c of ["genre", "subgenre"] as const) {
+    const v = s.fields[c] ? effectiveValue(s, c) : undefined;
+    if (!v) continue;
+    for (const sel of v.selections) {
+      const found = CATALOGUE[c].find((g) => g.id === sel.optionId);
+      found?.defines?.forEach((f) => fams.add(f));
+    }
+    if (v.manual) familiesFromText(v.manual.text).forEach((f) => fams.add(f));
   }
-  if (v.manual) familiesFromText(v.manual.text).forEach((f) => fams.add(f));
   return [...fams];
 }
 

@@ -1,0 +1,267 @@
+## energy
+@e-calm-steady fam=ambient,lofi,jazz tags=calm
+Calm and steady | Peaceful energy that never spikes. | calm, steady energy that never spikes | calm and steady
+en: A peaceful, even energy from start to finish with no sudden peaks, so the music stays soothing and easy to have on in the background. || Pick it for study, sleep, lo-fi and relaxing beats.
+cs: Klidné a vyrovnané | Mírumilovná, vyrovnaná energie od začátku do konce bez náhlých vrcholů, takže hudba zůstává uklidňující a příjemná jako kulisa. || Vyberte pro beaty ke studiu, spánku, lo-fi a k relaxaci.
+de: ~Ruhig und gleichmäßig | Eine friedliche, gleichmäßige Energie von Anfang bis Ende ohne plötzliche Spitzen, sodass die Musik beruhigend bleibt und gut im Hintergrund läuft. || Wählen Sie dies für Lern-, Schlaf-, Lo-Fi- und Entspannungs-Beats.
+
+@e-euphoric-end fam=house,pop,gospel tags=bright
+Euphoric lift at the end | Everything soars in the final section. | euphoric lift in the final section | euphoric ending
+en: The track holds something back until the final section, then everything soars at once into a joyful, goosebump-raising, hands-in-the-air finale. || Pick it for trance, anthems, gospel and festival tracks.
+cs: Euforický vzlet na konci | Skladba si něco schovává až do poslední části, pak vše najednou vzlétne do radostného finále s husí kůží a rukama nad hlavou. || Vyberte pro trance, hymny, gospel a festivalové skladby.
+de: ~Euphorischer Lift am Ende | Der Track hält etwas bis zum letzten Teil zurück, dann hebt alles auf einmal zu einem fröhlichen Gänsehaut-Finale mit Händen in der Luft ab. || Wählen Sie dies für Trance, Hymnen, Gospel und Festival-Tracks.
+
+@e-no-release fam=cinematic,drill,techno,experimental tags=dark
+Tension without release | Keeps building pressure, never resolves. | constant tension that never releases | unresolved tension
+en: Pressure keeps building and the music never fully relaxes or resolves, leaving listeners on edge, gripping, uneasy and intense right to the end. || Pick it for suspense, dark drill, horror and hypnotic techno.
+cs: Napětí bez uvolnění | Tlak stále roste a hudba se nikdy plně neuvolní ani nevyřeší, takže posluchače drží v napětí, strhující, znepokojivá a intenzivní až do konce. || Vyberte pro napětí, temný drill, horor a hypnotické techno.
+de: Spannung ohne Auflösung | Der Druck baut sich ständig auf und die Musik entspannt sich nie ganz, sodass Hörer bis zum Ende angespannt, gefesselt und unruhig bleiben. || Wählen Sie dies für Spannung, dunklen Drill, Horror und hypnotischen Techno.
+
+@e-quiet-loud fam=rock,experimental,cinematic
+Quiet–loud contrast | Soft verses explode into loud sections. | quiet verses exploding into loud sections | quiet–loud
+en: Soft, quiet sections suddenly explode into loud, heavy ones and back again, a dramatic push and pull that makes every loud part hit harder. || Pick it for grunge, post-rock, alt-rock and dramatic beats.
+cs: Kontrast tiše–hlasitě | Měkké, tiché části náhle vybuchnou do hlasitých a těžkých a zase zpět, dramatické přetahování, díky kterému každá hlasitá část udeří silněji. || Vyberte pro grunge, post-rock, alternativní rock a dramatické beaty.
+de: Leise-laut-Kontrast | Weiche, leise Teile explodieren plötzlich in laute, schwere und wieder zurück, ein dramatisches Hin und Her, durch das jeder laute Teil härter trifft. || Wählen Sie dies für Grunge, Post-Rock, Alternative Rock und dramatische Beats.
+
+@e-crowd-hype fam=trap,drill,garage,latin,afro tags=aggressive
+Crowd hype | Non-stop party energy for a live room. | non-stop crowd-hype energy | crowd hype
+en: Non-stop, high party energy that keeps a crowd jumping, shouting and moving, with punchy hits and chant-ready moments throughout. || Pick it for club rap, baile funk, dancehall and festival beats.
+cs: Rozpumpovaný dav | Neutuchající, vysoká párty energie, která drží dav ve skákání, křiku a pohybu, s údernými momenty a místy pro pokřiky po celou dobu. || Vyberte pro klubový rap, baile funk, dancehall a festivalové beaty.
+de: Crowd-Hype | Pausenlose, hohe Partyenergie, die eine Menge springen, schreien und tanzen lässt, mit knackigen Hits und Momenten zum Mitrufen. || Wählen Sie dies für Club-Rap, Baile Funk, Dancehall und Festival-Beats.
+
+@e-late-drop fam=house,trap,techno
+Late drop | A long tease, then a drop well into the track. | long tease with a late drop | late drop
+en: The track teases for a long time with atmosphere and build-ups, and the big drop only lands well into the track, making the wait worth it. || Pick it for EDM, techno, trap and dramatic club tracks.
+cs: Pozdní drop | Skladba dlouho napíná atmosférou a gradacemi a velký drop přijde až hluboko ve skladbě, takže čekání stojí za to. || Vyberte pro EDM, techno, trap a dramatické klubové skladby.
+de: ~Später Drop | Der Track lockt lange mit Atmosphäre und Aufbauten, und der große Drop kommt erst tief im Track, sodass sich das Warten lohnt. || Wählen Sie dies für EDM, Techno, Trap und dramatische Club-Tracks.
+
+@e-gentle-swells fam=ambient,cinematic,rnb tags=soft
+Gentle swells | Soft waves rise and fall like breathing. | gentle swelling waves of energy | gentle swells
+en: Energy rises and falls in soft, slow waves, like breathing or the sea, never harsh but always moving, soothing and emotional. || Pick it for ambient, cinematic, R&B and dreamy beats.
+cs: Jemné vlny | Energie stoupá a klesá v měkkých, pomalých vlnách, jako dech nebo moře, nikdy drsná, ale stále v pohybu, uklidňující a emotivní. || Vyberte pro ambient, filmové, R&B a snové beaty.
+de: ~Sanfte Wellen | Die Energie steigt und fällt in weichen, langsamen Wellen wie Atmen oder das Meer, nie hart, aber immer in Bewegung, beruhigend und emotional. || Wählen Sie dies für Ambient, filmische, R&B- und verträumte Beats.
+
+@e-stop-start fam=funk,trap,experimental,drill
+Stop–start | Sudden stops and restarts keep it jumpy. | sudden stop-start breaks | stop–start
+en: The beat suddenly stops and restarts again and again, with sharp breaks and pauses that keep listeners guessing and make every restart hit hard. || Pick it for funk, trap, drill and playful, jumpy beats.
+cs: Zastavení a rozjezd | Beat se znovu a znovu náhle zastaví a znovu rozjede, s ostrými pauzami, které posluchače udržují v napětí a dodají každému novému startu sílu. || Vyberte pro funk, trap, drill a hravé, poskakující beaty.
+de: Stopp-Start | Der Beat stoppt immer wieder plötzlich und setzt neu ein, mit scharfen Pausen, die Hörer rätseln lassen und jeden Neustart hart treffen lassen. || Wählen Sie dies für Funk, Trap, Drill und verspielte, sprunghafte Beats.
+
+@e-cool-even fam=jazz,rnb,house,lofi tags=smooth
+Cool and even | Smooth, confident energy without drama. | cool, even and confident energy | cool and even
+en: A smooth, confident energy that stays cool and composed, never rushing or exploding, like a stylish late-night lounge or a long drive. || Pick it for jazz, smooth R&B, deep house and late-night beats.
+cs: Cool a vyrovnané | Hladká, sebevědomá energie, která zůstává cool a klidná, nikdy nespěchá ani nevybuchuje, jako stylový noční lounge nebo dlouhá jízda. || Vyberte pro jazz, smooth R&B, deep house a noční beaty.
+de: ~Gelassen und gleichmäßig | Eine weiche, selbstbewusste Energie, die cool und gelassen bleibt, nie hetzt oder explodiert, wie eine stilvolle Late-Night-Lounge oder eine lange Fahrt. || Wählen Sie dies für Jazz, Smooth R&B, Deep House und Late-Night-Beats.
+
+@e-circular fam=techno,ambient,afro,experimental
+Circular and hypnotic | Ends where it began, like a loop. | circular arc that ends where it began | circular arc
+en: The energy moves in a circle, building and then returning to the opening state, so the track feels like a loop or a ritual that could go on forever. || Pick it for hypnotic, ritual and meditative beats.
+cs: Kruhové a hypnotické | Energie se pohybuje v kruhu, roste a pak se vrací do počátečního stavu, takže skladba působí jako smyčka nebo rituál, který by mohl trvat věčně. || Vyberte pro hypnotické, rituální a meditativní beaty.
+de: ~Kreisförmig und hypnotisch | Die Energie bewegt sich im Kreis, baut sich auf und kehrt zum Anfangszustand zurück, sodass der Track wie ein Loop oder Ritual wirkt, das ewig weitergehen könnte. || Wählen Sie dies für hypnotische, rituelle und meditative Beats.
+
+@e-fades-away fam=ambient,cinematic,folk,rnb tags=soft
+Fades away | Energy slowly dissolves to nothing. | energy slowly dissolving into silence | fades away
+en: The energy slowly thins and dissolves until almost nothing is left, a gentle, bittersweet goodbye that lingers after the last sound. || Pick it for ambient, cinematic, folk and emotional closing tracks.
+cs: Pozvolna mizí | Energie se pomalu ztenčuje a rozpouští, až skoro nic nezbude, jemné, hořkosladké sbohem, které doznívá i po posledním zvuku. || Vyberte pro ambientní, filmové, folkové a emotivní závěrečné skladby.
+de: ~Verklingt | Die Energie dünnt langsam aus und löst sich auf, bis fast nichts übrig ist, ein sanfter, bittersüßer Abschied, der nach dem letzten Klang nachhallt. || Wählen Sie dies für Ambient, filmische, folkige und emotionale Abschluss-Tracks.
+
+@e-double-up fam=dnb,trap,house,rock tags=fast
+Doubles up at the end | The groove speeds up for the finale. | drums double up for the finale | doubles up
+en: For the final section the drums double their pace or switch to a faster groove, giving the ending a rush of excitement and adrenaline. || Pick it for DnB, trap, rock and high-energy endings.
+cs: Zdvojení na konci | V poslední části bicí zdvojnásobí tempo nebo přejdou do rychlejšího groovu, takže závěr dostane příval vzrušení a adrenalinu. || Vyberte pro DnB, trap, rock a energické závěry.
+de: Verdopplung am Ende | Im letzten Teil verdoppeln die Drums ihr Tempo oder wechseln in einen schnelleren Groove, was dem Ende einen Rausch aus Aufregung und Adrenalin gibt. || Wählen Sie dies für DnB, Trap, Rock und energiegeladene Enden.
+
+@e-halftime-drop fam=dnb,trap,garage tags=halftime
+Half-time drop | The drop suddenly slows to a heavy half-time. | heavy half-time drop | half-time drop
+en: When the drop arrives the groove suddenly slows into a heavy half-time feel, making it sound bigger, darker and more crushing than expected. || Pick it for dubstep, DnB, trap and bass-heavy club tracks.
+cs: Drop v polovičním tempu | Když přijde drop, groove se náhle zpomalí do těžkého polovičního tempa, takže zní větší, temnější a drtivější, než se čekalo. || Vyberte pro dubstep, DnB, trap a klubové skladby s těžkou basou.
+de: Halftime-Drop | Wenn der Drop kommt, verlangsamt sich der Groove plötzlich in ein schweres Halftime-Gefühl, das größer, dunkler und erdrückender klingt als erwartet. || Wählen Sie dies für Dubstep, DnB, Trap und bassschwere Club-Tracks.
+
+@e-chaotic-climax fam=experimental,rock tags=aggressive,experimental
+Chaotic climax | Builds into a wild, overwhelming peak. | builds into a chaotic, overwhelming climax | chaotic climax
+en: The track builds into a wild, overwhelming peak where layers pile up and collide, noisy and thrilling, before cutting out or collapsing. || Pick it for experimental, noise, post-rock and extreme beats.
+cs: Chaotický vrchol | Skladba se vystupňuje do divokého, ohromujícího vrcholu, kde se vrstvy hromadí a srážejí, hlučného a vzrušujícího, než se utne nebo zhroutí. || Vyberte pro experimentální, noise, post-rock a extrémní beaty.
+de: ~Chaotischer Höhepunkt | Der Track steigert sich zu einem wilden, überwältigenden Gipfel, an dem Schichten sich stapeln und kollidieren, laut und aufregend, bevor er abbricht oder zusammenbricht. || Wählen Sie dies für experimentelle, Noise-, Post-Rock- und extreme Beats.
+
+## mixing
+@x-vocal-pocket fam=trap,rnb,pop,boombap
+Vocal pocket in the mids | Space carved for a voice to sit in. | midrange pocket carved for vocals | vocal pocket
+en: The mix leaves a clear gap in the middle frequencies where a singer or rapper's voice will sit, so a topline added later sounds clear and natural. || Pick it for type beats and beats meant for vocals.
+cs: Místo pro hlas ve středech | Mix nechává ve středních frekvencích jasnou mezeru, kam se usadí hlas zpěváka nebo rappera, takže později přidaná melodie zní čistě a přirozeně. || Vyberte pro type beaty a beaty určené pro vokály.
+de: Platz für die Stimme in den Mitten | Der Mix lässt in den Mitten eine klare Lücke, in der die Stimme eines Sängers oder Rappers sitzt, sodass eine später ergänzte Topline klar und natürlich klingt. || Wählen Sie dies für Type-Beats und Beats für Vocals.
+
+@x-dry-close fam=funk,rnb,boombap,folk
+Dry and close | Little reverb, everything right in front. | dry, close mix with minimal reverb | dry and close
+en: A dry mix with very little reverb, so every instrument sounds close, direct and right in front of you, punchy, honest and intimate. || Pick it for funk, boom-bap, retro soul and intimate tracks.
+cs: Suchý a blízký | Suchý mix s velmi malým dozvukem, takže každý nástroj zní blízko, přímo a přímo před vámi, úderně, upřímně a intimně. || Vyberte pro funk, boom-bap, retro soul a intimní skladby.
+de: ~Trocken und nah | Ein trockener Mix mit sehr wenig Hall, sodass jedes Instrument nah, direkt und genau vor Ihnen klingt, knackig, ehrlich und intim. || Wählen Sie dies für Funk, Boom-Bap, Retro-Soul und intime Tracks.
+
+@x-muffled-top fam=lofi,boombap,ambient tags=lofi,warm
+Muffled, rolled-off top | Soft, dark highs like an old record. | muffled, rolled-off top end | muffled top
+en: The high frequencies are gently rolled off so the mix sounds soft, muffled and warm, like an old record or music coming through a wall. || Pick it for lo-fi, dusty boom-bap and cosy ambient beats.
+cs: Přidušené výšky | Vysoké frekvence jsou jemně utlumené, takže mix zní měkce, přidušeně a hřejivě, jako stará deska nebo hudba zpoza zdi. || Vyberte pro lo-fi, zaprášený boom-bap a útulné ambientní beaty.
+de: ~Gedämpfte Höhen | Die hohen Frequenzen sind sanft abgesenkt, sodass der Mix weich, dumpf und warm klingt wie eine alte Platte oder Musik durch eine Wand. || Wählen Sie dies für Lo-Fi, staubigen Boom-Bap und gemütliche Ambient-Beats.
+
+@x-bright-air fam=pop,house,ambient tags=bright,crisp
+Bright with air | Sparkling, open high end. | bright, airy top end with sparkle | bright air
+en: A bright, sparkling high end with plenty of air, so cymbals, pads and details shimmer and the whole mix feels open, fresh and modern. || Pick it for pop, house, ambient and glossy beats.
+cs: Jasný a vzdušný | Jasné, jiskřivé výšky se spoustou vzduchu, takže činely, plochy i detaily se třpytí a celý mix působí otevřeně, svěže a moderně. || Vyberte pro pop, house, ambient a lesklé beaty.
+de: ~Hell mit Luft | Helle, funkelnde Höhen mit viel Luft, sodass Becken, Flächen und Details schimmern und der ganze Mix offen, frisch und modern wirkt. || Wählen Sie dies für Pop, House, Ambient und glänzende Beats.
+
+@x-kick-punch fam=house,techno,boombap,rock
+Kick-led punch | The kick drum is the loudest, punchiest thing. | punchy kick-led balance | kick-led punch
+en: The kick drum leads the whole mix, the loudest and punchiest element, so every beat thumps in your chest and drives the track forward. || Pick it for house, techno, rock and boom-bap.
+cs: Úderný kopák v čele | Kopák vede celý mix jako nejhlasitější a nejúdernější prvek, takže každá doba duní v hrudi a žene skladbu dopředu. || Vyberte pro house, techno, rock a boom-bap.
+de: ~Kick-geführter Punch | Die Kickdrum führt den ganzen Mix an, das lauteste und knackigste Element, sodass jeder Schlag in der Brust pocht und den Track antreibt. || Wählen Sie dies für House, Techno, Rock und Boom-Bap.
+
+@x-808-forward fam=trap,drill tags=808
+808 forward | The 808 dominates and shakes the speakers. | 808 forward and dominant in the mix | 808 forward
+en: The 808 bass sits loud and forward, dominating the mix and shaking the speakers, while everything else makes room around it. || Pick it for trap, drill, phonk and car-speaker beats.
+cs: 808 vpředu | Basa 808 je hlasitá a vpředu, ovládá mix a třese reproduktory, zatímco vše ostatní jí dělá místo. || Vyberte pro trap, drill, phonk a beaty do auta.
+de: 808 im Vordergrund | Der 808-Bass sitzt laut und vorn, dominiert den Mix und lässt die Lautsprecher beben, während alles andere ihm Platz macht. || Wählen Sie dies für Trap, Drill, Phonk und Autolautsprecher-Beats.
+
+@x-reverb-wash fam=ambient,rock,rnb tags=wide,soft
+Reverb-washed | Everything bathed in big, dreamy reverb. | everything washed in deep, dreamy reverb | reverb-washed
+en: The whole mix is bathed in big, dreamy reverb so the sounds blur into one another, distant and hazy, like music heard through fog. || Pick it for shoegaze, dream pop, ambient and dreamy R&B.
+cs: Zalité dozvukem | Celý mix je zalitý velkým, snovým dozvukem, takže zvuky splývají, vzdálené a mlhavé, jako hudba slyšená skrz mlhu. || Vyberte pro shoegaze, dream pop, ambient a snové R&B.
+de: ~In Hall getaucht | Der ganze Mix badet in großem, verträumtem Hall, sodass die Klänge ineinander verschwimmen, fern und dunstig wie Musik durch Nebel. || Wählen Sie dies für Shoegaze, Dream Pop, Ambient und verträumten R&B.
+
+@x-room-bleed fam=rock,jazz,funk,organic tags=organic
+Live-room bleed | Instruments heard through each other's mics. | natural live-room bleed between instruments | room bleed
+en: Instruments are heard faintly through each other's microphones, like a band recorded live in one room, glued together, warm and natural. || Pick it for live jazz, funk, rock and band recordings.
+cs: Přeslechy živé místnosti | Nástroje jsou slabě slyšet i v mikrofonech ostatních, jako kapela nahraná naživo v jedné místnosti, slepené dohromady, hřejivé a přirozené. || Vyberte pro živý jazz, funk, rock a kapelové nahrávky.
+de: Raumübersprechen | Instrumente sind leise über die Mikrofone der anderen zu hören, wie eine live in einem Raum aufgenommene Band, verschmolzen, warm und natürlich. || Wählen Sie dies für Live-Jazz, Funk, Rock und Band-Aufnahmen.
+
+@x-headphone-pan fam=experimental,ambient,lofi tags=wide
+Headphone panning | Sounds move around your head. | detailed headphone panning with moving sounds | headphone panning
+en: Sounds move and swirl around your head from left to right and back, detailed and immersive, designed to be enjoyed on good headphones. || Pick it for psychedelic, ambient, experimental and detailed lo-fi beats.
+cs: Panorama pro sluchátka | Zvuky se pohybují a víří kolem hlavy zleva doprava a zpět, detailní a pohlcující, navržené pro poslech v kvalitních sluchátkách. || Vyberte pro psychedelické, ambientní, experimentální a detailní lo-fi beaty.
+de: Kopfhörer-Panning | Klänge bewegen und wirbeln von links nach rechts und zurück um Ihren Kopf, detailliert und immersiv, gemacht für gute Kopfhörer. || Wählen Sie dies für psychedelische, ambiente, experimentelle und detaillierte Lo-Fi-Beats.
+
+@x-gritty-mids fam=rock,boombap,experimental tags=aggressive
+Gritty midrange | Crunchy, aggressive middle frequencies. | gritty, saturated midrange | gritty mids
+en: The middle frequencies are crunchy and saturated, so guitars, drums and synths bite with an aggressive, raw edge that cuts through any speaker. || Pick it for rock, gritty boom-bap and aggressive beats.
+cs: Drsné středy | Střední frekvence jsou chrupavé a saturované, takže kytary, bicí i syntezátory koušou agresivní, syrovou hranou, která pronikne jakýmkoli reproduktorem. || Vyberte pro rock, drsný boom-bap a agresivní beaty.
+de: ~Raue Mitten | Die mittleren Frequenzen sind knackig und gesättigt, sodass Gitarren, Drums und Synths mit aggressiver, roher Kante beißen, die durch jeden Lautsprecher dringt. || Wählen Sie dies für Rock, rauen Boom-Bap und aggressive Beats.
+
+@x-scooped fam=house,dnb,rock,experimental
+Scooped mids | Big lows and highs, thin middle. | scooped mids with heavy lows and highs | scooped mids
+en: The middle frequencies are pulled back so the low end and the highs feel huge, a heavy, hollow, exciting sound common in metal and EDM. || Pick it for metal, EDM, DnB and big-sounding club tracks.
+cs: Potlačené středy | Střední frekvence jsou staženy, takže basy i výšky působí obrovsky, těžký, dutý, vzrušující zvuk běžný v metalu a EDM. || Vyberte pro metal, EDM, DnB a mohutně znějící klubové skladby.
+de: ~Abgesenkte Mitten | Die Mitten sind zurückgenommen, sodass Bässe und Höhen riesig wirken, ein schwerer, hohler, aufregender Klang, typisch für Metal und EDM. || Wählen Sie dies für Metal, EDM, DnB und groß klingende Club-Tracks.
+
+@x-vintage-balance fam=funk,rnb,rock,jazz tags=retro,warm
+Vintage 1970s balance | Warm, round, gently compressed. | warm, round vintage 1970s mix balance | vintage balance
+en: A warm, round balance like a classic 1970s record, gently compressed, with soft highs and a full midrange where every instrument has its own place. || Pick it for retro soul, funk, disco and classic rock.
+cs: Vintage vyvážení 70. let | Hřejivé, kulaté vyvážení jako klasická deska ze 70. let, jemně komprimované, s měkkými výškami a plnými středy, kde má každý nástroj své místo. || Vyberte pro retro soul, funk, disco a klasický rock.
+de: Vintage-Balance der 1970er | Eine warme, runde Balance wie eine klassische Platte der 1970er, sanft komprimiert, mit weichen Höhen und vollen Mitten, in denen jedes Instrument seinen Platz hat. || Wählen Sie dies für Retro-Soul, Funk, Disco und klassischen Rock.
+
+@x-crisp-hats fam=trap,drill,garage tags=crisp
+Crisp, forward hi-hats | Sharp hats cut through the top. | crisp, forward hi-hats | crisp hats
+en: The hi-hats are crisp, sharp and forward in the mix, slicing through the top so every roll and skip is heard clearly, even on phone speakers. || Pick it for trap, drill, garage and bouncy beats.
+cs: Ostré hi-haty vpředu | Hi-haty jsou ostré, jasné a v mixu vpředu, prořezávají výšky, takže je každý vír i přeskok jasně slyšet i na reproduktoru telefonu. || Vyberte pro trap, drill, garage a pružné beaty.
+de: ~Knackige Hi-Hats im Vordergrund | Die Hi-Hats sind knackig, scharf und vorn im Mix und schneiden durch die Höhen, sodass jeder Roll und Skip klar zu hören ist, auch über Handylautsprecher. || Wählen Sie dies für Trap, Drill, Garage und federnde Beats.
+
+@x-light-low fam=folk,jazz,ambient,organic tags=acoustic
+Light, natural low end | Gentle bass, nothing boomy. | light, natural low end | light low end
+en: A gentle, natural low end where the bass supports the music without booming, keeping the mix light, open and true to acoustic instruments. || Pick it for folk, jazz, acoustic and ambient tracks.
+cs: Lehké, přirozené basy | Jemné, přirozené basy, kde basa hudbu podporuje bez dunění, takže mix zůstává lehký, otevřený a věrný akustickým nástrojům. || Vyberte pro folk, jazz, akustické a ambientní skladby.
+de: ~Leichter, natürlicher Tiefbass | Ein sanfter, natürlicher Tiefbass, bei dem der Bass die Musik trägt, ohne zu dröhnen, und den Mix leicht, offen und nah an akustischen Instrumenten hält. || Wählen Sie dies für Folk, Jazz, akustische und ambiente Tracks.
+
+## finalDirection
+@f-no-808 conflicts=x-808-forward
+No 808s | Keep the low end off the trap 808. | no 808s, use another bass source | no 808s
+en: Tell the track to avoid the booming trap 808 and use another bass sound instead, useful when you want something less like typical modern rap. || Pick it for organic, retro, rock or jazz-led beats.
+cs: Žádné 808 | Řekněte skladbě, ať se vyhne dunivé trapové basě 808 a použije jiný basový zvuk, užitečné, když chcete něco méně podobného typickému modernímu rapu. || Vyberte pro organické, retro, rockové nebo jazzové beaty.
+de: ~Keine 808s | Sagen Sie dem Track, die dröhnende Trap-808 zu meiden und einen anderen Basssound zu nutzen, nützlich, wenn es weniger nach typischem modernem Rap klingen soll. || Wählen Sie dies für organische, retro, rock- oder jazzgeführte Beats.
+
+@f-hook-early fam=pop,trap,afro,latin
+Hook within 15 seconds | Get to the catchiest part fast. | main hook within the first 15 seconds | early hook
+en: The catchiest part of the track arrives within the first fifteen seconds, so listeners are grabbed straight away, ideal for short videos and streaming. || Pick it for pop, rap, social media and playlist-ready beats.
+cs: Hook do 15 vteřin | Nejchytlavější část skladby přijde během prvních patnácti vteřin, takže posluchače chytí hned, ideální pro krátká videa a streamování. || Vyberte pro pop, rap, sociální sítě a beaty do playlistů.
+de: Hook in 15 Sekunden | Der eingängigste Teil des Tracks kommt in den ersten fünfzehn Sekunden, sodass Hörer sofort gepackt werden, ideal für kurze Videos und Streaming. || Wählen Sie dies für Pop, Rap, Social Media und playlisttaugliche Beats.
+
+@f-clean-ending
+Clean, definite ending | A proper final hit instead of a fade. | clean, definite ending on a final hit | clean ending
+en: The track finishes with a clear, definite final hit or chord instead of fading out or cutting off, so it feels complete and easy to edit. || Pick it for any beat that should end neatly and professionally.
+cs: Čistý, jasný konec | Skladba skončí jasným, rozhodným posledním úderem nebo akordem místo zeslabení či useknutí, takže působí uceleně a snadno se stříhá. || Vyberte pro každý beat, který má končit úhledně a profesionálně.
+de: ~Sauberes, klares Ende | Der Track endet mit einem klaren, eindeutigen Schlussschlag oder Akkord statt auszublenden oder abzubrechen, sodass er vollständig wirkt und leicht zu schneiden ist. || Wählen Sie dies für jeden Beat, der sauber und professionell enden soll.
+
+@f-phone-friendly fam=pop,trap,afro
+Phone-speaker friendly | Still sounds good on small speakers. | mid-forward balance that translates to phone speakers | phone-speaker friendly
+en: The track is shaped so it still sounds full and clear on a phone or laptop speaker, with the important parts in the middle frequencies. || Pick it for social media, short-form content and casual listening.
+cs: Dobře zní na telefonu | Skladba je tvarovaná tak, aby zněla plně a jasně i na reproduktoru telefonu nebo notebooku, s důležitými částmi ve středních frekvencích. || Vyberte pro sociální sítě, krátký obsah a běžný poslech.
+de: ~Handylautsprecher-tauglich | Der Track ist so geformt, dass er auch über Handy- oder Laptop-Lautsprecher voll und klar klingt, mit den wichtigen Teilen in den Mitten. || Wählen Sie dies für Social Media, Kurzform-Inhalte und beiläufiges Hören.
+
+@f-minimal-fx tags=conventional
+Minimal effects | Keep the sound natural and uncluttered. | minimal effects, natural and uncluttered | minimal FX
+en: Keep effects such as risers, sweeps and stutters to a minimum, so the instruments and groove speak for themselves, natural and uncluttered. || Pick it for organic, classic or timeless-sounding beats.
+cs: Minimum efektů | Efekty jako stoupání, filtrové přechody a zadrhávání omezte na minimum, aby nástroje a groove mluvily samy za sebe, přirozeně a přehledně. || Vyberte pro organické, klasické nebo nadčasově znějící beaty.
+de: ~Minimale Effekte | Effekte wie Riser, Sweeps und Stotterer auf ein Minimum beschränken, damit Instrumente und Groove für sich sprechen, natürlich und aufgeräumt. || Wählen Sie dies für organische, klassische oder zeitlos klingende Beats.
+
+@f-era-authentic fam=funk,rock,jazz,boombap,synthwave tags=retro
+Era-authentic | Sound truly like the chosen decade. | era-authentic sounds and techniques only | era-authentic
+en: Use only sounds and techniques that really existed in the chosen style's era, so a 70s funk or 90s boom-bap beat sounds genuinely of its time. || Pick it for retro, vintage and throwback beats.
+cs: Věrné době | Používejte jen zvuky a postupy, které ve zvolené éře stylu opravdu existovaly, aby funk 70. let nebo boom-bap 90. let zněl skutečně dobově. || Vyberte pro retro, vintage a nostalgické beaty.
+de: ~Epochentreu | Nur Klänge und Techniken verwenden, die es in der Ära des gewählten Stils wirklich gab, damit ein Funk der 70er oder ein Boom-Bap der 90er echt nach seiner Zeit klingt. || Wählen Sie dies für retro, Vintage- und Throwback-Beats.
+
+@f-acoustic-only fam=folk,organic,jazz tags=acoustic,organic conflicts=f-electronic-only
+Acoustic instruments only | No synths or drum machines. | acoustic instruments only, no synths | acoustic only
+en: Use only real acoustic instruments such as guitars, pianos, strings and live drums, with no synthesisers or drum machines, for a natural, organic sound. || Pick it for folk, jazz, acoustic and unplugged beats.
+cs: Jen akustické nástroje | Používejte jen skutečné akustické nástroje jako kytary, klavíry, smyčce a živé bicí, bez syntezátorů a bicích automatů, pro přirozený, organický zvuk. || Vyberte pro folk, jazz, akustické a unplugged beaty.
+de: ~Nur akustische Instrumente | Nur echte akustische Instrumente wie Gitarren, Klaviere, Streicher und Live-Drums verwenden, ohne Synthesizer oder Drumcomputer, für einen natürlichen, organischen Klang. || Wählen Sie dies für Folk, Jazz, akustische und Unplugged-Beats.
+
+@f-electronic-only fam=techno,house,synthwave,experimental tags=electronic conflicts=f-acoustic-only
+Electronic sounds only | Synths and drum machines, no live instruments. | electronic sounds only, no live instruments | electronic only
+en: Use only synthesisers, drum machines and electronic sounds, with no live instruments, for a pure, machine-made sound. || Pick it for techno, house, synthwave and electronic club beats.
+cs: Jen elektronické zvuky | Používejte jen syntezátory, bicí automaty a elektronické zvuky bez živých nástrojů pro čistý, strojově vyrobený zvuk. || Vyberte pro techno, house, synthwave a elektronické klubové beaty.
+de: ~Nur elektronische Klänge | Nur Synthesizer, Drumcomputer und elektronische Klänge verwenden, ohne Live-Instrumente, für einen reinen, maschinengemachten Sound. || Wählen Sie dies für Techno, House, Synthwave und elektronische Club-Beats.
+
+@f-steady-dancers fam=house,techno,afro,latin,garage
+Steady for dancers | Never lose the groove dancers follow. | steady groove for dancers throughout | steady for dancers
+en: Keep a steady, danceable groove from start to end with no sudden stops or tempo changes, so dancers never lose the beat. || Pick it for club, Afro, Latin and dance tracks.
+cs: Stálý rytmus pro tanečníky | Udržujte stálý, taneční groove od začátku do konce bez náhlých zastavení nebo změn tempa, aby tanečníci nikdy neztratili rytmus. || Vyberte pro klubové, afro, latinské a taneční skladby.
+de: ~Gleichmäßig für Tanzende | Einen gleichmäßigen, tanzbaren Groove vom Anfang bis zum Ende halten, ohne plötzliche Stopps oder Tempowechsel, damit Tanzende nie den Beat verlieren. || Wählen Sie dies für Club-, Afro-, Latin- und Tanz-Tracks.
+
+@f-one-tempo conflicts=ar-beat-switch
+One tempo throughout | No speed changes or beat switches. | one tempo throughout, no beat switch | one tempo
+en: The track stays at the same speed from start to finish with no beat switches or tempo changes, making it easier to rap over, dance to or loop. || Pick it for type beats, DJ tools and content.
+cs: Jedno tempo po celou dobu | Skladba drží stejnou rychlost od začátku do konce bez změn beatu nebo tempa, takže se na ni snáz rapuje, tancuje nebo se dá smyčkovat. || Vyberte pro type beaty, DJské nástroje a obsah.
+de: ~Ein Tempo durchgehend | Der Track bleibt von Anfang bis Ende im selben Tempo ohne Beatwechsel oder Tempoänderung, sodass man leichter darüber rappt, tanzt oder ihn loopt. || Wählen Sie dies für Type-Beats, DJ-Tools und Content.
+
+@f-rap-pockets fam=trap,drill,boombap
+Rap-friendly pockets | Room for bars in every section. | rap-friendly pockets with room for bars | rap pockets
+en: The beat leaves clear rhythmic gaps and a steady pocket in every section so a rapper can ride it easily, without busy melodies fighting the bars. || Pick it for type beats and anything made for rap.
+cs: Místo pro rap | Beat nechává v každé části jasné rytmické mezery a stálou kapsu, aby po něm rapper snadno jel bez rušných melodií, které by se se slokami praly. || Vyberte pro type beaty a vše, co je pro rap.
+de: Rap-Pockets | Der Beat lässt in jedem Teil klare rhythmische Lücken und einen stabilen Pocket, damit ein Rapper leicht darauf fahren kann, ohne dass hektische Melodien mit den Bars kämpfen. || Wählen Sie dies für Type-Beats und alles für Rap.
+
+@f-signature-motif
+Signature motif | One memorable idea that ties it together. | one memorable signature motif throughout | signature motif
+en: Build the whole track around one short, memorable motif that returns in different forms, so people remember the beat after one listen. || Pick it for any beat that needs a strong, recognisable identity.
+cs: Typický motiv | Postavte celou skladbu na jednom krátkém, zapamatovatelném motivu, který se vrací v různých podobách, aby si lidé beat zapamatovali po jednom poslechu. || Vyberte pro každý beat, který potřebuje silnou, poznatelnou identitu.
+de: ~Markantes Motiv | Den ganzen Track um ein kurzes, einprägsames Motiv bauen, das in verschiedenen Formen zurückkehrt, damit man sich den Beat nach einem Hören merkt. || Wählen Sie dies für jeden Beat, der eine starke, wiedererkennbare Identität braucht.
+
+@f-end-big conflicts=f-end-soft
+End big | Finish on the biggest moment. | finish on the biggest, fullest section | end big
+en: Save the biggest, fullest moment for the very end, so the track finishes at its peak, powerful and satisfying, instead of winding down. || Pick it for anthems, cinematic builds and high-energy tracks.
+cs: Velký konec | Nechte největší a nejplnější chvíli až na úplný konec, aby skladba skončila na vrcholu, mocně a uspokojivě, místo aby doznívala. || Vyberte pro hymny, filmové gradace a energické skladby.
+de: ~Groß enden | Den größten, vollsten Moment für das Ende aufheben, damit der Track auf seinem Höhepunkt endet, kraftvoll und befriedigend, statt auszuklingen. || Wählen Sie dies für Hymnen, filmische Steigerungen und energiegeladene Tracks.
+
+@f-end-soft conflicts=f-end-big
+End softly | Wind down to a gentle close. | wind down to a gentle, soft close | end softly
+en: Let the track wind down gently at the end, stripping back to a few soft sounds for a calm, reflective close rather than a big finish. || Pick it for ambient, R&B, lo-fi and emotional beats.
+cs: Jemný konec | Nechte skladbu na konci jemně doznít a ztenčit se na pár měkkých zvuků pro klidný, přemítavý závěr místo velkého finále. || Vyberte pro ambient, R&B, lo-fi a emotivní beaty.
+de: ~Sanft enden | Den Track am Ende sanft ausklingen lassen, reduziert auf wenige weiche Klänge, für einen ruhigen, nachdenklichen Schluss statt eines großen Finales. || Wählen Sie dies für Ambient, R&B, Lo-Fi und emotionale Beats.
+
+@f-avoid-edm-cliches fam=experimental,ambient,organic tags=experimental
+Avoid EDM clichés | No obvious risers, builds or drops. | avoid EDM clichés such as risers and big drops | no EDM clichés
+en: Steer away from familiar EDM tricks such as white-noise risers, snare build-ups and big drops, so the track feels fresher and less predictable. || Pick it for experimental, organic and leftfield beats.
+cs: Bez EDM klišé | Vyhněte se známým EDM trikům jako stoupající bílý šum, gradace virblu a velké dropy, aby skladba působila svěžeji a méně předvídatelně. || Vyberte pro experimentální, organické a nekonvenční beaty.
+de: ~Keine EDM-Klischees | Bekannte EDM-Tricks wie Weißrausch-Riser, Snare-Aufbauten und große Drops vermeiden, damit der Track frischer und weniger vorhersehbar wirkt. || Wählen Sie dies für experimentelle, organische und Leftfield-Beats.
+
+## energy
+@e-hook-surge fam=pop,trap,afro,rock
+Surges at every hook | Energy jumps for each hook, settles in verses. | energy surging at every hook and settling in verses | hook surges
+en: Every time the hook arrives the energy jumps up with extra drums and layers, then settles back down for the verses, so each hook feels like a lift. || Pick it for pop, rap and song-shaped beats.
+cs: Nápor v každém hooku | Pokaždé, když přijde hook, energie vyskočí s dalšími bicími a vrstvami a ve slokách se zase usadí, takže každý hook působí jako vzlet. || Vyberte pro pop, rap a beaty ve tvaru písně.
+de: Schub bei jedem Hook | Jedes Mal, wenn der Hook kommt, springt die Energie mit zusätzlichen Drums und Schichten nach oben und beruhigt sich in den Strophen, sodass jeder Hook wie ein Lift wirkt. || Wählen Sie dies für Pop, Rap und liedförmige Beats.

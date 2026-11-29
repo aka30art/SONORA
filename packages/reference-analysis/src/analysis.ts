@@ -107,7 +107,7 @@ function genericTraits(text: string): TraitSet {
   const notes: TraitSet["notes"] = {};
   for (const fam of familiesFromText(text)) {
     const g = CATALOGUE.genre.find((x) => x.defines?.[0] === fam) ?? CATALOGUE.genre.find((x) => x.defines?.includes(fam));
-    if (g) { (options.genre ??= []).push(g.id); notes.genre = "genre word in the reference text — confirm"; }
+    if (g && !(options.genre ?? []).includes(g.id)) { (options.genre ??= []).push(g.id); notes.genre = "genre word in the reference text — confirm"; }
   }
   for (const [re, cat, opt, why] of TITLE_HINTS) {
     if (re.test(text) && !(options[cat] ?? []).includes(opt)) { (options[cat] ??= []).push(opt); notes[cat] = `${why} — inferred, confirm or replace`; }

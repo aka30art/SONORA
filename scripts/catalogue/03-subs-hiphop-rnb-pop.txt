@@ -1,0 +1,216 @@
+## subgenre
+@sg-golden-era mains=mg-hiphop tags=organic,conventional
+Golden-era 90s hip-hop | Crunchy sampled drums, jazzy loops and the classic 90s New York pocket. | golden-era 90s hip-hop | 90s hip-hop
+en: The classic 1990s New York sound: crunchy sampled drums, jazzy or soulful loops, deep basslines and a confident head-nod pocket. || Pick it for timeless, lyrical rap beats.
+cs: Hip-hop zlaté éry 90. let | Klasický newyorský zvuk 90. let: chrupavé samplované bicí, jazzové nebo soulové smyčky, hluboké basové linky a sebevědomý kývavý groove. || Vyberte pro nadčasové, textařské rapové beaty.
+de: Golden-Era-Hip-Hop der 90er | Der klassische New-York-Sound der 1990er: knusprige gesampelte Drums, jazzige oder soulige Loops, tiefe Basslines und ein selbstbewusster Kopfnick-Groove. || Wählen Sie dies für zeitlose, textstarke Rap-Beats.
+
+@sg-g-funk mains=mg-hiphop,mg-funk tags=warm
+West Coast G-funk | Whining synth leads, funky bass and laid-back California bounce. | West Coast G-funk | G-funk
+en: The laid-back 1990s California sound: high, whining synth leads, rubbery funk bass, smooth keys and a slow, rolling bounce made for cruising. || Pick it for sunny, low-rider rap beats.
+cs: G-funk ze západního pobřeží | Pohodový kalifornský zvuk 90. let: vysoké, kňučivé syntezátorové linky, gumová funková basa, hladké klávesy a pomalý, valivý švih na projížďky. || Vyberte pro slunečné rapové beaty do lowrideru.
+de: West-Coast-G-Funk | Der entspannte Kalifornien-Sound der 1990er: hohe, jaulende Synth-Leads, gummiartiger Funk-Bass, weiche Keys und ein langsamer, rollender Bounce zum Cruisen. || Wählen Sie dies für sonnige Lowrider-Rap-Beats.
+
+@sg-jazz-rap mains=mg-hiphop,mg-jazz tags=organic
+Jazz rap | Hip-hop drums under jazz samples, upright bass and horns. | jazz rap | jazz rap
+en: Hip-hop drums under jazz samples or live jazz playing: upright bass, muted trumpet, piano and smooth chords. Smart, warm and relaxed. || Pick it for thoughtful, cool, musical rap beats.
+cs: Jazz rap | Hip-hopové bicí pod jazzovými samply nebo živým jazzem: kontrabas, trubka s dusítkem, piano a hladké akordy. Chytré, hřejivé a uvolněné. || Vyberte pro přemýšlivé, cool a muzikální rapové beaty.
+de: Jazz-Rap | Hip-Hop-Drums unter Jazz-Samples oder live gespieltem Jazz: Kontrabass, gedämpfte Trompete, Klavier und weiche Akkorde. Klug, warm und entspannt. || Wählen Sie dies für nachdenkliche, coole, musikalische Rap-Beats.
+
+@sg-crunk mains=mg-hiphop,mg-trap,mg-phonk tags=aggressive
+Southern hip-hop / crunk | Rowdy Southern beats with chant hooks, synth stabs and big 808s. | Southern crunk | crunk
+en: Rowdy, high-energy Southern rap with shouted chant hooks, simple synth stabs and pounding 808s. Built for clubs and getting hyped. || Pick it for loud, party-starting rap beats.
+cs: Jižanský hip-hop / crunk | Divoký, energický jižanský rap s pokřikovanými refrény, jednoduchými syntezátorovými údery a dunícími 808. Stvořený pro kluby a nabuzení. || Vyberte pro hlasité rapové beaty, které rozjedou párty.
+de: Südstaaten-Hip-Hop / Crunk | Wilder, energiegeladener Südstaaten-Rap mit geschrienen Chant-Hooks, einfachen Synth-Stabs und stampfenden 808s. Gemacht für Clubs und zum Aufheizen. || Wählen Sie dies für laute Rap-Beats, die die Party starten.
+
+@sg-bounce mains=mg-hiphop,mg-club tags=fast
+New Orleans bounce | Fast call-and-response party rap on the Triggerman beat. | New Orleans bounce | bounce
+en: Fast, party-focused rap from New Orleans built on the chopped Triggerman drum loop, with chanted call-and-response hooks and a non-stop bounce. || Pick it for twerk-ready party beats.
+cs: Bounce z New Orleans | Rychlý párty rap z New Orleans postavený na rozsekané bicí smyčce Triggerman, s pokřikovanými refrény ve stylu výzva–odpověď a nepřetržitým poskakováním. || Vyberte pro párty beaty připravené na twerk.
+de: New-Orleans-Bounce | Schneller, partyorientierter Rap aus New Orleans auf dem gechoppten Triggerman-Drumloop, mit gerufenen Call-and-Response-Hooks und ununterbrochenem Bounce. || Wählen Sie dies für twerktaugliche Party-Beats.
+
+@sg-abstract-hiphop mains=mg-hiphop,mg-electronic tags=experimental
+Abstract hip-hop | Off-grid drums, strange samples and experimental textures. | abstract experimental hip-hop | abstract hip-hop
+en: Hip-hop that breaks the rules: off-grid, wonky drums, strange chopped samples and unusual textures. Artistic, unpredictable and full of character. || Pick it for left-field, creative rap beats.
+cs: Abstraktní hip-hop | Hip-hop, který porušuje pravidla: bicí mimo mřížku, kostrbatý rytmus, podivné rozsekané samply a neobvyklé textury. Umělecký, nepředvídatelný a plný charakteru. || Vyberte pro neotřelé, kreativní rapové beaty.
+de: ~Abstrakter Hip-Hop | Hip-Hop, der die Regeln bricht: schiefe Drums neben dem Raster, seltsame gechoppte Samples und ungewöhnliche Texturen. Künstlerisch, unberechenbar und voller Charakter. || Wählen Sie dies für unkonventionelle, kreative Rap-Beats.
+
+@sg-memphis mains=mg-hiphop,mg-phonk tags=dark,lofi
+Memphis rap | Lo-fi, eerie 90s tape beats with cowbells and dark chants. | lo-fi Memphis rap | Memphis rap
+en: The dark 1990s underground sound of Memphis: lo-fi tape beats, eerie synths, cowbells, hard 808s and chanted, haunted vocal hooks. The root of phonk. || Pick it for grimy, horror-tinged rap beats.
+cs: Memphiský rap | Temný undergroundový zvuk Memphisu 90. let: lo-fi beaty z pásky, strašidelné syntezátory, kravské zvonce, tvrdé 808 a pokřikované, přízračné vokální refrény. Kořen phonku. || Vyberte pro špinavé rapové beaty s hororovým nádechem.
+de: Memphis-Rap | Der dunkle Underground-Sound aus Memphis der 1990er: Lo-Fi-Tape-Beats, unheimliche Synths, Cowbells, harte 808s und gerufene, gespenstische Vocal-Hooks. Die Wurzel des Phonk. || Wählen Sie dies für dreckige Rap-Beats mit Horror-Touch.
+
+@sg-grime mains=mg-hiphop,mg-ukg tags=aggressive,electronic
+Grime | Raw London beats at 140 BPM with icy synths and square-wave bass. | grime | grime
+en: Raw, electronic London rap music at around 140 BPM, with icy synth stabs, buzzing square-wave bass and sparse, jittery drums for fast MCs. || Pick it for sharp, aggressive UK rap.
+cs: Grime | Syrová elektronická londýnská rapová hudba kolem 140 BPM s ledovými syntezátorovými údery, bzučivou basou a řídkými, neklidnými bicími pro rychlé MC. || Vyberte pro ostrý, agresivní britský rap.
+de: Grime | Rohe, elektronische Londoner Rap-Musik um 140 BPM mit eisigen Synth-Stabs, summendem Rechteck-Bass und sparsamen, nervösen Drums für schnelle MCs. || Wählen Sie dies für scharfen, aggressiven UK-Rap.
+
+@sg-drumless mains=mg-hiphop,mg-lofi tags=organic,soft
+Drumless hip-hop | A looped soul or jazz sample with no drums at all. | drumless sample-based hip-hop | drumless hip-hop
+en: Hip-hop with no drums: just a haunting, looped soul, jazz or film sample that carries everything, leaving total focus on the words. || Pick it for raw, intimate, lyric-first rap.
+cs: Hip-hop bez bicích | Hip-hop úplně bez bicích: jen podmanivá opakovaná soulová, jazzová nebo filmová smyčka, která nese vše a nechává plnou pozornost na slovech. || Vyberte pro syrový, intimní rap, kde jde hlavně o text.
+de: Drumless Hip-Hop | Hip-Hop ganz ohne Drums: nur ein eindringlicher, geloopter Soul-, Jazz- oder Film-Sample, der alles trägt und volle Aufmerksamkeit auf die Worte lenkt. || Wählen Sie dies für rohen, intimen Rap, bei dem der Text zählt.
+
+@sg-soul-sample mains=mg-hiphop,mg-rnb tags=warm
+Soul-sample hip-hop | Sped-up, pitched soul vocals over punchy drums. | sped-up soul-sample hip-hop | soul-sample hip-hop
+en: Hip-hop built on sped-up, high-pitched soul vocal samples over punchy drums, with a warm, triumphant and nostalgic feel. || Pick it for uplifting, emotional rap beats with old-school warmth.
+cs: Hip-hop se soulovými samply | Hip-hop postavený na zrychlených, vysoko posazených soulových vokálních samplech nad údernými bicími, s hřejivým, vítězným a nostalgickým pocitem. || Vyberte pro povznášející, emotivní rapové beaty s hřejivostí staré školy.
+de: Soul-Sample-Hip-Hop | Hip-Hop aus beschleunigten, hochgepitchten Soul-Vocal-Samples über knackigen Drums, mit warmem, triumphalem und nostalgischem Gefühl. || Wählen Sie dies für erhebende, emotionale Rap-Beats mit Old-School-Wärme.
+
+@sg-hyphy mains=mg-hiphop tags=fast,bright
+Bay Area hyphy | Hyper, bouncy Bay Area party rap with wobbly synths. | Bay Area hyphy | hyphy
+en: Hyperactive party rap from the San Francisco Bay Area with thumping, bouncy drums, wobbly synth bass and goofy, energetic sound effects. || Pick it for wild, playful party beats.
+cs: Hyphy z oblasti Sanfranciského zálivu | Hyperaktivní párty rap ze Sanfranciského zálivu s dunivými, poskakujícími bicími, roztřesenou syntezátorovou basou a potrhlými, energickými zvukovými efekty. || Vyberte pro divoké, hravé párty beaty.
+de: Bay-Area-Hyphy | Hyperaktiver Party-Rap aus der San Francisco Bay Area mit wummernden, federnden Drums, wackeligem Synth-Bass und albernen, energiegeladenen Soundeffekten. || Wählen Sie dies für wilde, verspielte Party-Beats.
+
+@sg-contemporary-rnb mains=mg-rnb tags=smooth,conventional
+Contemporary R&B | Polished modern R&B with crisp drums and lush, silky chords. | contemporary R&B | modern R&B
+en: Polished, modern R&B with crisp drums, deep bass and lush, silky chords, produced to sound smooth and expensive. || Pick it for sleek, radio-ready vocal beats.
+cs: Současné R&B | Uhlazené moderní R&B s ostrými bicími, hlubokou basou a bohatými, hedvábnými akordy, produkované tak, aby znělo hladce a draze. || Vyberte pro elegantní beaty pro zpěv připravené do rádia.
+de: ~Zeitgenössischer R&B | Polierter, moderner R&B mit knackigen Drums, tiefem Bass und üppigen, seidigen Akkorden, produziert für einen glatten, edlen Klang. || Wählen Sie dies für elegante, radiotaugliche Gesangs-Beats.
+
+@sg-new-jack-swing mains=mg-rnb,mg-funk tags=bright,retro
+New jack swing | Late-80s swung drum machines, funky stabs and dance energy. | new jack swing | new jack swing
+en: Late-1980s R&B with hard, swung drum-machine beats, funky synth and brass stabs and a bright, dance-floor energy that mixes soul with hip-hop. || Pick it for retro, upbeat, swinging grooves.
+cs: New jack swing | R&B konce 80. let s tvrdými, swingujícími beaty bicích automatů, funkovými údery syntezátorů a dechů a jasnou taneční energií. || Vyberte pro retro, svižné a houpavé groovy.
+de: New Jack Swing | R&B der späten 1980er mit harten, geswingten Drumcomputer-Beats, funkigen Synth- und Bläser-Stabs und heller Tanzflächen-Energie. || Wählen Sie dies für retro, flotte, schwingende Grooves.
+
+@sg-90s-rnb mains=mg-rnb tags=smooth,warm
+90s slow-jam R&B | Warm 90s ballad grooves with soft drums and silky keys. | 90s slow-jam R&B | 90s R&B
+en: The warm 1990s slow-jam sound: soft, swinging drums, round bass, silky electric piano and romantic chords at a slow tempo. || Pick it for nostalgic, romantic, smooth vocal beats.
+cs: Pomalé R&B 90. let | Hřejivý zvuk pomalých písní 90. let: měkké, houpavé bicí, kulatá basa, hedvábné elektrické piano a romantické akordy v pomalém tempu. || Vyberte pro nostalgické, romantické a hladké beaty pro zpěv.
+de: Slow-Jam-R&B der 90er | Der warme Slow-Jam-Sound der 1990er: weiche, schwingende Drums, runder Bass, seidiges E-Piano und romantische Akkorde in langsamem Tempo. || Wählen Sie dies für nostalgische, romantische, weiche Gesangs-Beats.
+
+@sg-neo-soul mains=mg-rnb,mg-jazz tags=organic,warm
+Neo-soul | Warm live keys, loose drums and jazzy, soulful chords. | neo-soul | neo-soul
+en: Warm, organic soul with live-feeling keys, loose and slightly lazy drums, round bass and rich, jazzy chords. Earthy and sophisticated. || Pick it for warm, grown-up, musical vocal beats.
+cs: Neo-soul | Hřejivý, přirozený soul s klávesami jako od živé kapely, volnými, lehce líně hranými bicími, kulatou basou a bohatými jazzovými akordy. Zemitý a vytříbený. || Vyberte pro hřejivé, dospělé, muzikální beaty pro zpěv.
+de: Neo-Soul | Warmer, organischer Soul mit live wirkenden Keys, lockeren, leicht trägen Drums, rundem Bass und reichen, jazzigen Akkorden. Erdig und raffiniert. || Wählen Sie dies für warme, erwachsene, musikalische Gesangs-Beats.
+
+@sg-classic-soul mains=mg-rnb,mg-funk tags=organic,warm,retro
+Classic soul / Motown | 60s soul with live band, tambourine, strings and horns. | classic 60s soul | classic soul
+en: The 1960s soul and Motown sound: a live band with bright drums and tambourine, melodic bass, strings and horns, joyful and full of heart. || Pick it for vintage, uplifting, live-band grooves.
+cs: Klasický soul / Motown | Zvuk soulu a Motownu 60. let: živá kapela s jasnými bicími a tamburínou, melodická basa, smyčce a dechy, radostné a plné srdce. || Vyberte pro vintage, povznášející groovy živé kapely.
+de: ~Klassischer Soul / Motown | Der Soul- und Motown-Sound der 1960er: eine Live-Band mit hellen Drums und Tamburin, melodischem Bass, Streichern und Bläsern, fröhlich und voller Herz. || Wählen Sie dies für Vintage-Grooves mit Live-Band, die mitreißen.
+
+@sg-quiet-storm mains=mg-rnb tags=smooth,soft
+Quiet storm | Late-night, velvety R&B with soft keys and gentle grooves. | quiet storm R&B | quiet storm
+en: Velvety, late-night R&B with soft electric piano, gentle drums, smooth bass and romantic, mellow chords. Designed to slow everything down. || Pick it for candle-lit, intimate vocal beats.
+cs: Quiet storm | Sametové noční R&B s měkkým elektrickým pianem, jemnými bicími, hladkou basou a romantickými, měkkými akordy. Stvořené ke zpomalení všeho. || Vyberte pro intimní beaty pro zpěv při svíčkách.
+de: Quiet Storm | Samtiger Late-Night-R&B mit weichem E-Piano, sanften Drums, glattem Bass und romantischen, milden Akkorden. Gemacht, um alles zu verlangsamen. || Wählen Sie dies für intime Gesangs-Beats bei Kerzenlicht.
+
+@sg-uk-rnb mains=mg-rnb,mg-ukg tags=smooth
+UK R&B | British R&B with garage-tinged drums and cool, minimal chords. | UK R&B | UK R&B
+en: British R&B with cool, minimal chords, crisp and sometimes garage-influenced drums and deep bass, more understated than its American cousin. || Pick it for sleek, modern, London-flavoured vocal beats.
+cs: Britské R&B | Britské R&B s chladnými, minimalistickými akordy, ostrými bicími, někdy ovlivněnými garage, a hlubokou basou, zdrženlivější než jeho americký bratranec. || Vyberte pro elegantní moderní beaty pro zpěv s londýnskou příchutí.
+de: UK R&B | Britischer R&B mit kühlen, minimalen Akkorden, knackigen, teils Garage-beeinflussten Drums und tiefem Bass, zurückhaltender als sein amerikanischer Cousin. || Wählen Sie dies für elegante, moderne Gesangs-Beats mit Londoner Flair.
+
+@sg-psych-soul mains=mg-rnb,mg-funk tags=warm,retro
+Psychedelic soul | Trippy late-60s soul with fuzzy guitars, phasers and big grooves. | psychedelic soul | psych soul
+en: Trippy late-1960s and 70s soul with fuzzy wah guitars, phased drums, lush strings and long, hypnotic grooves. Colourful and cosmic. || Pick it for vintage, mind-bending soul grooves.
+cs: Psychedelický soul | Trippy soul konce 60. a 70. let s fuzzovými kytarami s efektem wah, fázovanými bicími, bohatými smyčci a dlouhými hypnotickými groovy. Barevný a kosmický. || Vyberte pro vintage soulové groovy, které otevírají mysl.
+de: ~Psychedelischer Soul | Trippiger Soul der späten 1960er und 70er mit fuzzigen Wah-Gitarren, gephasten Drums, üppigen Streichern und langen, hypnotischen Grooves. Bunt und kosmisch. || Wählen Sie dies für bewusstseinserweiternde Vintage-Soul-Grooves.
+
+@sg-bedroom-rnb mains=mg-rnb tags=soft,lofi
+Bedroom R&B | Soft, home-made R&B with hazy chords and gentle beats. | bedroom R&B | bedroom R&B
+en: Soft, home-made-sounding R&B with hazy, warm chords, gentle drum machines and a slightly lo-fi, intimate finish, like a private voice note. || Pick it for tender, dreamy, close-up vocal beats.
+cs: Bedroom R&B | Měkké R&B, které zní jako nahrané doma, se zamlženými, hřejivými akordy, jemnými bicími automaty a lehce lo-fi, intimním dojmem, jako soukromá hlasová zpráva. || Vyberte pro něžné, snové beaty pro zpěv zblízka.
+de: Bedroom R&B | Weicher, wie zu Hause aufgenommener R&B mit dunstigen, warmen Akkorden, sanften Drumcomputern und leicht lo-fi, intimer Note, wie eine private Sprachnachricht. || Wählen Sie dies für zarte, verträumte, nahe Gesangs-Beats.
+
+@sg-southern-soul mains=mg-rnb,mg-blues tags=organic,warm
+Southern soul | Gritty, church-tinged soul with organ, horns and bluesy band feel. | Southern soul | Southern soul
+en: Gritty, church-tinged soul from the American South with Hammond organ, punchy horns, bluesy guitar and a loose, live-band feel. || Pick it for raw, heartfelt, vintage soul beats.
+cs: Jižanský soul | Drsný soul z amerického Jihu s kostelním nádechem, Hammondovými varhanami, údernými dechy, bluesovou kytarou a volným pocitem živé kapely. || Vyberte pro syrové, procítěné, vintage soulové beaty.
+de: Southern Soul | Rauer, kirchlich gefärbter Soul aus dem amerikanischen Süden mit Hammond-Orgel, knackigen Bläsern, bluesiger Gitarre und lockerem Live-Band-Gefühl. || Wählen Sie dies für rohe, gefühlvolle Vintage-Soul-Beats.
+
+@sg-k-rnb mains=mg-rnb,mg-kpop tags=smooth
+K-R&B | Soft, airy Korean R&B with minimal beats and dreamy chords. | Korean R&B | K-R&B
+en: Korean R&B with soft, airy production: minimal, gentle beats, dreamy jazzy chords and lots of space, cooler and lighter than American R&B. || Pick it for delicate, stylish vocal beats.
+cs: K-R&B | Korejské R&B s měkkou, vzdušnou produkcí: minimalistické, jemné beaty, snové jazzové akordy a hodně prostoru, chladnější a lehčí než americké R&B. || Vyberte pro jemné, stylové beaty pro zpěv.
+de: K-R&B | Koreanischer R&B mit weicher, luftiger Produktion: minimale, sanfte Beats, verträumte jazzige Akkorde und viel Raum, kühler und leichter als amerikanischer R&B. || Wählen Sie dies für zarte, stilvolle Gesangs-Beats.
+
+@sg-dance-pop mains=mg-pop,mg-kpop tags=bright,conventional
+Dance-pop | Upbeat pop with a club kick, bright synths and big choruses. | upbeat dance-pop | dance-pop
+en: Upbeat, feel-good pop with a steady club kick, bright synths and big, sing-along choruses. Made for both the radio and the dance floor. || Pick it for energetic, catchy party songs.
+cs: Dance-pop | Svižný pop s dobrou náladou, stálým klubovým kopákem, jasnými syntezátory a velkými refrény ke zpívání. Pro rádio i taneční parket. || Vyberte pro energické, chytlavé párty písně.
+de: Dance-Pop | Flotter Gute-Laune-Pop mit gleichmäßiger Club-Kick, hellen Synths und großen Mitsing-Refrains. Gemacht für Radio und Tanzfläche. || Wählen Sie dies für energiegeladene, eingängige Party-Songs.
+
+@sg-synth-pop mains=mg-pop,mg-electronic,mg-kpop tags=electronic,retro
+Synth-pop | 80s-style pop built on catchy analogue synth riffs. | synth-pop | synth-pop
+en: Pop built mainly from synthesisers, with catchy keyboard riffs, drum machines and the shiny, slightly melancholic colour of the 1980s. || Pick it for retro, synth-driven, catchy songs.
+cs: Synth-pop | Pop postavený hlavně na syntezátorech, s chytlavými klávesovými riffy, bicími automaty a lesklou, lehce melancholickou barvou 80. let. || Vyberte pro retro, syntezátorové a chytlavé písně.
+de: Synthpop | Pop, der vor allem aus Synthesizern besteht, mit eingängigen Keyboard-Riffs, Drumcomputern und der glänzenden, leicht melancholischen Farbe der 1980er. || Wählen Sie dies für retro, synthgetriebene, eingängige Songs.
+
+@sg-electropop mains=mg-pop,mg-hyperpop tags=electronic,bright
+Electropop | Glossy, modern pop with punchy electronic beats and buzzy synths. | glossy electropop | electropop
+en: Glossy, modern pop with punchy electronic drums, buzzy and bouncy synth bass and bright, sharp hooks. More electronic and edgy than plain pop. || Pick it for sleek, synthetic, upbeat songs.
+cs: Electropop | Lesklý moderní pop s údernými elektronickými bicími, bzučivou a pružnou syntezátorovou basou a jasnými, ostrými refrény. Elektroničtější a ostřejší než obyčejný pop. || Vyberte pro elegantní, syntetické a svižné písně.
+de: Electropop | Glänzender, moderner Pop mit knackigen elektronischen Drums, summendem, federndem Synth-Bass und hellen, scharfen Hooks. Elektronischer und kantiger als reiner Pop. || Wählen Sie dies für glatte, synthetische, flotte Songs.
+
+@sg-indie-pop mains=mg-pop,mg-rock tags=organic
+Indie pop | Jangly guitars, simple drums and charming, lo-key melodies. | indie pop | indie pop
+en: Charming, slightly homespun pop with jangly guitars, simple live drums and sweet, understated melodies. Less polished, more personal. || Pick it for quirky, warm, guitar-led songs.
+cs: Indie pop | Půvabný, trochu domácky znějící pop s cinkavými kytarami, jednoduchými živými bicími a sladkými, nenápadnými melodiemi. Méně uhlazený, osobnější. || Vyberte pro svérázné, hřejivé kytarové písně.
+de: Indie-Pop | Charmanter, leicht selbstgemachter Pop mit klingelnden Gitarren, einfachen Live-Drums und süßen, zurückhaltenden Melodien. Weniger poliert, persönlicher. || Wählen Sie dies für schrullige, warme, gitarrengeführte Songs.
+
+@sg-bedroom-pop mains=mg-pop,mg-lofi tags=lofi,soft
+Bedroom pop | Dreamy, home-recorded pop with soft vocals and lo-fi warmth. | lo-fi bedroom pop | bedroom pop
+en: Dreamy pop that sounds recorded at home, with soft guitars, simple drum machines, warm lo-fi texture and a gentle, diary-like intimacy. || Pick it for soft, nostalgic, homemade-feeling songs.
+cs: Bedroom pop | Snový pop, který zní jako nahraný doma, s měkkými kytarami, jednoduchými bicími automaty, hřejivou lo-fi texturou a jemnou intimitou jako z deníku. || Vyberte pro měkké, nostalgické písně jako z domácího studia.
+de: Bedroom-Pop | Verträumter Pop, der wie zu Hause aufgenommen klingt, mit weichen Gitarren, einfachen Drumcomputern, warmer Lo-Fi-Textur und sanfter, tagebuchartiger Intimität. || Wählen Sie dies für weiche, nostalgische, selbstgemacht wirkende Songs.
+
+@sg-dark-pop mains=mg-pop,mg-hyperpop tags=dark
+Dark pop | Moody, minimal pop with deep bass and whispered tension. | dark minimal pop | dark pop
+en: Moody, minimal pop with deep, rumbling bass, sparse beats and eerie, whispered tension instead of bright, happy hooks. || Pick it for brooding, cinematic, alternative pop songs.
+cs: Temný pop | Náladový, minimalistický pop s hlubokou, hřmotnou basou, řídkými beaty a strašidelným, šeptaným napětím místo jasných, veselých refrénů. || Vyberte pro zádumčivé, filmové alternativní popové písně.
+de: ~Dunkler Pop | Stimmungsvoller, minimaler Pop mit tiefem, grollendem Bass, sparsamen Beats und unheimlicher, geflüsterter Spannung statt heller, fröhlicher Hooks. || Wählen Sie dies für grüblerische, filmische Alternative-Pop-Songs.
+
+@sg-latin-pop mains=mg-pop,mg-latin tags=warm,bright
+Latin pop | Sunny pop with Latin guitars, percussion and a gentle dembow sway. | Latin pop | Latin pop
+en: Sunny, romantic pop with Spanish guitar, Latin hand percussion and a gentle reggaeton sway under big, sing-along melodies. || Pick it for warm, summery, danceable pop songs.
+cs: Latin pop | Slunečný, romantický pop se španělskou kytarou, latinskými ručními perkusemi a jemným reggaetonovým houpáním pod velkými melodiemi ke zpívání. || Vyberte pro hřejivé, letní a taneční popové písně.
+de: Latin-Pop | Sonniger, romantischer Pop mit spanischer Gitarre, lateinamerikanischer Handpercussion und sanftem Reggaeton-Wiegen unter großen Mitsing-Melodien. || Wählen Sie dies für warme, sommerliche, tanzbare Pop-Songs.
+
+@sg-art-pop mains=mg-pop,mg-electronic tags=experimental
+Art pop | Adventurous pop with unusual sounds, structures and textures. | adventurous art pop | art pop
+en: Adventurous pop that still has hooks but plays with unusual sounds, surprising structures and rich, artistic textures. Catchy and clever at once. || Pick it for creative, unexpected pop songs.
+cs: Art pop | Odvážný pop, který má pořád refrény, ale hraje si s neobvyklými zvuky, překvapivými strukturami a bohatými uměleckými texturami. Chytlavý a chytrý zároveň. || Vyberte pro kreativní, nečekané popové písně.
+de: Art-Pop | Abenteuerlustiger Pop, der zwar Hooks hat, aber mit ungewöhnlichen Klängen, überraschenden Strukturen und reichen, künstlerischen Texturen spielt. Eingängig und klug zugleich. || Wählen Sie dies für kreative, unerwartete Pop-Songs.
+
+@sg-tropical-house mains=mg-pop,mg-house tags=bright,warm
+Tropical house | Relaxed house with marimba, steel drums and summery plucks. | tropical house | tropical house
+en: Relaxed, summery house at a gentle tempo with marimba, steel drum or flute plucks, soft kicks and a beach-holiday glow. || Pick it for easy, sunny, feel-good tracks.
+cs: Tropical house | Uvolněný letní house v klidném tempu s marimbou, ocelovými bubny nebo flétnou, měkkými kopáky a zářivou atmosférou dovolené na pláži. || Vyberte pro lehké, slunečné skladby s dobrou náladou.
+de: Tropical House | Entspannter, sommerlicher House in sanftem Tempo mit Marimba-, Steeldrum- oder Flöten-Plucks, weichen Kicks und Strandurlaub-Glanz. || Wählen Sie dies für lockere, sonnige Gute-Laune-Tracks.
+
+@sg-pop-ballad mains=mg-pop tags=soft,sad
+Pop ballad | Slow, emotional piano-led pop that builds to a big chorus. | emotional pop ballad | pop ballad
+en: A slow, emotional pop song led by piano or guitar, starting intimate and building to a big, heartfelt chorus with strings and drums. || Pick it for heartbreak, love or reflective songs.
+cs: Popová balada | Pomalá, emotivní popová píseň vedená pianem nebo kytarou, která začíná intimně a graduje k velkému, procítěnému refrénu se smyčci a bicími. || Vyberte pro písně o zlomeném srdci, lásce nebo zamyšlení.
+de: Pop-Ballade | Ein langsamer, emotionaler Pop-Song mit Klavier oder Gitarre, der intim beginnt und sich zu einem großen, gefühlvollen Refrain mit Streichern und Drums steigert. || Wählen Sie dies für Songs über Herzschmerz, Liebe oder Nachdenklichkeit.
+
+@sg-chamber-pop mains=mg-pop,mg-folk tags=organic,acoustic
+Chamber pop | Orchestral pop with strings, piano and woodwinds. | orchestral chamber pop | chamber pop
+en: Elegant pop arranged with real strings, piano, woodwinds and brass, more like a small orchestra than a band. Lush, detailed and graceful. || Pick it for sophisticated, orchestral, gentle songs.
+cs: Komorní pop | Elegantní pop aranžovaný se skutečnými smyčci, pianem, dřevěnými dechy a žesti, spíš jako malý orchestr než kapela. Bohatý, detailní a půvabný. || Vyberte pro vytříbené, orchestrální a jemné písně.
+de: Chamber-Pop | Eleganter Pop mit echten Streichern, Klavier, Holz- und Blechbläsern, eher wie ein kleines Orchester als eine Band. Üppig, detailreich und anmutig. || Wählen Sie dies für anspruchsvolle, orchestrale, sanfte Songs.
+
+@sg-city-pop mains=mg-pop,mg-funk,mg-lofi,mg-kpop tags=bright,retro
+City pop | Glossy 80s Japanese pop with funky bass and jazzy chords. | Japanese city pop | city pop
+en: Glossy 1980s Japanese pop with slick funk bass, jazzy chords, shiny electric piano and a breezy, neon-lit nostalgia. || Pick it for smooth, retro, night-drive grooves.
+cs: City pop | Lesklý japonský pop 80. let s uhlazenou funkovou basou, jazzovými akordy, třpytivým elektrickým pianem a svěží nostalgií neonových světel. || Vyberte pro hladké retro groovy na noční jízdu.
+de: City Pop | Glänzender japanischer Pop der 1980er mit geschmeidigem Funk-Bass, jazzigen Akkorden, schimmerndem E-Piano und luftiger Neon-Nostalgie. || Wählen Sie dies für weiche Retro-Grooves für die Nachtfahrt.
+
+@sg-dream-pop mains=mg-pop,mg-rock,mg-ambient tags=soft
+Dream pop | Hazy guitars, washes of reverb and soft, floating melodies. | hazy dream pop | dream pop
+en: Hazy, floating pop with shimmering guitars, washes of reverb, soft drums and breathy, distant melodies. Like a half-remembered dream. || Pick it for soft, atmospheric, romantic songs.
+cs: Dream pop | Zamlžený, plující pop s třpytivými kytarami, vlnami dozvuku, měkkými bicími a dechovými, vzdálenými melodiemi. Jako napůl zapomenutý sen. || Vyberte pro měkké, atmosférické a romantické písně.
+de: Dream Pop | Dunstiger, schwebender Pop mit schimmernden Gitarren, Hallwellen, weichen Drums und hauchigen, fernen Melodien. Wie ein halb erinnerter Traum. || Wählen Sie dies für weiche, atmosphärische, romantische Songs.
+
+@sg-afropop mains=mg-pop,mg-afrobeats tags=bright,warm
+Afropop | Bright African pop with highlife guitars and bouncy percussion. | bright Afropop | Afropop
+en: Bright, catchy African pop with sparkling highlife-style guitars, bouncy percussion and sunny, sing-along melodies that feel light and joyful. || Pick it for joyful, colourful, danceable pop songs.
+cs: Afropop | Jasný, chytlavý africký pop s jiskřivými kytarami ve stylu highlife, poskakujícími perkusemi a slunečnými melodiemi ke zpívání. || Vyberte pro radostné, barevné a taneční popové písně.
+de: Afropop | Heller, eingängiger afrikanischer Pop mit funkelnden Highlife-Gitarren, federnder Percussion und sonnigen Mitsing-Melodien. || Wählen Sie dies für fröhliche, bunte, tanzbare Pop-Songs.

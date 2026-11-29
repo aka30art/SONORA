@@ -1,0 +1,216 @@
+## subgenre
+@sg-jersey-club mains=mg-club,mg-kpop tags=fast,bright
+Jersey club | Bouncing triplet kicks, bed-squeak samples and chopped vocals. | Jersey club | Jersey club
+en: Fast New Jersey club music with its signature bouncing triplet kick pattern, bed-squeak and vocal chops and a playful, dance-challenge energy. || Pick it for hyper, bouncy, viral dance tracks.
+cs: Jersey club | Rychlá klubová hudba z New Jersey s typickým poskakujícím trojdobým vzorcem kopáku, samplem vrzající postele, vokálními útržky a hravou energií tanečních výzev. || Vyberte pro hyperaktivní, pružné, virální taneční skladby.
+de: Jersey Club | Schnelle Clubmusik aus New Jersey mit dem typischen federnden Triolen-Kick-Muster, Bettquietschen und Vocal-Chops und verspielter Tanz-Challenge-Energie. || Wählen Sie dies für überdrehte, federnde, virale Tanztracks.
+
+@sg-baltimore-club mains=mg-club tags=fast,retro
+Baltimore club | Raw 90s breakbeat club music with chopped chants at 130 BPM. | Baltimore club | Bmore club
+en: The raw 1990s Baltimore sound: chopped breakbeats at around 130 BPM, booming kicks, repeated chanted vocal snippets and a frantic party energy. || Pick it for raw, old-school club bangers.
+cs: Baltimore club | Syrový zvuk Baltimoru 90. let: rozsekané breakbeaty kolem 130 BPM, dunivé kopáky, opakované pokřikované vokální útržky a zběsilá párty energie. || Vyberte pro syrové klubové pecky staré školy.
+de: Baltimore Club | Der rohe Baltimore-Sound der 1990er: gechoppte Breakbeats um 130 BPM, dröhnende Kicks, wiederholte gerufene Vocal-Schnipsel und hektische Party-Energie. || Wählen Sie dies für rohe Old-School-Club-Kracher.
+
+@sg-philly-club mains=mg-club tags=fast
+Philly club | Philadelphia's harder, bass-heavy take on club breaks. | Philly club | Philly club
+en: Philadelphia's harder, bass-heavy take on Jersey and Baltimore club, with heavier kicks, gritty chopped samples and a tough, street-party bounce. || Pick it for hard, bouncy club beats.
+cs: Philly club | Tvrdší verze Jersey a Baltimore clubu z Philadelphie s mohutnou basou, těžšími kopáky, drsnými rozsekanými samply a tvrdým poskakováním pouliční párty. || Vyberte pro tvrdé, pružné klubové beaty.
+de: Philly Club | Philadelphias härtere, bassstarke Version von Jersey und Baltimore Club, mit schwereren Kicks, rauen gechoppten Samples und hartem Straßenparty-Bounce. || Wählen Sie dies für harte, federnde Club-Beats.
+
+@sg-footwork mains=mg-club,mg-electronic tags=fast,experimental
+Footwork | Chicago's 160 BPM stuttering kicks, chopped vocals and sub-bass. | Chicago footwork | footwork
+en: Chicago dance music at around 160 BPM with stuttering, syncopated kicks, rapidly repeated vocal chops and deep sub-bass, built for battle dancing. || Pick it for frantic, complex, high-speed rhythms.
+cs: Footwork | Chicagská taneční hudba kolem 160 BPM se zadrhávajícími, synkopovanými kopáky, rychle opakovanými vokálními útržky a hlubokou sub-basou, stvořená pro taneční souboje. || Vyberte pro zběsilé, složité a rychlé rytmy.
+de: Footwork | Tanzmusik aus Chicago um 160 BPM mit stotternden, synkopierten Kicks, schnell wiederholten Vocal-Chops und tiefem Sub-Bass, gemacht für Tanz-Battles. || Wählen Sie dies für hektische, komplexe Hochgeschwindigkeits-Rhythmen.
+
+@sg-ghetto-house mains=mg-club,mg-house tags=fast,aggressive
+Ghetto house | Raw, fast Chicago house with drum machines and dirty chants. | Chicago ghetto house | ghetto house
+en: Raw, fast Chicago house built on hard, bare drum-machine patterns, repeated rude chants and a stripped, party-hard energy. || Pick it for raw, sweaty, minimal club tracks.
+cs: Ghetto house | Syrový, rychlý chicagský house postavený na tvrdých, holých vzorcích bicích automatů, opakovaných drzých popěvcích a osekané energii divoké párty. || Vyberte pro syrové, zpocené, minimalistické klubové skladby.
+de: Ghetto House | Roher, schneller Chicago House aus harten, nackten Drumcomputer-Mustern, wiederholten frechen Chants und reduzierter Feier-Energie. || Wählen Sie dies für rohe, schweißtreibende, minimale Club-Tracks.
+
+@sg-ballroom mains=mg-club tags=bright
+Ballroom / vogue beats | House-based vogue beats with the iconic crash-heavy rhythm. | ballroom vogue beat | ballroom
+en: Beats made for ballroom and voguing, built on house rhythms with the iconic crash-cymbal hit pattern, booming kicks and fierce, theatrical energy. || Pick it for runway, dance-battle and performance tracks.
+cs: Ballroom / vogue beaty | Beaty pro ballroom a vogue, postavené na rytmech house s ikonickým vzorcem úderů crash činelu, dunivými kopáky a divokou, divadelní energií. || Vyberte pro skladby na molo, taneční souboje a vystoupení.
+de: Ballroom / Vogue-Beats | Beats für Ballroom und Voguing auf House-Rhythmen mit dem ikonischen Crash-Becken-Muster, dröhnenden Kicks und wilder, theatralischer Energie. || Wählen Sie dies für Laufsteg-, Tanz-Battle- und Performance-Tracks.
+
+@sg-ghettotech mains=mg-club,mg-techno tags=fast
+Ghettotech | Detroit's fast mix of techno, electro and Miami bass with chants. | Detroit ghettotech | ghettotech
+en: Detroit's fast, raunchy club style mixing techno, electro and Miami bass at high speed, with booming 808s, rapid hats and chanted hooks. || Pick it for frantic, funny, party-hard club tracks.
+cs: Ghettotech | Rychlý, nevázaný klubový styl z Detroitu, který ve vysoké rychlosti míchá techno, electro a Miami bass, s dunivými 808, rychlými hi-haty a pokřikovanými refrény. || Vyberte pro zběsilé, vtipné klubové skladby na divokou párty.
+de: Ghettotech | Detroits schneller, frecher Clubstil, der Techno, Electro und Miami Bass im Hochtempo mischt, mit dröhnenden 808s, schnellen Hats und gerufenen Hooks. || Wählen Sie dies für hektische, witzige Feier-Club-Tracks.
+
+@sg-delta-blues mains=mg-blues,mg-folk tags=acoustic,organic
+Delta blues | Raw solo acoustic or slide guitar with stomping rhythm. | Delta blues | Delta blues
+en: The raw, early blues of the Mississippi Delta: a lone acoustic or slide guitar, foot-stomping rhythm and deeply emotional, haunting phrasing. || Pick it for stark, rootsy, intimate tracks.
+cs: Delta blues | Syrové rané blues z delty Mississippi: osamělá akustická nebo slide kytara, rytmus dupání nohou a hluboce emotivní, podmanivé frázování. || Vyberte pro strohé, kořenové, intimní skladby.
+de: Delta Blues | Der rohe, frühe Blues aus dem Mississippi-Delta: eine einsame Akustik- oder Slide-Gitarre, stampfender Fußrhythmus und zutiefst emotionale, eindringliche Phrasierung. || Wählen Sie dies für karge, wurzelechte, intime Tracks.
+
+@sg-chicago-blues mains=mg-blues tags=organic,retro
+Chicago blues | Electric band blues with harmonica, piano and amplified guitar. | electric Chicago blues | Chicago blues
+en: Electric band blues from 1950s Chicago with amplified guitar, wailing harmonica, rolling piano and a heavy, shuffling rhythm section. || Pick it for gritty, classic, full-band blues.
+cs: Chicagské blues | Elektrické kapelové blues z Chicaga 50. let se zesílenou kytarou, kvílivou harmonikou, valivým pianem a těžkou, šoupavou rytmikou. || Vyberte pro drsné, klasické blues s plnou kapelou.
+de: Chicago Blues | Elektrischer Band-Blues aus dem Chicago der 1950er mit verstärkter Gitarre, klagender Mundharmonika, rollendem Klavier und schwerer, schlurfender Rhythmusgruppe. || Wählen Sie dies für rauen, klassischen Blues mit voller Band.
+
+@sg-soul-blues mains=mg-blues,mg-rnb tags=warm,smooth
+Soul blues | Smooth blues with horns, organ and soulful vocal phrasing. | soul blues | soul blues
+en: Smoother, soul-tinged blues with warm horns, organ, clean guitar fills and expressive vocal phrasing over a relaxed groove. || Pick it for warm, emotional, grown-up blues.
+cs: Soul blues | Hladší blues s nádechem soulu, hřejivými dechy, varhanami, čistými kytarovými výplněmi a výrazovým frázováním hlasu nad uvolněným groovem. || Vyberte pro hřejivé, emotivní, dospělé blues.
+de: Soul Blues | Weicherer, souliger Blues mit warmen Bläsern, Orgel, cleanen Gitarren-Fills und ausdrucksvoller Gesangsphrasierung über entspanntem Groove. || Wählen Sie dies für warmen, emotionalen, erwachsenen Blues.
+
+@sg-texas-blues mains=mg-blues,mg-rock tags=organic
+Texas blues | Fiery, stinging lead guitar over swinging shuffles. | Texas blues | Texas blues
+en: Fiery blues from Texas with stinging, virtuosic lead guitar, swinging shuffle grooves and a hot, confident swagger from the first note. || Pick it for flashy, guitar-heroic, energetic blues.
+cs: Texaské blues | Ohnivé blues z Texasu s bodavou, virtuózní sólovou kytarou, houpavými shuffle groovy a žhavým, sebevědomým stylem. || Vyberte pro okázalé, energické blues s kytarovým hrdinou.
+de: Texas Blues | Feuriger Blues aus Texas mit stechender, virtuoser Leadgitarre, swingenden Shuffle-Grooves und heißem, selbstbewusstem Swagger. || Wählen Sie dies für auffälligen, gitarrenheldenhaften, energiegeladenen Blues.
+
+@sg-jump-blues mains=mg-blues,mg-jazz tags=bright,fast
+Jump blues | Up-tempo, swinging 40s blues with honking sax and piano. | jump blues | jump blues
+en: Up-tempo, swinging 1940s blues with honking saxophones, boogie piano, walking bass and a jumping, party-ready rhythm. The root of rock and roll. || Pick it for lively, vintage, danceable grooves.
+cs: Jump blues | Svižné, houpavé blues 40. let s troubícími saxofony, boogie pianem, kráčející basou a skákavým rytmem na párty. Kořen rock and rollu. || Vyberte pro živé, vintage, taneční groovy.
+de: Jump Blues | Flotter, swingender Blues der 1940er mit tröten Saxofonen, Boogie-Klavier, laufendem Bass und hüpfendem, partytauglichem Rhythmus. Die Wurzel des Rock 'n' Roll. || Wählen Sie dies für lebhafte, Vintage-, tanzbare Grooves.
+
+@sg-hill-country mains=mg-blues tags=organic,aggressive
+Hill-country blues | Hypnotic, droning one-chord grooves with raw guitar. | hill-country blues | hill-country blues
+en: Hypnotic blues from the hills of north Mississippi, built on droning, one-chord guitar grooves, pounding drums and a raw, trance-like repetition. || Pick it for gritty, hypnotic, rhythmic blues.
+cs: Hill-country blues | Hypnotické blues z kopců severního Mississippi, postavené na bzučivých kytarových groovech na jeden akord, dunících bicích a syrovém opakování jako v transu. || Vyberte pro drsné, hypnotické, rytmické blues.
+de: Hill-Country-Blues | Hypnotischer Blues aus den Hügeln von Nord-Mississippi, gebaut auf dröhnenden Ein-Akkord-Gitarrengrooves, stampfenden Drums und roher, tranceartiger Wiederholung. || Wählen Sie dies für rauen, hypnotischen, rhythmischen Blues.
+
+@sg-desert-blues mains=mg-blues,mg-folk tags=organic,warm
+Desert blues | Saharan guitar grooves with hand drums and hypnotic riffs. | Saharan desert blues | desert blues
+en: Hypnotic guitar music from the Sahara, with interlocking, looping electric guitar riffs, hand drums, handclaps and a rolling, trance-like groove. || Pick it for warm, hypnotic, earthy tracks.
+cs: Pouštní blues | Hypnotická kytarová hudba ze Sahary s proplétajícími se, opakujícími se riffy elektrické kytary, ručními bubny, tlesky a valivým groovem jako v transu. || Vyberte pro hřejivé, hypnotické, zemité skladby.
+de: Wüstenblues | Hypnotische Gitarrenmusik aus der Sahara mit ineinandergreifenden, kreisenden E-Gitarren-Riffs, Handtrommeln, Handclaps und rollendem, tranceartigem Groove. || Wählen Sie dies für warme, hypnotische, erdige Tracks.
+
+@sg-modern-blues mains=mg-blues tags=organic,conventional
+Modern blues | Polished contemporary blues with full band and clean production. | modern contemporary blues | modern blues
+en: Polished contemporary blues with a tight full band, warm organ, expressive lead guitar and clean, modern production that still sounds live. || Pick it for smooth, accessible, emotional blues.
+cs: Moderní blues | Uhlazené současné blues s těsnou plnou kapelou, hřejivými varhanami, výrazovou sólovou kytarou a čistou, moderní produkcí. || Vyberte pro hladké, přístupné, emotivní blues.
+de: ~Moderner Blues | Polierter zeitgenössischer Blues mit enger, voller Band, warmer Orgel, ausdrucksstarker Leadgitarre und sauberer, moderner Produktion. || Wählen Sie dies für weichen, zugänglichen, emotionalen Blues.
+
+@sg-boogie-woogie mains=mg-blues,mg-jazz tags=bright,fast
+Boogie-woogie | Rolling, rhythmic blues piano with a driving left hand. | boogie-woogie piano | boogie-woogie
+en: Rolling, rhythmic blues piano with a driving, repeating left-hand bass pattern and bright, playful right-hand riffs. Pure toe-tapping fun. || Pick it for lively, vintage, piano-led grooves.
+cs: Boogie-woogie | Valivé, rytmické bluesové piano s hnacím, opakujícím se basovým vzorcem v levé ruce a jasnými, hravými riffy v pravé. Čistá zábava k podupávání. || Vyberte pro živé, vintage groovy vedené pianem.
+de: Boogie-Woogie | Rollendes, rhythmisches Blues-Klavier mit treibendem, wiederholtem Bassmuster der linken Hand und hellen, verspielten Riffs der rechten. Purer Mitwipp-Spaß. || Wählen Sie dies für lebhafte, Vintage-, klaviergeführte Grooves.
+
+@sg-swamp-blues mains=mg-blues tags=organic,slow
+Swamp blues | Slow, humid Louisiana blues with reverb guitar and harmonica. | Louisiana swamp blues | swamp blues
+en: Slow, humid blues from Louisiana with reverb-soaked guitar, lazy harmonica, a laid-back beat and a murky, sticky atmosphere. || Pick it for slow, moody, steamy blues.
+cs: Swamp blues | Pomalé, vlhké blues z Louisiany s kytarou nasáklou dozvukem, líně hranou harmonikou, uvolněným rytmem a kalnou, lepkavou atmosférou. || Vyberte pro pomalé, náladové, dusné blues.
+de: Swamp Blues | Langsamer, schwüler Blues aus Louisiana mit hallgetränkter Gitarre, träger Mundharmonika, entspanntem Beat und trüber, klebriger Atmosphäre. || Wählen Sie dies für langsamen, stimmungsvollen, dampfenden Blues.
+
+@sg-jazz-blues mains=mg-blues,mg-jazz tags=organic,smoky
+Jazz blues | Twelve-bar blues with jazz chords, swing and walking bass. | jazz blues | jazz blues
+en: Twelve-bar blues played with jazz colour: swinging drums, walking upright bass, richer chords and smooth, improvised guitar or horn lines. || Pick it for smoky, sophisticated, late-night grooves.
+cs: Jazz blues | Dvanáctitaktové blues hrané s jazzovou barvou: houpavé bicí, kráčející kontrabas, bohatší akordy a hladké, improvizované linky kytary nebo dechů. || Vyberte pro zakouřené, vytříbené noční groovy.
+de: Jazz Blues | Zwölftakt-Blues mit Jazzfarbe: swingende Drums, laufender Kontrabass, reichere Akkorde und weiche, improvisierte Gitarren- oder Bläserlinien. || Wählen Sie dies für verrauchte, raffinierte Late-Night-Grooves.
+
+@sg-indie-folk mains=mg-folk,mg-rock tags=acoustic,soft
+Indie folk | Gentle acoustic guitars, soft harmonies and warm, airy space. | indie folk | indie folk
+en: Gentle, modern folk with fingerpicked acoustic guitars, soft vocal harmonies, light percussion and a warm, airy, outdoorsy space. || Pick it for heartfelt, cosy, autumnal tracks.
+cs: Indie folk | Jemný moderní folk s prstově hranými akustickými kytarami, měkkými vokálními harmoniemi, lehkými perkusemi a hřejivým, vzdušným prostorem jako venku. || Vyberte pro procítěné, útulné, podzimní skladby.
+de: Indie-Folk | Sanfter, moderner Folk mit gezupften Akustikgitarren, weichen Gesangsharmonien, leichter Percussion und warmem, luftigem Freiluft-Raum. || Wählen Sie dies für gefühlvolle, gemütliche, herbstliche Tracks.
+
+@sg-singer-songwriter mains=mg-folk,mg-pop tags=acoustic,soft
+Acoustic singer-songwriter | One voice, one guitar or piano, and space for the story. | acoustic singer-songwriter | singer-songwriter
+en: Stripped-back songs built around one acoustic guitar or piano, leaving lots of space for an intimate voice and the story it tells. || Pick it for honest, personal, minimal tracks.
+cs: Akustický písničkář | Osekané písně postavené kolem jedné akustické kytary nebo piana, které nechávají hodně prostoru pro intimní hlas a příběh, jenž vypráví. || Vyberte pro upřímné, osobní, minimalistické skladby.
+de: ~Akustischer Singer-Songwriter | Reduzierte Songs rund um eine einzelne Akustikgitarre oder ein Klavier, die viel Raum für eine intime Stimme und ihre Geschichte lassen. || Wählen Sie dies für ehrliche, persönliche, minimale Tracks.
+
+@sg-folk-pop mains=mg-folk,mg-pop tags=acoustic,bright
+Folk-pop | Catchy acoustic songs with stomps, claps and big gang choruses. | folk-pop | folk-pop
+en: Catchy, upbeat acoustic songs with strummed guitars, banjo or mandolin, stomps, claps and big, shouted gang choruses everyone can join. || Pick it for warm, feel-good, campfire-style anthems.
+cs: Folk-pop | Chytlavé, svižné akustické písně s brnkanými kytarami, bendžem nebo mandolínou, dupáním, tlesky a velkými, skandovanými sborovými refrény. || Vyberte pro hřejivé hymny s dobrou náladou jako u táboráku.
+de: Folk-Pop | Eingängige, flotte Akustiksongs mit geschlagenen Gitarren, Banjo oder Mandoline, Stampfen, Klatschen und großen, gerufenen Gruppenrefrains. || Wählen Sie dies für warme Gute-Laune-Hymnen im Lagerfeuer-Stil.
+
+@sg-celtic mains=mg-folk tags=organic,bright
+Celtic folk | Irish and Scottish fiddle, whistle, bodhrán and lilting tunes. | Celtic folk | Celtic folk
+en: Irish and Scottish folk music with fiddle, tin whistle, bodhrán frame drum and bouzouki, lilting jigs and reels or slow, misty airs. || Pick it for lively or wistful, traditional-flavoured tracks.
+cs: Keltský folk | Irská a skotská lidová hudba s houslemi, píšťalou, rámovým bubnem bodhrán a buzuki, houpavými jigy a reely nebo pomalými, mlžnými melodiemi. || Vyberte pro živé nebo tesklivé skladby s tradiční příchutí.
+de: ~Keltischer Folk | Irische und schottische Volksmusik mit Fiddle, Tin Whistle, Bodhrán-Rahmentrommel und Bouzouki, schwingenden Jigs und Reels oder langsamen, nebligen Airs. || Wählen Sie dies für lebhafte oder wehmütige Tracks mit traditionellem Flair.
+
+@sg-freak-folk mains=mg-folk tags=experimental,acoustic
+Freak folk | Strange, psychedelic acoustic music with odd sounds and voices. | psychedelic freak folk | freak folk
+en: Strange, psychedelic acoustic music mixing folk guitars with odd instruments, found sounds, unusual vocals and dreamy, wandering song shapes. || Pick it for whimsical, mysterious, unusual tracks.
+cs: Freak folk | Zvláštní, psychedelická akustická hudba, která míchá folkové kytary s neobvyklými nástroji, nalezenými zvuky, nezvyklými hlasy a snovými, toulavými tvary písní. || Vyberte pro rozmarné, tajemné, neobvyklé skladby.
+de: Freak Folk | Seltsame, psychedelische Akustikmusik, die Folk-Gitarren mit ungewöhnlichen Instrumenten, Fundgeräuschen, eigenartigen Stimmen und verträumten, schweifenden Songformen mischt. || Wählen Sie dies für skurrile, geheimnisvolle, ungewöhnliche Tracks.
+
+@sg-folktronica mains=mg-folk,mg-electronic tags=organic,electronic
+Folktronica | Acoustic guitars and folk melodies with glitchy electronic beats. | folktronica | folktronica
+en: Acoustic guitars, banjos and folk melodies woven together with soft, glitchy electronic beats, synth textures and field recordings. || Pick it for warm, inventive, organic-meets-digital tracks.
+cs: Folktronika | Akustické kytary, bendža a folkové melodie protkané měkkými, glitchovými elektronickými beaty, syntezátorovými texturami a terénními nahrávkami. || Vyberte pro hřejivé, nápadité skladby, kde se přirozené potkává s digitálním.
+de: Folktronica | Akustikgitarren, Banjos und Folk-Melodien, verwoben mit weichen, glitchigen elektronischen Beats, Synth-Texturen und Feldaufnahmen. || Wählen Sie dies für warme, einfallsreiche Tracks, in denen Organisches auf Digitales trifft.
+
+@sg-traditional-folk mains=mg-folk tags=acoustic,retro
+Traditional folk | Old ballads and dance tunes on fiddle, guitar and voice. | traditional folk | trad folk
+en: Old ballads and dance tunes passed down through generations, played simply on fiddle, guitar, accordion and voice, with timeless, plain melodies. || Pick it for honest, old-world, storytelling pieces.
+cs: Tradiční folk | Staré balady a taneční melodie předávané po generace, hrané jednoduše na housle, kytaru, akordeon a hlas, s nadčasovými, prostými melodiemi. || Vyberte pro upřímné, starosvětské skladby vyprávějící příběhy.
+de: ~Traditioneller Folk | Alte Balladen und Tanzweisen, über Generationen weitergegeben, schlicht gespielt auf Fiddle, Gitarre, Akkordeon und Stimme, mit zeitlosen, einfachen Melodien. || Wählen Sie dies für ehrliche, altweltliche, erzählende Stücke.
+
+@sg-nordic-folk mains=mg-folk,mg-cinematic tags=dark,organic
+Nordic folk | Ancient-sounding drums, drones, throat chants and lyres. | Nordic folk | Nordic folk
+en: Ancient-sounding Scandinavian folk with deep frame drums, droning strings, lyres, horns and chanted or throat-sung vocals. Dark, earthy and ritual. || Pick it for epic, mythic, primal soundtracks.
+cs: Severský folk | Prastaře znějící skandinávský folk s hlubokými rámovými bubny, bzučivými strunami, lyrami, rohy a skandovaným nebo hrdelním zpěvem. Temný, zemitý a obřadní. || Vyberte pro epické, mýtické, pradávné soundtracky.
+de: ~Nordischer Folk | Uralt klingender skandinavischer Folk mit tiefen Rahmentrommeln, dröhnenden Saiten, Leiern, Hörnern und gesungenen oder kehligen Vocals. Dunkel, erdig und rituell. || Wählen Sie dies für epische, mythische, urtümliche Soundtracks.
+
+@sg-fingerstyle mains=mg-folk tags=acoustic,soft
+Fingerstyle acoustic | Intricate solo guitar with melody, bass and rhythm at once. | fingerstyle acoustic guitar | fingerstyle guitar
+en: Intricate solo acoustic guitar where one player covers melody, bassline and percussive taps at the same time. Warm, detailed and impressive. || Pick it for intimate, instrumental, guitar-led pieces.
+cs: Fingerstyle na akustickou kytaru | Spletitá sólová akustická kytara, kde jeden hráč zvládá melodii, basovou linku i perkusivní poklepy zároveň. Hřejivá, detailní a působivá. || Vyberte pro intimní instrumentální skladby vedené kytarou.
+de: Fingerstyle-Akustikgitarre | Kunstvolle Solo-Akustikgitarre, bei der ein Spieler Melodie, Bassline und perkussive Taps gleichzeitig spielt. Warm, detailreich und beeindruckend. || Wählen Sie dies für intime, instrumentale, gitarrengeführte Stücke.
+
+@sg-flamenco mains=mg-folk,mg-latin tags=organic,aggressive
+Flamenco | Fiery Spanish guitar, handclaps and dramatic rhythm. | flamenco | flamenco
+en: Fiery Spanish music with rapid, dramatic guitar strumming and runs, sharp palmas handclaps, foot stamps and passionate, intense emotion. || Pick it for dramatic, passionate, acoustic tracks.
+cs: Flamenco | Ohnivá španělská hudba s rychlým, dramatickým drnkáním a během po strunách kytary, ostrými tlesky palmas, dupáním a vášnivou, intenzivní emocí. || Vyberte pro dramatické, vášnivé akustické skladby.
+de: Flamenco | Feurige spanische Musik mit schnellem, dramatischem Gitarrenschlag und Läufen, scharfen Palmas-Handclaps, Fußstampfen und leidenschaftlicher, intensiver Emotion. || Wählen Sie dies für dramatische, leidenschaftliche Akustik-Tracks.
+
+@sg-girl-crush mains=mg-kpop tags=aggressive,bright
+Girl-crush K-pop | Fierce, confident K-pop with hard beats and bold hooks. | girl-crush K-pop | girl-crush K-pop
+en: Fierce, confident K-pop with hard-hitting trap or EDM beats, brassy synths, chant-like hooks and a bold, powerful attitude. || Pick it for strong, swaggering, performance-ready tracks.
+cs: Girl-crush K-pop | Divoký, sebevědomý K-pop s tvrdými trapovými nebo EDM beaty, kovovými syntezátory, refrény jako pokřik a odvážným, silným postojem. || Vyberte pro silné, sebevědomé skladby připravené na vystoupení.
+de: Girl-Crush-K-Pop | Wilder, selbstbewusster K-Pop mit harten Trap- oder EDM-Beats, blechernen Synths, chantartigen Hooks und kühner, kraftvoller Haltung. || Wählen Sie dies für starke, lässige, bühnenreife Tracks.
+
+@sg-kpop-ballad mains=mg-kpop tags=soft,sad
+K-pop ballad | Emotional piano and string ballads with soaring vocals. | K-pop ballad | K-ballad
+en: Emotional Korean ballads with piano and strings that build slowly to a soaring, heartfelt climax, often used in drama soundtracks. || Pick it for tearful, romantic, cinematic songs.
+cs: K-popová balada | Emotivní korejské balady s pianem a smyčci, které pomalu gradují ke stoupajícímu, procítěnému vrcholu, často používané v soundtracích seriálů. || Vyberte pro dojemné, romantické, filmové písně.
+de: K-Pop-Ballade | Emotionale koreanische Balladen mit Klavier und Streichern, die sich langsam zu einem aufsteigenden, gefühlvollen Höhepunkt steigern, oft in Drama-Soundtracks. || Wählen Sie dies für rührende, romantische, filmische Songs.
+
+@sg-k-hiphop mains=mg-kpop,mg-hiphop tags=electronic
+K-hip-hop | Korean rap beats with crisp trap drums and sleek production. | Korean hip-hop | K-hip-hop
+en: Korean hip-hop with crisp trap or boom-bap drums, sleek, modern production and catchy hooks, often mixing rap with melodic choruses. || Pick it for stylish, polished rap beats.
+cs: K-hip-hop | Korejský hip-hop s ostrými trapovými nebo boom-bap bicími, elegantní moderní produkcí a chytlavými refrény, často míchající rap s melodickými refrény. || Vyberte pro stylové, vyleštěné rapové beaty.
+de: K-Hip-Hop | Koreanischer Hip-Hop mit knackigen Trap- oder Boom-Bap-Drums, eleganter, moderner Produktion und eingängigen Hooks, oft eine Mischung aus Rap und melodischen Refrains. || Wählen Sie dies für stilvolle, polierte Rap-Beats.
+
+@sg-jpop mains=mg-kpop,mg-pop tags=bright
+J-pop | Bright Japanese pop with busy chords, fast melodies and band energy. | bright J-pop | J-pop
+en: Bright, energetic Japanese pop with busy, colourful chord changes, fast, catchy melodies and a mix of band instruments and synths, often heard in anime. || Pick it for upbeat, colourful, anime-style tracks.
+cs: J-pop | Jasný, energický japonský pop s rušnými, barevnými změnami akordů, rychlými, chytlavými melodiemi a mixem kapelových nástrojů a syntezátorů, často k slyšení v anime. || Vyberte pro svižné, barevné skladby ve stylu anime.
+de: J-Pop | Heller, energiegeladener japanischer Pop mit bewegten, bunten Akkordwechseln, schnellen, eingängigen Melodien und einer Mischung aus Bandinstrumenten und Synths, oft aus Anime bekannt. || Wählen Sie dies für flotte, bunte Tracks im Anime-Stil.
+
+@sg-mandopop mains=mg-kpop,mg-pop tags=soft
+Mandopop | Mandarin pop with tender ballads and smooth R&B touches. | Mandopop | Mandopop
+en: Mandarin-language pop known for tender piano ballads, smooth R&B touches and polished arrangements with a gentle, romantic warmth. || Pick it for soft, melodic, romantic pop.
+cs: Mandopop | Pop v mandarínštině známý něžnými klavírními baladami, hladkými R&B prvky a uhlazenými aranžmá s jemnou, romantickou hřejivostí. || Vyberte pro měkký, melodický, romantický pop.
+de: Mandopop | Mandarinsprachiger Pop, bekannt für zarte Klavierballaden, weiche R&B-Anklänge und polierte Arrangements mit sanfter, romantischer Wärme. || Wählen Sie dies für weichen, melodischen, romantischen Pop.
+
+@sg-trot mains=mg-kpop tags=bright,retro
+Trot | Korea's retro, two-beat pop with vibrato vocals and brass. | Korean trot | trot
+en: Korea's oldest pop style: a bouncy, two-beat rhythm, brassy, sentimental melodies and heavy vocal vibrato, nostalgic and fun. || Pick it for retro, kitsch, singalong Korean tracks.
+cs: Trot | Nejstarší korejský popový styl: poskakující dvoudobý rytmus, kovové, sentimentální melodie a silné vibrato hlasu, nostalgický a zábavný. || Vyberte pro retro, kýčovité korejské skladby ke zpívání.
+de: Trot | Koreas ältester Pop-Stil: ein federnder Zweierrhythmus, blecherne, sentimentale Melodien und starkes Gesangsvibrato, nostalgisch und spaßig. || Wählen Sie dies für retro, kitschige koreanische Mitsing-Tracks.
+
+@sg-k-indie mains=mg-kpop,mg-rock tags=organic,soft
+K-indie | Korean indie with soft guitars, band warmth and dreamy melodies. | Korean indie | K-indie
+en: Korean independent music with soft guitars, live band warmth and dreamy, understated melodies, less polished than idol pop and more personal. || Pick it for gentle, artsy, band-led tracks.
+cs: K-indie | Korejská nezávislá hudba s měkkými kytarami, hřejivostí živé kapely a snovými, nenápadnými melodiemi, méně uhlazená než idolový pop a osobnější. || Vyberte pro jemné, umělecké kapelové skladby.
+de: K-Indie | Koreanische Independent-Musik mit weichen Gitarren, Live-Band-Wärme und verträumten, zurückhaltenden Melodien, weniger poliert als Idol-Pop und persönlicher. || Wählen Sie dies für sanfte, künstlerische, bandgeführte Tracks.
+
+@sg-k-rock mains=mg-kpop,mg-rock tags=aggressive
+K-rock | Korean band rock with big guitars and anthemic choruses. | Korean rock | K-rock
+en: Korean band rock with big, bright guitars, driving drums and anthemic choruses, from punchy pop-rock to heavier, emotional band sounds. || Pick it for energetic, guitar-led Korean tracks.
+cs: K-rock | Korejský kapelový rock s velkými, jasnými kytarami, hnacími bicími a hymnickými refrény, od úderného pop-rocku po těžší, emotivní kapelový zvuk. || Vyberte pro energické korejské kytarové skladby.
+de: K-Rock | Koreanischer Bandrock mit großen, hellen Gitarren, treibenden Drums und hymnischen Refrains, von knackigem Pop-Rock bis zu schwereren, emotionalen Bandklängen. || Wählen Sie dies für energiegeladene, gitarrengeführte koreanische Tracks.

@@ -1,0 +1,254 @@
+## productionAesthetic
+@p-raw-live fam=rock,jazz,folk,organic tags=organic
+Raw live take | A band playing together in one room, unedited. | raw live-take recording feel | raw live take
+en: Sounds like real musicians playing together in one room in a single take, with small mistakes, bleed and energy left in. Honest and alive. || Pick it for rock, jazz, blues, folk and live-band beats.
+cs: Syrový živý záznam | Zní jako skuteční muzikanti, kteří hrají spolu v jedné místnosti na jeden záběr, s drobnými chybami, přeslechy a energií, které v nahrávce zůstaly. Upřímné a živé. || Vyberte pro rock, jazz, blues, folk a beaty živé kapely.
+de: ~Rohe Live-Aufnahme | Klingt wie echte Musiker, die gemeinsam in einem Raum in einem Take spielen, mit kleinen Fehlern, Übersprechen und Energie. Ehrlich und lebendig. || Wählen Sie dies für Rock, Jazz, Blues, Folk und Live-Band-Beats.
+
+@p-cassette-4track fam=lofi,folk,rock,experimental tags=lofi
+4-track cassette | Hissy, saturated home-tape recording. | hissy 4-track cassette recording | 4-track cassette
+en: The hissy, saturated sound of a home cassette recorder, a little muffled and wobbly, intimate and charmingly amateur, like a demo from a bedroom. || Pick it for lo-fi indie, bedroom pop and DIY beats.
+cs: Čtyřstopá kazeta | Šumivý, saturovaný zvuk domácího kazetového rekordéru, trochu přidušený a kolísavý, intimní a půvabně amatérský, jako demo z pokojíčku. || Vyberte pro lo-fi indie, bedroom pop a beaty ve stylu udělej si sám.
+de: 4-Spur-Kassette | Der rauschende, gesättigte Klang eines Heim-Kassettenrekorders, etwas dumpf und leiernd, intim und charmant amateurhaft, wie ein Demo aus dem Kinderzimmer. || Wählen Sie dies für Lo-Fi-Indie, Bedroom Pop und DIY-Beats.
+
+@p-sampler-crunch fam=boombap,lofi tags=lofi,warm
+12-bit sampler crunch | Gritty, punchy vintage sampler sound. | gritty 12-bit sampler crunch | 12-bit crunch
+en: The gritty, punchy crunch of vintage 12-bit samplers that made golden-era hip-hop drums hit so hard. Warm, dusty and full of character. || Pick it for boom-bap, jazz rap and dusty soul-sample beats.
+cs: Drsný zvuk 12bitového sampleru | Drsný, úderný zvuk vintage 12bitových samplerů, díky kterým bicí zlaté éry hip-hopu tak tvrdě dopadaly. Hřejivý, zaprášený a plný charakteru. || Vyberte pro boom-bap, jazz rap a zaprášené beaty se soulovými samply.
+de: 12-Bit-Sampler-Crunch | Der raue, knackige Crunch alter 12-Bit-Sampler, durch den die Drums des goldenen Hip-Hop-Zeitalters so hart klangen. Warm, staubig und voller Charakter. || Wählen Sie dies für Boom-Bap, Jazz-Rap und staubige Soul-Sample-Beats.
+
+@p-70s-studio fam=funk,rock,rnb,jazz tags=warm,retro
+1970s studio warmth | Rich analogue desk, dry drums, warm tape. | 1970s analogue studio warmth with dry drums | 70s studio sound
+en: The rich sound of a 1970s analogue studio: warm tape, dry, deadened drums and full, round instruments, as on classic soul, funk and rock records. || Pick it for retro, groove-led and soulful tracks.
+cs: Studiová hřejivost 70. let | Bohatý zvuk analogového studia 70. let: hřejivý pásek, suché, utlumené bicí a plné, kulaté nástroje, jako na klasických soulových, funkových a rockových deskách. || Vyberte pro retro, groovy a procítěné skladby.
+de: Studiowärme der 1970er | Der reiche Klang eines analogen Studios der 1970er: warmes Band, trockene, gedämpfte Drums und volle, runde Instrumente, wie auf klassischen Soul-, Funk- und Rockplatten. || Wählen Sie dies für retro, groovige und gefühlvolle Tracks.
+
+@p-60s-mono fam=rock,rnb,folk tags=retro,warm
+1960s mono vintage | Narrow, warm, old-radio character. | vintage 1960s mono recording character | 60s mono sound
+en: A narrow, warm, slightly boxy vintage sound like an old 1960s record played on a radio, with everything in the centre and gentle tape saturation. || Pick it for retro soul, doo-wop, surf and garage rock.
+cs: Vintage mono 60. let | Úzký, hřejivý, lehce krabicový vintage zvuk jako stará deska z 60. let hraná v rádiu, se vším uprostřed a jemnou páskovou saturací. || Vyberte pro retro soul, doo-wop, surf a garage rock.
+de: Vintage-Mono der 1960er | Ein schmaler, warmer, leicht kastiger Vintage-Sound wie eine alte Platte der 1960er im Radio, alles in der Mitte und mit sanfter Bandsättigung. || Wählen Sie dies für Retro-Soul, Doo-Wop, Surf und Garage Rock.
+
+@p-chrome-futuristic fam=experimental,synthwave,pop,house tags=crisp,electronic
+Chrome futuristic | Shiny, metallic, hyper-modern sound. | shiny chrome futuristic sound | chrome futuristic
+en: A shiny, metallic, hyper-modern sound full of glassy synths and sharp edges, as if the music were made in a spaceship from the future. || Pick it for futuristic pop, hyperpop, deconstructed club and sci-fi beats.
+cs: Chromový futurismus | Lesklý, kovový, hypermoderní zvuk plný skleněných syntezátorů a ostrých hran, jako by hudba vznikla ve vesmírné lodi z budoucnosti. || Vyberte pro futuristický pop, hyperpop, dekonstruovaný klub a sci-fi beaty.
+de: ~Futuristisches Chrom | Ein glänzender, metallischer, hypermoderner Sound voller gläserner Synths und scharfer Kanten, als käme die Musik aus einem Raumschiff der Zukunft. || Wählen Sie dies für futuristischen Pop, Hyperpop, Deconstructed Club und Sci-Fi-Beats.
+
+@p-dub-space fam=reggae,techno,dnb tags=wide
+Dub-wise space | Echoes, drop-outs and huge spring reverb. | dub-wise space with echo throws and drop-outs | dub space
+en: The spacious dub approach: instruments drop in and out, echoes repeat into the distance and spring reverb splashes everywhere. Deep, hypnotic and trippy. || Pick it for dub, dub techno and spacey bass music.
+cs: Dubový prostor | Prostorný dubový přístup: nástroje vypadávají a vracejí se, ozvěny se opakují do dálky a pružinový dozvuk šplíchá všude. Hluboký, hypnotický a trippy. || Vyberte pro dub, dub techno a vesmírnou basovou hudbu.
+de: Dub-Raum | Der weite Dub-Ansatz: Instrumente fallen weg und kehren zurück, Echos wiederholen sich in die Ferne und Federhall spritzt überall. Tief, hypnotisch und trippig. || Wählen Sie dies für Dub, Dub Techno und spacige Bassmusik.
+
+@p-wall-of-sound fam=pop,rock,cinematic tags=big,wide
+Wall of sound | Dense, layered, everything-at-once grandeur. | dense layered wall of sound | wall of sound
+en: A dense, grand sound where many instruments are layered together into one huge, shimmering mass, overwhelming in the best way, like an epic pop record. || Pick it for shoegaze, epic pop and big emotional tracks.
+cs: Zvuková stěna | Hutný, velkolepý zvuk, kde je mnoho nástrojů navrstveno do jedné obrovské, třpytivé masy, ohromující v tom nejlepším smyslu, jako epická popová deska. || Vyberte pro shoegaze, epický pop a velké emotivní skladby.
+de: Klangwand | Ein dichter, grandioser Sound, bei dem viele Instrumente zu einer riesigen, schimmernden Masse geschichtet werden, im besten Sinne überwältigend wie eine epische Popplatte. || Wählen Sie dies für Shoegaze, epischen Pop und große emotionale Tracks.
+
+@p-bedroom-diy fam=lofi,pop,folk tags=soft
+Bedroom DIY | Homemade, imperfect, charming. | homemade bedroom-producer character | bedroom DIY
+en: A homemade sound made on a laptop in a bedroom, a little imperfect and unpolished, but intimate, sincere and full of personality. || Pick it for bedroom pop, lo-fi, indie and diary-like tracks.
+cs: Domácí bedroom produkce | Domácký zvuk vytvořený na notebooku v pokoji, trochu nedokonalý a neuhlazený, ale intimní, upřímný a plný osobnosti. || Vyberte pro bedroom pop, lo-fi, indie a skladby jako z deníku.
+de: Bedroom-DIY | Ein selbstgemachter Sound vom Laptop im Schlafzimmer, etwas unperfekt und unpoliert, aber intim, aufrichtig und voller Persönlichkeit. || Wählen Sie dies für Bedroom Pop, Lo-Fi, Indie und tagebuchartige Tracks.
+
+@p-90s-rave fam=house,dnb,techno tags=retro,electronic
+1990s rave | Raw breakbeats, hoover synths and pirate-radio energy. | 1990s rave production with raw breaks and hoover synths | 90s rave sound
+en: The raw, exciting sound of early 1990s raves: crunchy breakbeats, wobbly hoover synths, piano stabs and the rough energy of pirate radio. || Pick it for old-school rave, jungle, breakbeat and retro club tracks.
+cs: Rave 90. let | Syrový, vzrušující zvuk raných rave večírků 90. let: chrupavé breakbeaty, kolísavé syntezátory hoover, klavírní akordy a hrubá energie pirátských rádií. || Vyberte pro old-school rave, jungle, breakbeat a retro klubové skladby.
+de: Rave der 1990er | Der rohe, aufregende Sound früher 1990er-Raves: knackige Breakbeats, leiernde Hoover-Synths, Piano-Stabs und die raue Energie des Piratenradios. || Wählen Sie dies für Old-School-Rave, Jungle, Breakbeat und Retro-Club-Tracks.
+
+@p-hyper-glossy fam=pop,experimental tags=crisp,bright
+Hyper-glossy | Super-bright, compressed, sugary sheen. | hyper-glossy bright compressed sheen | hyper-glossy
+en: A super-bright, heavily compressed, sugary sheen where everything sparkles and pops, loud and slick, almost cartoonishly polished. || Pick it for hyperpop, K-pop, bubblegum and maximal modern pop beats.
+cs: Hyperlesklý zvuk | Superjasný, silně komprimovaný, cukrový lesk, kde všechno jiskří a praská, hlasitý a uhlazený, skoro kreslenému filmu podobně vyleštěný. || Vyberte pro hyperpop, K-pop, bubblegum a maximalistický moderní pop.
+de: ~Hyperglänzend | Ein superheller, stark komprimierter, zuckriger Glanz, bei dem alles funkelt und knallt, laut und glatt, fast comicartig poliert. || Wählen Sie dies für Hyperpop, K-Pop, Bubblegum und maximalen modernen Pop.
+
+@p-blown-out fam=experimental,trap,rock tags=aggressive
+Blown-out and distorted | Deliberately overloaded, clipping and loud. | deliberately blown-out, clipping distortion | blown-out distortion
+en: Deliberately overloaded and clipping, as if the speakers are about to break, harsh, loud and chaotic, the sound of rage, noise and punk energy. || Pick it for rage, trap metal, noise and extreme beats.
+cs: Přebuzené a zkreslené | Záměrně přetížené a ořezávající, jako by se reproduktory měly rozbít, drsné, hlasité a chaotické, zvuk rage, noise a punkové energie. || Vyberte pro rage, trap metal, noise a extrémní beaty.
+de: ~Übersteuert und verzerrt | Absichtlich überladen und clippend, als würden die Lautsprecher gleich platzen, harsch, laut und chaotisch, der Klang von Rage, Noise und Punk-Energie. || Wählen Sie dies für Rage, Trap Metal, Noise und extreme Beats.
+
+@p-stadium fam=rock,pop,house tags=big,wide
+Stadium-sized | Huge, roomy, made for big crowds. | huge stadium-sized production | stadium-sized
+en: A huge, roomy, larger-than-life sound with big drums, wide layers and lots of space, built to fill an arena and make a crowd sing along. || Pick it for anthems, festival EDM and big rock tracks.
+cs: Stadionový formát | Obrovský, prostorný zvuk větší než život s velkými bicími, širokými vrstvami a spoustou místa, stvořený k zaplnění arény a k tomu, aby dav zpíval. || Vyberte pro hymny, festivalové EDM a velké rockové skladby.
+de: Stadiongröße | Ein riesiger, raumiger, überlebensgroßer Sound mit großen Drums, breiten Schichten und viel Raum, gebaut, um eine Arena zu füllen und die Menge mitsingen zu lassen. || Wählen Sie dies für Hymnen, Festival-EDM und große Rocktracks.
+
+@p-clinical-minimal fam=techno,house,experimental tags=crisp,electronic
+Minimal and clinical | Few sounds, perfectly clean and precise. | minimal, clinical and precise production | clinical minimal
+en: Very few sounds, each perfectly clean, precise and placed with surgical care, cool and controlled, so small details become the main attraction. || Pick it for minimal techno, microhouse and sleek electronic beats.
+cs: Minimalistický a klinický | Velmi málo zvuků, každý dokonale čistý, přesný a umístěný s chirurgickou péčí, chladný a kontrolovaný, takže hlavní atrakcí se stávají drobné detaily. || Vyberte pro minimal techno, microhouse a uhlazené elektronické beaty.
+de: ~Minimalistisch und klinisch | Sehr wenige Klänge, jeder perfekt sauber, präzise und mit chirurgischer Sorgfalt platziert, kühl und kontrolliert, sodass kleine Details zur Hauptattraktion werden. || Wählen Sie dies für Minimal Techno, Microhouse und elegante elektronische Beats.
+
+## soundDesign
+@s-crowd fam=house,rock,funk,gospel
+Crowd ambience | Cheers, chatter and a live-room buzz. | distant crowd ambience and cheers | crowd ambience
+en: The sound of a crowd in the background, cheers, chatter and claps, making the track feel like it was recorded at a live show, party or club. || Pick it for live-feel, party, gospel and celebratory beats.
+cs: Atmosféra davu | Zvuk davu v pozadí, jásot, hovor a potlesk, díky kterému skladba působí, jako by byla nahraná na koncertě, večírku nebo v klubu. || Vyberte pro beaty s živým pocitem, párty, gospel a oslavné beaty.
+de: Publikumsatmosphäre | Der Klang einer Menge im Hintergrund, Jubel, Stimmengewirr und Klatschen, sodass der Track wie bei einem Konzert, einer Party oder im Club aufgenommen wirkt. || Wählen Sie dies für Live-Gefühl, Party-, Gospel- und festliche Beats.
+
+@s-air-horn fam=reggae,garage,drill,dnb tags=aggressive
+Air horns and sirens | Sound-system horns and siren sweeps. | sound-system air horns and siren sweeps | air horns
+en: Loud sound-system air horns and rising siren sweeps that hype the crowd, straight from dancehall, jungle and UK pirate-radio culture. || Pick it for dancehall, jungle, grime and high-energy party beats.
+cs: Klaksony a sirény | Hlasité klaksony ze sound systémů a stoupající sirény, které rozpumpují dav, přímo z kultury dancehallu, jungle a britských pirátských rádií. || Vyberte pro dancehall, jungle, grime a energické párty beaty.
+de: Airhorns und Sirenen | Laute Soundsystem-Airhorns und steigende Sirenen, die die Menge anheizen, direkt aus der Kultur von Dancehall, Jungle und britischem Piratenradio. || Wählen Sie dies für Dancehall, Jungle, Grime und energiegeladene Party-Beats.
+
+@s-radio-static fam=lofi,experimental,synthwave tags=lofi
+Radio static and tuning | Crackling static and dial-tuning sweeps. | crackling radio static and tuning sweeps | radio static
+en: Crackling radio static and the sweep of a dial tuning between stations, nostalgic and mysterious, as if the music is drifting in from far away. || Pick it for lo-fi, retro, eerie and dystopian beats.
+cs: Rádiový šum a ladění | Praskavý rádiový šum a švih ladicího kolečka mezi stanicemi, nostalgické a tajemné, jako by hudba připlouvala odněkud zdaleka. || Vyberte pro lo-fi, retro, strašidelné a dystopické beaty.
+de: Radiorauschen und Senderwechsel | Knisterndes Radiorauschen und das Durchstimmen zwischen Sendern, nostalgisch und geheimnisvoll, als triebe die Musik aus weiter Ferne heran. || Wählen Sie dies für Lo-Fi, Retro, unheimliche und dystopische Beats.
+
+@s-bitcrush fam=experimental,lofi,pop tags=lofi,electronic
+Bitcrushed textures | Crunchy, low-resolution digital grit. | crunchy bitcrushed textures | bitcrush
+en: Sounds crushed down to low resolution, crunchy, crackly and digital, like an old video game or a broken speaker, adding grit and playful character. || Pick it for chiptune, hyperpop, glitch and lo-fi beats.
+cs: Bitcrush textury | Zvuky stlačené na nízké rozlišení, chrupavé, praskavé a digitální, jako stará videohra nebo rozbitý reproduktor, které přidávají drsnost i hravý charakter. || Vyberte pro chiptune, hyperpop, glitch a lo-fi beaty.
+de: Bitcrush-Texturen | Auf niedrige Auflösung zerdrückte Klänge, knusprig, knisternd und digital wie ein altes Videospiel oder ein kaputter Lautsprecher, die Grit und verspielten Charakter bringen. || Wählen Sie dies für Chiptune, Hyperpop, Glitch und Lo-Fi-Beats.
+
+@s-reverse-swells fam=ambient,house,pop,trap
+Reversed swells | Sounds played backwards that suck into each hit. | reversed swells sucking into downbeats | reversed swells
+en: Sounds played backwards so they swell up and suck into the next beat, creating a dreamy, breathing anticipation before each new section. || Pick it for dreamy pop, ambient, house and atmospheric trap.
+cs: Pozpátku přehrané náběhy | Zvuky přehrávané pozpátku, které se vzdouvají a vsávají do další doby, a vytvářejí snové, dýchající očekávání před každou novou částí. || Vyberte pro snový pop, ambient, house a atmosférický trap.
+de: Rückwärts-Swells | Rückwärts abgespielte Klänge, die anschwellen und in den nächsten Schlag gesaugt werden, für eine verträumte, atmende Vorfreude vor jedem neuen Teil. || Wählen Sie dies für verträumten Pop, Ambient, House und atmosphärischen Trap.
+
+@s-nature fam=ambient,folk,afro,lofi tags=organic,calm
+Nature and birdsong | Forest, birds, streams and wind. | forest birdsong and stream field recordings | nature sounds
+en: Gentle field recordings of forests, birdsong, flowing streams and rustling leaves that make the track feel outdoors, peaceful and grounded. || Pick it for ambient, meditation, folk and organic chill beats.
+cs: Příroda a zpěv ptáků | Jemné terénní nahrávky lesů, zpěvu ptáků, tekoucích potoků a šustícího listí, díky kterým skladba působí venkovně, klidně a uzemněně. || Vyberte pro ambient, meditaci, folk a organické pohodové beaty.
+de: Natur und Vogelgesang | Sanfte Feldaufnahmen von Wäldern, Vogelgesang, fließenden Bächen und raschelndem Laub, die den Track draußen, friedlich und geerdet wirken lassen. || Wählen Sie dies für Ambient, Meditation, Folk und organische Chill-Beats.
+
+@s-dub-echo fam=reggae,techno,dnb,garage
+Dub echo throws | Single hits flung into long, repeating echoes. | dub echo throws on snares and stabs | echo throws
+en: Single snare hits or chord stabs flung into long, repeating, filtered echoes that bounce away into the distance, the classic dub trick. || Pick it for dub, reggae, dub techno and bass music.
+cs: Dubové ozvěny | Jednotlivé údery virblu nebo akordů vržené do dlouhých, opakovaných, filtrovaných ozvěn, které odskakují do dálky, klasický dubový trik. || Vyberte pro dub, reggae, dub techno a basovou hudbu.
+de: Dub-Echo-Würfe | Einzelne Snare-Schläge oder Akkord-Stabs, die in lange, sich wiederholende, gefilterte Echos geschleudert werden und in die Ferne hüpfen, der klassische Dub-Trick. || Wählen Sie dies für Dub, Reggae, Dub Techno und Bassmusik.
+
+@s-shimmer fam=ambient,cinematic,rock,gospel tags=wide,bright
+Shimmer reverb | Heavenly reverb that rises an octave. | shimmering octave-up reverb | shimmer reverb
+en: A heavenly reverb that adds a glowing tail an octave higher than the original sound, angelic, spacious and uplifting, like light pouring in. || Pick it for ambient, worship, post-rock and dreamy cinematic beats.
+cs: Třpytivý dozvuk | Nebeský dozvuk, který přidává zářící dozvuk o oktávu výš než původní zvuk, andělský, prostorný a povznášející, jako proudící světlo. || Vyberte pro ambient, chvály, post-rock a snové filmové beaty.
+de: Shimmer-Hall | Ein himmlischer Hall, der eine leuchtende Fahne eine Oktave über dem Originalklang hinzufügt, engelhaft, weit und erhebend wie hereinströmendes Licht. || Wählen Sie dies für Ambient, Worship, Post-Rock und verträumte filmische Beats.
+
+@s-tape-hiss fam=lofi,folk,ambient tags=lofi,warm
+Tape hiss bed | A soft, steady analogue hiss underneath. | soft analogue tape hiss underneath | tape hiss
+en: A soft, steady bed of analogue tape hiss under the whole track, cosy and nostalgic, making it feel like an old recording found in a drawer. || Pick it for lo-fi, ambient, folk and intimate beats.
+cs: Podklad páskového šumu | Měkký, stálý podklad analogového páskového šumu pod celou skladbou, útulný a nostalgický, takže působí jako stará nahrávka nalezená v šuplíku. || Vyberte pro lo-fi, ambient, folk a intimní beaty.
+de: Bandrauschen-Teppich | Ein weicher, gleichmäßiger Teppich aus analogem Bandrauschen unter dem ganzen Track, gemütlich und nostalgisch, wie eine alte Aufnahme aus der Schublade. || Wählen Sie dies für Lo-Fi, Ambient, Folk und intime Beats.
+
+@s-scifi-lasers fam=synthwave,experimental,dnb,house tags=electronic
+Sci-fi lasers and zaps | Laser zaps, bleeps and robotic blips. | sci-fi laser zaps and bleeps | sci-fi zaps
+en: Playful sci-fi sounds such as laser zaps, bleeps, robotic blips and computer chatter that fill gaps and make the track feel futuristic and fun. || Pick it for electro, synthwave, rave and video-game-style beats.
+cs: Sci-fi lasery a pípání | Hravé sci-fi zvuky jako laserové výstřely, pípání, robotické blikání a počítačové štěbetání, které vyplní mezery a dodají skladbě futuristický a zábavný ráz. || Vyberte pro electro, synthwave, rave a beaty ve stylu videoher.
+de: Sci-Fi-Laser und Zaps | Verspielte Sci-Fi-Klänge wie Laser-Zaps, Bleeps, robotische Blips und Computergeplapper, die Lücken füllen und den Track futuristisch und lustig wirken lassen. || Wählen Sie dies für Electro, Synthwave, Rave und Videospiel-Beats.
+
+@s-cathedral fam=cinematic,gospel,ambient tags=wide,orchestral
+Cathedral reverb | Vast stone-hall echoes. | vast cathedral reverb | cathedral reverb
+en: The vast, long echo of a stone cathedral, where every note hangs in the air for seconds, majestic, sacred and awe-inspiring. || Pick it for choral, gospel, epic cinematic and dark ambient beats.
+cs: Katedrální dozvuk | Obrovská, dlouhá ozvěna kamenné katedrály, kde každý tón visí ve vzduchu celé vteřiny, majestátní, posvátná a úctyhodná. || Vyberte pro sborové, gospelové, epické filmové a temně ambientní beaty.
+de: Kathedralenhall | Das weite, lange Echo einer steinernen Kathedrale, in der jeder Ton sekundenlang in der Luft hängt, majestätisch, heilig und ehrfurchtgebietend. || Wählen Sie dies für Chor-, Gospel-, epische filmische und Dark-Ambient-Beats.
+
+@s-stingers fam=cinematic,trap,drill tags=dark
+Dissonant stingers | Sudden, scary orchestral stabs. | dissonant orchestral stingers | stingers
+en: Sudden, dissonant orchestral stabs and screeching string hits that jump out like a horror film scare, adding shock and menace at key moments. || Pick it for horror-trap, dark drill and suspenseful cinematic beats.
+cs: Disonantní údery | Náhlé, disonantní orchestrální údery a ječivé smyčce, které vyskočí jako lekačka z hororu a v klíčových chvílích přidají šok a hrozbu. || Vyberte pro hororový trap, temný drill a napínavé filmové beaty.
+de: ~Dissonante Stinger | Plötzliche, dissonante Orchester-Stabs und kreischende Streicherschläge, die wie ein Horrorfilm-Schreck hervorspringen und an Schlüsselstellen Schock und Bedrohung bringen. || Wählen Sie dies für Horror-Trap, dunklen Drill und spannende filmische Beats.
+
+@s-wind fam=ambient,cinematic,folk tags=calm
+Wind and air | Howling or gentle wind textures. | howling wind and air textures | wind textures
+en: Textures of wind, from a gentle breeze to a lonely howl across open land, adding space, loneliness and a sense of weather and place. || Pick it for ambient, cinematic, folk and desolate atmospheric beats.
+cs: Vítr a vzduch | Textury větru od jemného vánku po osamělé kvílení nad otevřenou krajinou, které přidávají prostor, osamělost a pocit počasí i místa. || Vyberte pro ambient, filmové, folkové a pustě atmosférické beaty.
+de: Wind und Luft | Windtexturen von sanfter Brise bis zu einsamem Heulen über offenem Land, die Weite, Einsamkeit und ein Gefühl von Wetter und Ort hinzufügen. || Wählen Sie dies für Ambient, filmische, folkige und trostlos-atmosphärische Beats.
+
+@s-noise-risers fam=house,techno,dnb,pop tags=electronic
+White-noise risers | Rushing noise sweeps that build to drops. | white-noise risers into drops | noise risers
+en: Rushing sweeps of white noise that rise higher and higher before a drop, building tension and telling dancers that something big is coming. || Pick it for EDM, house, trance, techno and build-and-drop tracks.
+cs: Stoupající bílý šum | Hučící vlny bílého šumu, které stoupají výš a výš před dropem, budují napětí a říkají tanečníkům, že přichází něco velkého. || Vyberte pro EDM, house, trance, techno a skladby s nástupem a dropem.
+de: Weißrausch-Riser | Rauschende Sweeps aus weißem Rauschen, die vor einem Drop immer höher steigen, Spannung aufbauen und den Tanzenden sagen, dass etwas Großes kommt. || Wählen Sie dies für EDM, House, Trance, Techno und Build-and-Drop-Tracks.
+
+## arrangement
+@ar-pop-form fam=pop,rnb,rock
+Verse–chorus–bridge pop form | The classic radio song shape. | verse-chorus-verse-chorus-bridge-chorus form | pop song form
+en: The classic radio song shape: verse, chorus, verse, chorus, a contrasting bridge and a final chorus. Familiar, satisfying and easy to follow. || Pick it for pop, R&B, rock and anything song-like.
+cs: Popová forma sloka–refrén–most | Klasický tvar rádiové písně: sloka, refrén, sloka, refrén, kontrastní most a závěrečný refrén. Známý, uspokojivý a snadno sledovatelný. || Vyberte pro pop, R&B, rock a vše, co má být písní.
+de: Popform mit Strophe, Refrain und Bridge | Die klassische Radiosong-Form: Strophe, Refrain, Strophe, Refrain, eine kontrastierende Bridge und ein letzter Refrain. Vertraut, befriedigend und leicht nachzuvollziehen. || Wählen Sie dies für Pop, R&B, Rock und alles Liedhafte.
+
+@ar-aaba fam=jazz,folk,pop
+AABA song form | Two themes, a contrasting middle, then back. | AABA song form with a contrasting middle eight | AABA form
+en: A timeless song shape where the main theme plays twice, a contrasting middle section follows and then the main theme returns, as in jazz standards and classic pop. || Pick it for jazz, swing and vintage songs.
+cs: Forma AABA | Nadčasový tvar písně, kde hlavní téma zazní dvakrát, následuje kontrastní střední část a pak se hlavní téma vrátí, jako v jazzových standardech a klasickém popu. || Vyberte pro jazz, swing a vintage písně.
+de: AABA-Liedform | Eine zeitlose Liedform, bei der das Hauptthema zweimal erklingt, ein kontrastierender Mittelteil folgt und das Hauptthema zurückkehrt, wie in Jazzstandards und klassischem Pop. || Wählen Sie dies für Jazz, Swing und Vintage-Songs.
+
+@ar-blues-choruses fam=rock,jazz,folk
+Repeating blues choruses | The 12-bar cycle repeats with variations. | repeating 12-bar choruses with variations | blues choruses
+en: The same twelve-bar cycle repeats again and again, each time with a new variation, fill or solo, simple, hypnotic and deeply rooted. || Pick it for blues, boogie, roots rock and jam-style tracks.
+cs: Opakované bluesové chorusy | Stejný dvanáctitaktový cyklus se opakuje znovu a znovu, pokaždé s novou variací, přechodem nebo sólem, jednoduchý, hypnotický a hluboce zakořeněný. || Vyberte pro blues, boogie, kořenový rock a jamovací skladby.
+de: ~Wiederholte Blues-Chorusse | Derselbe Zwölftakt-Zyklus wiederholt sich immer wieder, jedes Mal mit neuer Variation, Fill oder Solo, einfach, hypnotisch und tief verwurzelt. || Wählen Sie dies für Blues, Boogie, Roots Rock und Jam-Tracks.
+
+@ar-extended-mix fam=house,techno,garage,dnb
+Extended club mix | Long intro, long groove, long outro. | extended club mix with long intro and outro | extended mix
+en: A long club version that takes its time, with a long drum intro, extended grooves that slowly add and remove layers and a long outro for DJs. || Pick it for house, techno and dance-floor tracks.
+cs: Prodloužený klubový mix | Dlouhá klubová verze, která si dává načas, s dlouhým úvodem bicích, protaženými groovy, které pomalu přidávají a ubírají vrstvy, a dlouhým závěrem pro DJe. || Vyberte pro house, techno a skladby pro taneční parket.
+de: Extended Club Mix | Eine lange Club-Version, die sich Zeit lässt, mit langem Drum-Intro, ausgedehnten Grooves, die langsam Schichten hinzufügen und entfernen, und langem Outro für DJs. || Wählen Sie dies für House, Techno und Dancefloor-Tracks.
+
+@ar-dance-break fam=pop,afro,latin,house
+Dance break | A drum-and-bass-only section for moves. | stripped dance-break section | dance break
+en: The melody drops away for a short section of only drums, bass and chants, made for dancing, choreography and crowd moments before the last chorus. || Pick it for K-pop, Afrobeats, Latin and pop.
+cs: Taneční pauza | Melodie ustoupí pro krátkou část jen s bicími, basou a pokřiky, stvořenou pro tanec, choreografii a chvíle s davem před posledním refrénem. || Vyberte pro K-pop, afrobeats, latinskou hudbu a pop.
+de: Dance Break | Die Melodie fällt für einen kurzen Teil nur mit Drums, Bass und Rufen weg, gemacht für Tanz, Choreografie und Publikumsmomente vor dem letzten Refrain. || Wählen Sie dies für K-Pop, Afrobeats, Latin und Pop.
+
+@ar-false-ending fam=pop,funk,rock,experimental
+False ending | It seems to end, then comes back. | false ending before a final return | false ending
+en: The track seems to finish, pauses for a moment of silence and then roars back for one last section, a playful surprise that keeps listeners hooked. || Pick it for pop, funk, rock and showy beats.
+cs: Falešný konec | Skladba se zdá být u konce, na chvíli ztichne a pak se s řevem vrátí pro poslední část, hravé překvapení, které posluchače udrží. || Vyberte pro pop, funk, rock a okázalé beaty.
+de: ~Falsches Ende | Der Track scheint zu enden, pausiert einen Moment in Stille und kehrt dann für einen letzten Teil zurück, eine verspielte Überraschung, die Hörer fesselt. || Wählen Sie dies für Pop, Funk, Rock und showreife Beats.
+
+@ar-long-breakdown fam=house,techno,synthwave,ambient
+Long breakdown and lift | Everything strips back, then rebuilds slowly. | long breakdown with a slow rebuild and lift | long breakdown
+en: Midway through, almost everything strips away for a long, emotional breakdown, then the parts slowly rebuild into a huge, euphoric return. || Pick it for trance, progressive house, techno and festival tracks.
+cs: Dlouhý breakdown a nástup | V polovině skoro vše zmizí pro dlouhý, emotivní breakdown a pak se části pomalu skládají zpět do obrovského, euforického návratu. || Vyberte pro trance, progressive house, techno a festivalové skladby.
+de: ~Langer Breakdown mit Lift | In der Mitte fällt fast alles weg für einen langen, emotionalen Breakdown, dann bauen sich die Teile langsam zu einer riesigen, euphorischen Rückkehr auf. || Wählen Sie dies für Trance, Progressive House, Techno und Festival-Tracks.
+
+@ar-jam-solos fam=jazz,funk,rock
+Jam with solos | Head, solos, head. | head-solos-head jam form | jam with solos
+en: A jam-session shape: the band plays the main theme, takes turns improvising solos over the groove and returns to the theme to finish. Loose and lively. || Pick it for jazz, funk, jam rock and live-feel beats.
+cs: Jam se sóly | Tvar jam session: kapela zahraje hlavní téma, střídá se v improvizovaných sólech nad groovem a na konci se k tématu vrátí. Volné a živé. || Vyberte pro jazz, funk, jam rock a beaty s živým pocitem.
+de: Jam mit Soli | Eine Jam-Session-Form: Die Band spielt das Hauptthema, improvisiert abwechselnd Soli über den Groove und kehrt zum Schluss zum Thema zurück. Locker und lebendig. || Wählen Sie dies für Jazz, Funk, Jam Rock und Beats mit Live-Gefühl.
+
+@ar-fade-out fam=pop,rnb,funk,folk
+Classic fade-out | The groove keeps going as the volume fades. | classic fade-out ending | fade-out
+en: Instead of a clear ending, the groove keeps going while the volume slowly fades away, as if the band plays on after you leave the room. || Pick it for retro pop, soul, funk and laid-back tracks.
+cs: Klasické zeslabení | Místo jasného konce groove pokračuje, zatímco hlasitost pomalu slábne, jako by kapela hrála dál, i když odejdete z místnosti. || Vyberte pro retro pop, soul, funk a uvolněné skladby.
+de: ~Klassisches Ausblenden | Statt eines klaren Endes läuft der Groove weiter, während die Lautstärke langsam verklingt, als spiele die Band weiter, nachdem Sie den Raum verlassen haben. || Wählen Sie dies für Retro-Pop, Soul, Funk und entspannte Tracks.
+
+@ar-interlude fam=rnb,boombap,lofi,cinematic
+Mid-track interlude | A short contrasting moment in the middle. | short contrasting interlude mid-track | interlude
+en: A short, contrasting interlude in the middle, perhaps a different groove, a mood change or an ambient moment, before the main beat returns. || Pick it for concept tracks, R&B, rap and story-like beats.
+cs: Mezihra uprostřed | Krátká, kontrastní mezihra uprostřed, třeba jiný groove, změna nálady nebo ambientní chvilka, než se vrátí hlavní beat. || Vyberte pro koncepční skladby, R&B, rap a beaty vyprávějící příběh.
+de: Zwischenspiel in der Mitte | Ein kurzes, kontrastierendes Zwischenspiel in der Mitte, etwa ein anderer Groove, ein Stimmungswechsel oder ein Ambient-Moment, bevor der Haupt-Beat zurückkehrt. || Wählen Sie dies für Konzepttracks, R&B, Rap und erzählende Beats.
+
+@ar-through-composed fam=cinematic,experimental,ambient
+Through-composed journey | Always moving forward, no repeats. | through-composed with no repeated sections | through-composed
+en: The music keeps moving forward through new sections without repeating a chorus, like a story or a film score that never goes back. || Pick it for cinematic, experimental, progressive and storytelling pieces.
+cs: Prokomponovaná cesta | Hudba stále postupuje vpřed novými částmi, aniž by opakovala refrén, jako příběh nebo filmová hudba, která se nikdy nevrací. || Vyberte pro filmové, experimentální, progresivní a vyprávějící skladby.
+de: ~Durchkomponierte Reise | Die Musik bewegt sich immer weiter durch neue Teile, ohne einen Refrain zu wiederholen, wie eine Geschichte oder Filmmusik, die nie zurückgeht. || Wählen Sie dies für filmische, experimentelle, progressive und erzählende Stücke.
+
+@ar-riff-intro fam=rock,funk,drill,pop
+Signature riff intro | Opens with the main riff alone. | opens with the signature riff alone | riff intro
+en: The track opens with its main riff or melody played alone, so listeners recognise it instantly, before the drums and band crash in. || Pick it for rock, funk, drill and any beat with a killer hook.
+cs: Úvod s typickým riffem | Skladba začne svým hlavním riffem nebo melodií hranou samostatně, aby ji posluchači hned poznali, než se přidají bicí a kapela. || Vyberte pro rock, funk, drill a každý beat se zabijáckým hookem.
+de: Intro mit Signature-Riff | Der Track beginnt mit seinem Hauptriff oder seiner Melodie allein, damit Hörer sie sofort erkennen, bevor Drums und Band einsetzen. || Wählen Sie dies für Rock, Funk, Drill und jeden Beat mit Killer-Hook.
+
+@ar-silence-drop fam=trap,drill,house,pop
+Silence before the hook | A beat of total silence, then impact. | a beat of total silence before the hook hits | silence before hook
+en: Everything cuts out for a beat or two of total silence right before the hook, so when it lands the impact feels twice as big. || Pick it for trap, drill, EDM and pop with big drops.
+cs: Ticho před hookem | Vše na dobu či dvě úplně ztichne těsně před hookem, takže když dopadne, náraz působí dvakrát silněji. || Vyberte pro trap, drill, EDM a pop s velkými dropy.
+de: Stille vor dem Hook | Alles setzt für einen oder zwei Schläge völliger Stille direkt vor dem Hook aus, sodass der Einschlag doppelt so groß wirkt. || Wählen Sie dies für Trap, Drill, EDM und Pop mit großen Drops.
+
+@ar-two-part fam=experimental,trap,cinematic,rock
+Two-part suite | Two distinct halves with different moods. | two-part suite with contrasting halves | two-part suite
+en: The track is built as two clearly different halves, such as calm then heavy, or dark then bright, joined by a transition, like two songs in one. || Pick it for ambitious, progressive or storytelling beats.
+cs: Dvoudílná suita | Skladba je postavená ze dvou zřetelně odlišných polovin, třeba klidné a pak těžké nebo temné a pak jasné, spojených přechodem, jako dvě písně v jedné. || Vyberte pro ambiciózní, progresivní nebo vyprávějící beaty.
+de: ~Zweiteilige Suite | Der Track besteht aus zwei klar verschiedenen Hälften, etwa ruhig dann schwer oder dunkel dann hell, verbunden durch einen Übergang, wie zwei Songs in einem. || Wählen Sie dies für ambitionierte, progressive oder erzählende Beats.

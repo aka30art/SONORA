@@ -1,0 +1,174 @@
+## subgenre
+@sg-chillhop mains=mg-lofi,mg-hiphop tags=lofi,calm
+Chillhop | Smooth, jazzy beats with clean drums and sunny keys. | smooth chillhop | chillhop
+en: Smooth, jazzy instrumental hip-hop with clean, gentle drums, warm keys and guitar and a sunny, relaxed mood that is a little brighter than lo-fi. || Pick it for easy, upbeat study beats.
+cs: Chillhop | Hladký, jazzový instrumentální hip-hop s čistými, jemnými bicími, hřejivými klávesami a kytarou a slunečnou, uvolněnou náladou, o něco jasnější než lo-fi. || Vyberte pro lehké, svižné beaty ke studiu.
+de: Chillhop | Weicher, jazziger Instrumental-Hip-Hop mit sauberen, sanften Drums, warmen Keys und Gitarre und einer sonnigen, entspannten Stimmung, etwas heller als Lo-Fi. || Wählen Sie dies für lockere, flotte Lern-Beats.
+
+@sg-jazzhop mains=mg-lofi,mg-jazz tags=lofi,organic
+Jazzhop | Lo-fi beats built on jazz piano, sax and upright bass samples. | jazzhop | jazzhop
+en: Lo-fi hip-hop built on jazz piano, saxophone and upright bass samples, with swung, dusty drums and rich, late-night chords. || Pick it for cosy, sophisticated, café-style beats.
+cs: Jazzhop | Lo-fi hip-hop postavený na samplech jazzového piana, saxofonu a kontrabasu, se swingujícími, zaprášenými bicími a bohatými nočními akordy. || Vyberte pro útulné, vytříbené beaty jako z kavárny.
+de: Jazzhop | Lo-Fi-Hip-Hop aus Jazzklavier-, Saxofon- und Kontrabass-Samples, mit geswingten, staubigen Drums und reichen Late-Night-Akkorden. || Wählen Sie dies für gemütliche, raffinierte Beats im Café-Stil.
+
+@sg-lofi-rnb mains=mg-lofi,mg-rnb tags=lofi,smooth
+Lo-fi R&B | Soft R&B chords and melodies with dusty, hazy lo-fi texture. | lo-fi R&B | lo-fi R&B
+en: Soft, romantic R&B chords and melodies wrapped in a dusty, hazy lo-fi texture, with gentle swung drums and a warm, intimate mood. || Pick it for tender, mellow, late-night beats.
+cs: Lo-fi R&B | Měkké, romantické R&B akordy a melodie zabalené do zaprášené, zamlžené lo-fi textury, s jemnými swingujícími bicími a hřejivou, intimní náladou. || Vyberte pro něžné, jemné noční beaty.
+de: Lo-Fi R&B | Weiche, romantische R&B-Akkorde und -Melodien in staubiger, dunstiger Lo-Fi-Textur, mit sanft geswingten Drums und warmer, intimer Stimmung. || Wählen Sie dies für zarte, milde Late-Night-Beats.
+
+@sg-sleep-lofi mains=mg-lofi,mg-ambient tags=calm,soft
+Sleep / study lo-fi | Extra-soft, slow lo-fi with muted drums and gentle pads. | soft sleep lo-fi | sleep lo-fi
+en: Extra-soft, slow lo-fi designed to fade into the background, with muted drums, gentle pads, quiet piano and no sudden changes. || Pick it for sleeping, focusing or winding down.
+cs: Lo-fi na spaní / studium | Extra měkké, pomalé lo-fi stvořené k tomu, aby splynulo s pozadím, s tlumenými bicími, jemnými pady, tichým pianem a bez náhlých změn. || Vyberte na spaní, soustředění nebo zklidnění.
+de: Lo-Fi zum Schlafen / Lernen | Extra weiches, langsames Lo-Fi, das im Hintergrund verschwinden soll, mit gedämpften Drums, sanften Pads, leisem Klavier und ohne plötzliche Wechsel. || Wählen Sie dies zum Schlafen, Konzentrieren oder Abschalten.
+
+@sg-ambient-lofi mains=mg-lofi,mg-ambient tags=lofi,calm
+Ambient lo-fi | Drifting, beatless or near-beatless lo-fi textures. | ambient lo-fi | ambient lo-fi
+en: Drifting, washed-out lo-fi where the drums almost disappear, leaving warm tape textures, soft synths and field sounds to float. || Pick it for dreamy, meditative background music.
+cs: Ambientní lo-fi | Plující, vybledlé lo-fi, kde bicí téměř mizí a zůstávají hřejivé textury pásky, měkké syntezátory a zvuky prostředí, které se vznášejí. || Vyberte pro snovou, meditativní hudbu do pozadí.
+de: Ambient Lo-Fi | Schwebendes, verwaschenes Lo-Fi, bei dem die Drums fast verschwinden und warme Bandtexturen, weiche Synths und Umgebungsgeräusche treiben. || Wählen Sie dies für verträumte, meditative Hintergrundmusik.
+
+@sg-vaporwave mains=mg-lofi,mg-electronic tags=retro,lofi
+Vaporwave | Slowed 80s and 90s samples, mall-music nostalgia and haze. | vaporwave | vaporwave
+en: Slowed-down, pitched-down 1980s and 90s samples of smooth jazz, adverts and mall music, drenched in reverb and a strange, dreamy nostalgia. || Pick it for surreal, retro, ironic-chill beats.
+cs: Vaporwave | Zpomalené a podladěné samply smooth jazzu, reklam a hudby z obchodních center 80. a 90. let, zalité dozvukem a zvláštní, snovou nostalgií. || Vyberte pro surreálné, retro, ironicky odpočinkové beaty.
+de: Vaporwave | Verlangsamte, tiefergestimmte Samples aus Smooth Jazz, Werbung und Kaufhausmusik der 1980er und 90er, getränkt in Hall und seltsamer, verträumter Nostalgie. || Wählen Sie dies für surreale, retro, ironisch-entspannte Beats.
+
+@sg-chillwave mains=mg-lofi,mg-electronic,mg-pop tags=retro,soft
+Chillwave | Hazy, sun-faded synth-pop with warm, washed-out textures. | chillwave | chillwave
+en: Hazy, sun-faded electronic pop with warm, washed-out synths, simple drum machines and dreamy, echoing vocals. Like a faded summer photo. || Pick it for nostalgic, warm, dreamy tracks.
+cs: Chillwave | Zamlžený, sluncem vybledlý elektronický pop s hřejivými, vybledlými syntezátory, jednoduchými bicími automaty a snovými, ozvěnovými vokály. Jako vybledlá letní fotka. || Vyberte pro nostalgické, hřejivé a snové skladby.
+de: Chillwave | Dunstiger, sonnengebleichter Elektro-Pop mit warmen, verwaschenen Synths, einfachen Drumcomputern und verträumten, hallenden Vocals. Wie ein verblasstes Sommerfoto. || Wählen Sie dies für nostalgische, warme, verträumte Tracks.
+
+@sg-dusty-lofi mains=mg-lofi,mg-hiphop tags=lofi,organic
+Dusty lo-fi boom-bap | Heavier, crunchy boom-bap drums under muffled samples. | dusty lo-fi boom-bap | lo-fi boom-bap
+en: Lo-fi with more punch: crunchy, heavier boom-bap drums under muffled, filtered samples and thick vinyl crackle, nodding rather than drifting. || Pick it for gritty, head-nod lo-fi beats.
+cs: Zaprášený lo-fi boom-bap | Lo-fi s větším úderem: chrupavé, těžší bicí boom-bap pod tlumenými, filtrovanými samply a hustým praskáním desky, spíš kývavé než plující. || Vyberte pro drsné lo-fi beaty ke kývání hlavou.
+de: ~Staubiger Lo-Fi-Boom-Bap | Lo-Fi mit mehr Druck: knusprige, schwerere Boom-Bap-Drums unter gedämpften, gefilterten Samples und dickem Vinylknistern, eher nickend als schwebend. || Wählen Sie dies für raue Lo-Fi-Beats zum Kopfnicken.
+
+@sg-nu-jazz mains=mg-jazz,mg-electronic tags=organic,electronic
+Nu-jazz | Jazz playing mixed with electronic beats and textures. | nu-jazz | nu-jazz
+en: Modern jazz mixed with electronic music: live-sounding horns, keys and bass over programmed beats, broken rhythms and atmospheric textures. || Pick it for stylish, forward-looking jazz grooves.
+cs: Nu-jazz | Moderní jazz smíchaný s elektronikou: živě znějící dechy, klávesy a basa nad programovanými beaty, lámanými rytmy a atmosférickými texturami. || Vyberte pro stylové, moderní jazzové groovy.
+de: Nu Jazz | Moderner Jazz gemischt mit elektronischer Musik: live klingende Bläser, Keys und Bass über programmierten Beats, gebrochenen Rhythmen und atmosphärischen Texturen. || Wählen Sie dies für stilvolle, zukunftsgewandte Jazz-Grooves.
+
+@sg-jazz-fusion mains=mg-jazz,mg-rock,mg-funk tags=organic
+Jazz fusion | Virtuosic jazz with electric keys, rock drums and funk bass. | jazz fusion | jazz fusion
+en: Virtuosic 1970s-style jazz with electric keyboards, synths, rock-powered drums and funky, busy bass. Complex, energetic and full of solos. || Pick it for technical, dazzling, musician-heavy tracks.
+cs: Jazz fusion | Virtuózní jazz ve stylu 70. let s elektrickými klávesami, syntezátory, rockově silnými bicími a funkovou, rušnou basou. Složitý, energický a plný sól. || Vyberte pro technické, oslnivé skladby plné muzikantství.
+de: Jazz Fusion | Virtuoser Jazz im Stil der 1970er mit elektrischen Keyboards, Synths, rockigen Drums und funkigem, bewegtem Bass. Komplex, energiegeladen und voller Soli. || Wählen Sie dies für technische, glänzende Tracks voller Musikalität.
+
+@sg-acid-jazz mains=mg-jazz,mg-funk tags=warm,retro
+Acid jazz | Groovy UK jazz-funk with Hammond organ and dance beats. | acid jazz | acid jazz
+en: Groovy late-1980s and 90s UK jazz-funk with Hammond organ, wah guitar, horns and a dance-floor beat, cool and soulful. || Pick it for funky, stylish, retro jazz grooves.
+cs: Acid jazz | Groovy britský jazz-funk konce 80. a 90. let s Hammondovými varhanami, kytarou s wah, dechy a tanečním rytmem, cool a procítěný. || Vyberte pro funkové, stylové retro jazzové groovy.
+de: Acid Jazz | Grooviger britischer Jazz-Funk der späten 1980er und 90er mit Hammond-Orgel, Wah-Gitarre, Bläsern und Tanzflächen-Beat, cool und soulig. || Wählen Sie dies für funkige, stilvolle Retro-Jazz-Grooves.
+
+@sg-smooth-jazz mains=mg-jazz tags=smooth,soft
+Smooth jazz | Polished, mellow jazz with soft sax and gentle grooves. | smooth jazz | smooth jazz
+en: Polished, mellow jazz with soft saxophone or guitar melodies, gentle grooves and silky keys. Easy-going, relaxing and never harsh. || Pick it for calm, elegant, easy-listening tracks.
+cs: Smooth jazz | Uhlazený, jemný jazz s měkkými melodiemi saxofonu nebo kytary, jemnými groovy a hedvábnými klávesami. Pohodový, uklidňující a nikdy ostrý. || Vyberte pro klidné, elegantní skladby k poslechu.
+de: Smooth Jazz | Polierter, milder Jazz mit weichen Saxofon- oder Gitarrenmelodien, sanften Grooves und seidigen Keys. Locker, entspannend und nie hart. || Wählen Sie dies für ruhige, elegante Easy-Listening-Tracks.
+
+@sg-bebop mains=mg-jazz tags=organic,fast
+Bebop / straight-ahead | Fast, swinging small-group jazz with walking bass. | swinging straight-ahead jazz | bebop
+en: Classic small-group jazz with a swinging ride cymbal, walking upright bass, fast piano comping and quick, intricate horn lines. || Pick it for authentic, swinging, acoustic jazz.
+cs: Bebop / straight-ahead | Klasický jazz malé skupiny s houpavým rideovým činelem, kráčejícím kontrabasem, rychlým klavírním doprovodem a svižnými, spletitými linkami dechů. || Vyberte pro autentický, houpavý akustický jazz.
+de: Bebop / Straight-Ahead | Klassischer Kleingruppen-Jazz mit swingendem Ride-Becken, laufendem Kontrabass, schnellem Klavier-Comping und flinken, kunstvollen Bläserlinien. || Wählen Sie dies für authentischen, swingenden akustischen Jazz.
+
+@sg-modal-jazz mains=mg-jazz tags=calm,organic
+Modal jazz | Cool, open jazz that floats over one or two scales. | modal jazz | modal jazz
+en: Cool, spacious jazz that floats over one or two scales for a long time instead of many fast chord changes. Calm, deep and hypnotic. || Pick it for moody, open, late-night jazz.
+cs: Modální jazz | Chladný, prostorný jazz, který se dlouho vznáší nad jednou nebo dvěma stupnicemi místo mnoha rychlých změn akordů. Klidný, hluboký a hypnotický. || Vyberte pro náladový, otevřený noční jazz.
+de: ~Modaler Jazz | Kühler, weiträumiger Jazz, der lange über einer oder zwei Tonleitern schwebt statt über viele schnelle Akkordwechsel. Ruhig, tief und hypnotisch. || Wählen Sie dies für stimmungsvollen, offenen Late-Night-Jazz.
+
+@sg-spiritual-jazz mains=mg-jazz,mg-gospel tags=organic,experimental
+Spiritual jazz | Searching, cosmic jazz with harp, drones and long solos. | spiritual jazz | spiritual jazz
+en: Searching, cosmic jazz with harp, deep drones, hand percussion and long, prayer-like saxophone solos. Meditative, intense and uplifting. || Pick it for deep, transcendent, soulful tracks.
+cs: Spirituální jazz | Hledající, kosmický jazz s harfou, hlubokými drony, ručními perkusemi a dlouhými sóly saxofonu jako modlitba. Meditativní, intenzivní a povznášející. || Vyberte pro hluboké, přesahující, procítěné skladby.
+de: Spiritual Jazz | Suchender, kosmischer Jazz mit Harfe, tiefen Drones, Handpercussion und langen, gebetsartigen Saxofon-Soli. Meditativ, intensiv und erhebend. || Wählen Sie dies für tiefe, transzendente, gefühlvolle Tracks.
+
+@sg-broken-beat mains=mg-jazz,mg-electronic tags=warm
+Broken beat | Off-kilter, swung London rhythms with jazzy keys. | London broken beat | broken beat
+en: A London style of syncopated, off-kilter rhythms that break the steady pulse, mixed with jazzy keys, deep bass and soulful vocals. || Pick it for groovy, sophisticated, unusual rhythms.
+cs: Broken beat | Londýnský styl synkopovaných, nevyvážených rytmů, které lámou stálý puls, smíchaný s jazzovými klávesami, hlubokou basou a soulovými vokály. || Vyberte pro groovy, vytříbené a neobvyklé rytmy.
+de: Broken Beat | Ein Londoner Stil mit synkopierten, schrägen Rhythmen, die den gleichmäßigen Puls brechen, gemischt mit jazzigen Keys, tiefem Bass und souligen Vocals. || Wählen Sie dies für groovige, raffinierte, ungewöhnliche Rhythmen.
+
+@sg-cool-jazz mains=mg-jazz tags=soft,organic
+Cool jazz | Relaxed, soft-toned 50s jazz with muted trumpet and brushes. | cool jazz | cool jazz
+en: Relaxed 1950s jazz with soft tones, muted trumpet, brushed drums and gentle, lyrical melodies. Calm, understated and stylish. || Pick it for smoky, elegant, low-key jazz moods.
+cs: Cool jazz | Uvolněný jazz 50. let s měkkými tóny, trubkou s dusítkem, bicími hranými metličkami a jemnými, lyrickými melodiemi. Klidný, zdrženlivý a stylový. || Vyberte pro zakouřené, elegantní a tlumené jazzové nálady.
+de: Cool Jazz | Entspannter Jazz der 1950er mit weichen Tönen, gedämpfter Trompete, Besen-Drums und sanften, lyrischen Melodien. Ruhig, zurückhaltend und stilvoll. || Wählen Sie dies für verrauchte, elegante, zurückhaltende Jazz-Stimmungen.
+
+@sg-latin-jazz mains=mg-jazz,mg-latin tags=bright,organic
+Latin jazz | Jazz harmony over Afro-Cuban rhythms, congas and piano montunos. | Latin jazz | Latin jazz
+en: Jazz harmony and solos over Afro-Cuban and Brazilian rhythms, with congas, timbales, syncopated piano patterns and hot horn lines. || Pick it for lively, sophisticated, rhythmic jazz.
+cs: Latin jazz | Jazzová harmonie a sóla nad afrokubánskými a brazilskými rytmy, s kongami, timbales, synkopovanými klavírními vzorci a žhavými linkami dechů. || Vyberte pro živý, vytříbený, rytmický jazz.
+de: Latin Jazz | Jazzharmonie und Soli über afrokubanischen und brasilianischen Rhythmen, mit Congas, Timbales, synkopierten Klaviermustern und heißen Bläserlinien. || Wählen Sie dies für lebhaften, raffinierten, rhythmischen Jazz.
+
+@sg-p-funk mains=mg-funk tags=bright,retro
+P-funk | Cosmic, synth-heavy 70s funk with deep grooves and big chants. | cosmic P-funk | P-funk
+en: Cosmic, larger-than-life 1970s funk with deep, rubbery synth bass, squiggly synth leads, big group chants and long, deep grooves. || Pick it for wild, spaced-out, groovy beats.
+cs: P-funk | Kosmický funk 70. let větší než život, s hlubokou, gumovou syntezátorovou basou, kroutícími se syntezátorovými linkami, velkými sborovými popěvky a dlouhými, hlubokými groovy. || Vyberte pro divoké, vesmírné, groovy beaty.
+de: P-Funk | Kosmischer, überlebensgroßer Funk der 1970er mit tiefem, gummiartigem Synth-Bass, verschnörkelten Synth-Leads, großen Gruppen-Chants und langen, tiefen Grooves. || Wählen Sie dies für wilde, abgespacte, groovige Beats.
+
+@sg-classic-funk mains=mg-funk tags=organic,retro
+Classic 70s funk | Tight live band: syncopated drums, slap bass and horn hits. | classic 70s funk | classic funk
+en: The tight live-band sound of 1970s funk: syncopated drums with ghost notes, popping bass, choppy rhythm guitar and punchy horn hits on the one. || Pick it for authentic, sweaty, groovy beats.
+cs: Klasický funk 70. let | Těsný zvuk živé kapely funku 70. let: synkopované bicí s duchovými údery, výrazná basa, sekaná rytmická kytara a úderné dechy na první dobu. || Vyberte pro autentické, zpocené, groovy beaty.
+de: ~Klassischer 70er-Funk | Der enge Live-Band-Sound des Funk der 1970er: synkopierte Drums mit Ghost Notes, knackiger Bass, abgehackte Rhythmusgitarre und kräftige Bläser auf der Eins. || Wählen Sie dies für authentische, schweißtreibende, groovige Beats.
+
+@sg-disco mains=mg-funk tags=bright,retro
+Classic disco | Four-on-the-floor, octave bass, strings and open hi-hats. | classic disco | disco
+en: The glittering 1970s disco sound: four-on-the-floor kick, bouncing octave bass, sweeping strings, open hi-hats and a joyful, glamorous lift. || Pick it for glamorous, feel-good dance tracks.
+cs: Klasické disco | Třpytivý zvuk disca 70. let: kopák na každou dobu, poskakující oktávová basa, rozmáchlé smyčce, otevřené hi-haty a radostné, okouzlující vzepětí. || Vyberte pro okouzlující taneční skladby s dobrou náladou.
+de: ~Klassische Disco | Der glitzernde Disco-Sound der 1970er: Four-on-the-Floor-Kick, federnder Oktavbass, schwungvolle Streicher, offene Hi-Hats und freudiger, glamouröser Schwung. || Wählen Sie dies für glamouröse Gute-Laune-Tanztracks.
+
+@sg-nu-disco mains=mg-funk,mg-house tags=bright
+Nu-disco | Modern disco with analogue synths, funky bass and sheen. | nu-disco | nu-disco
+en: Modern disco revival with analogue synths, funky, slapping bass, filtered guitars and a polished, shiny groove at house tempo. || Pick it for stylish, retro-modern dance tracks.
+cs: Nu-disco | Moderní návrat disca s analogovými syntezátory, funkovou, plácavou basou, filtrovanými kytarami a uhlazeným, lesklým groovem v tempu house. || Vyberte pro stylové, retro-moderní taneční skladby.
+de: Nu-Disco | Modernes Disco-Revival mit analogen Synths, funkigem Slap-Bass, gefilterten Gitarren und poliertem, glänzendem Groove im House-Tempo. || Wählen Sie dies für stilvolle, retro-moderne Tanztracks.
+
+@sg-boogie mains=mg-funk,mg-rnb tags=retro,warm
+Boogie | Early-80s post-disco with synth bass, claps and smooth keys. | early-80s boogie | boogie
+en: Early-1980s post-disco funk with rubbery synth bass, drum-machine claps, smooth keys and sweet vocals. Slick, groovy and danceable. || Pick it for smooth, retro, roller-disco grooves.
+cs: Boogie | Post-disco funk počátku 80. let s gumovou syntezátorovou basou, tlesky z bicích automatů, hladkými klávesami a sladkým zpěvem. Uhlazený, groovy a taneční. || Vyberte pro hladké retro groovy jako z kolečkové diskotéky.
+de: Boogie | Post-Disco-Funk der frühen 1980er mit gummiartigem Synth-Bass, Drumcomputer-Claps, weichen Keys und süßen Vocals. Glatt, groovig und tanzbar. || Wählen Sie dies für weiche Retro-Grooves wie in der Rollschuh-Disco.
+
+@sg-italo-disco mains=mg-funk,mg-electronic tags=retro,electronic
+Italo disco | 80s European synth disco with arpeggios and drama. | Italo disco | Italo disco
+en: Dramatic 1980s European synth disco with pulsing arpeggiated bass, bright synth melodies, drum machines and a romantic, slightly cheesy sparkle. || Pick it for retro, synth-heavy dance tracks.
+cs: Italo disco | Dramatické evropské syntezátorové disco 80. let s pulzující arpeggiovou basou, jasnými syntezátorovými melodiemi, bicími automaty a romantickým, lehce kýčovitým leskem. || Vyberte pro retro taneční skladby plné syntezátorů.
+de: Italo Disco | Dramatische europäische Synth-Disco der 1980er mit pulsierendem Arpeggio-Bass, hellen Synth-Melodien, Drumcomputern und romantischem, leicht kitschigem Glanz. || Wählen Sie dies für retro, synthlastige Tanztracks.
+
+@sg-electro-funk mains=mg-funk,mg-electronic tags=retro,electronic
+Electro-funk | Robotic 80s funk with talk-box, vocoder and drum machines. | electro-funk | electro-funk
+en: Robotic early-1980s funk with drum-machine beats, talk-box and vocoder voices, synth bass and a playful, futuristic groove made for breakdancing. || Pick it for retro-futuristic, funky dance beats.
+cs: Electro-funk | Robotický funk počátku 80. let s beaty bicích automatů, hlasy z talkboxu a vokodéru, syntezátorovou basou a hravým, futuristickým groovem. || Vyberte pro retro-futuristické, funkové taneční beaty.
+de: Electro-Funk | Robotischer Funk der frühen 1980er mit Drumcomputer-Beats, Talkbox- und Vocoder-Stimmen, Synth-Bass und verspieltem, futuristischem Groove. || Wählen Sie dies für retro-futuristische, funkige Tanz-Beats.
+
+@sg-funk-rock mains=mg-funk,mg-rock tags=aggressive,organic
+Funk rock | Slap bass and funky drums with loud, distorted rock guitars. | funk rock | funk rock
+en: Funky, slapping bass and syncopated drums combined with loud, distorted rock guitar riffs and an energetic, sweaty live-band feel. || Pick it for punchy, groovy, guitar-heavy beats.
+cs: Funk rock | Funková, plácavá basa a synkopované bicí spojené s hlasitými, zkreslenými rockovými kytarovými riffy a energickým, zpoceným pocitem živé kapely. || Vyberte pro úderné, groovy beaty plné kytar.
+de: Funk Rock | Funkiger Slap-Bass und synkopierte Drums kombiniert mit lauten, verzerrten Rock-Gitarrenriffs und energiegeladenem, schweißtreibendem Live-Band-Gefühl. || Wählen Sie dies für knackige, groovige, gitarrenlastige Beats.
+
+@sg-go-go mains=mg-funk,mg-club tags=organic
+Go-go | Washington DC funk with non-stop conga and cowbell grooves. | Washington go-go | go-go
+en: Funk from Washington DC built on a non-stop, swinging percussion groove of congas, cowbells and drums, with call-and-response chants and horns. || Pick it for percussive, live, party-band grooves.
+cs: Go-go | Funk z Washingtonu postavený na nepřetržitém, houpavém groovu kong, kravských zvonců a bicích, s pokřikem ve stylu výzva–odpověď a dechy. || Vyberte pro perkusivní groovy živé párty kapely.
+de: Go-Go | Funk aus Washington DC auf einem ununterbrochenen, swingenden Percussion-Groove aus Congas, Cowbells und Drums, mit Call-and-Response-Chants und Bläsern. || Wählen Sie dies für perkussive Live-Partyband-Grooves.
+
+@sg-minneapolis mains=mg-funk,mg-pop tags=bright,retro
+Minneapolis sound | 80s synth-funk with sharp drum machines and stabby synths. | 80s Minneapolis sound | Minneapolis funk
+en: The 1980s Minneapolis sound: lean, sharp drum-machine beats, stabbing synths in place of horns, funky guitar and a sexy, minimal swagger. || Pick it for sleek, retro synth-funk.
+cs: Minneapoliský zvuk | Minneapoliský zvuk 80. let: štíhlé, ostré beaty bicích automatů, bodavé syntezátory místo dechů, funková kytara a sexy, minimalistický styl. || Vyberte pro elegantní retro syntezátorový funk.
+de: Minneapolis Sound | Der Minneapolis-Sound der 1980er: schlanke, scharfe Drumcomputer-Beats, stechende Synths statt Bläsern, funkige Gitarre und sexy, minimaler Swagger. || Wählen Sie dies für eleganten Retro-Synth-Funk.
+
+@sg-space-disco mains=mg-funk,mg-electronic tags=retro,wide
+Space disco | Cosmic late-70s disco with arpeggiated synths and sci-fi sweeps. | cosmic space disco | space disco
+en: Cosmic late-1970s disco where arpeggiated synths, sci-fi sweeps and laser sounds replace the strings, over a steady, galloping groove. || Pick it for retro-futuristic, spacey dance tracks.
+cs: Space disco | Kosmické disco konce 70. let, kde arpeggiové syntezátory, sci-fi přeliv a laserové zvuky nahrazují smyčce, nad stálým, cválajícím groovem. || Vyberte pro retro-futuristické, vesmírné taneční skladby.
+de: Space Disco | Kosmische Disco der späten 1970er, bei der Arpeggio-Synths, Sci-Fi-Sweeps und Laserklänge die Streicher ersetzen, über einem gleichmäßigen, galoppierenden Groove. || Wählen Sie dies für retro-futuristische, spacige Tanztracks.

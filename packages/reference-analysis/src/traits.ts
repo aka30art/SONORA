@@ -1,4 +1,5 @@
 import type { CategoryId } from "@sonora/blueprint";
+import { findCatalogueOption } from "@sonora/question-engine";
 
 /**
  * Small curated reference-trait catalogue (Phase 1, no LLM). Traits are
@@ -31,7 +32,20 @@ export interface SongEntry {
   traits: TraitSet;
 }
 
-const t = (options: TraitSet["options"], notes: TraitSet["notes"]): TraitSet => ({ options, notes });
+/**
+ * Traits are written with sub-genre ids under `genre` (they predate the
+ * main/sub split). Normalise: the sub-genres move to `subgenre` and `genre`
+ * gets the main genre each one sits under.
+ */
+const t = (options: TraitSet["options"], notes: TraitSet["notes"]): TraitSet => {
+  const subs = options.genre ?? [];
+  if (!subs.length || options.subgenre) return { options, notes };
+  const mains = [...new Set(subs.map((id) => findCatalogueOption(id)?.option.mains?.[0]).filter((x): x is string => !!x))].slice(0, 2);
+  return {
+    options: { ...options, genre: mains, subgenre: subs },
+    notes: { ...notes, ...(notes.genre ? { subgenre: notes.genre } : {}) },
+  };
+};
 
 export const ARTISTS: readonly ArtistEntry[] = [
   { id: "travis-scott", name: "Travis Scott", aliases: ["La Flame"], traits: t(

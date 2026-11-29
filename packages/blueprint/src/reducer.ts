@@ -89,6 +89,31 @@ export function applyEvent(prev: SessionState, e: SessionEvent): SessionState {
       if (s.phase !== "questioning") s.phase = "questioning";
       return s;
     }
+    case "OptionsRefreshed": {
+      const q = s.openQuestion;
+      if (!q || q.id !== e.questionId) throw new RuleViolation("no-open-question", "Refresh does not match the open question.");
+      const meaningful = e.options.filter((o) => o.kind === "option");
+      if (meaningful.length < MIN_MEANINGFUL_OPTIONS) throw new RuleViolation("min-12-options", `Question has ${meaningful.length} meaningful options; at least ${MIN_MEANINGFUL_OPTIONS} are required.`);
+      const last = e.options[e.options.length - 1];
+      if (!last || last.id !== MANUAL_OPTION_ID || e.options.filter((o) => o.kind === "manual").length !== 1) {
+        throw new RuleViolation("manual-option-last", "“Other — manual input” must be present exactly once, as the last option.");
+      }
+      s.openQuestion = { ...q, options: e.options, shown: e.shown, refreshes: (q.refreshes ?? 0) + 1, reshuffled: e.reshuffled };
+      // Pending catalogue picks that are no longer on screen are dropped; manual text is kept.
+      const f = s.fields[q.category];
+      if (f.state === "pending" && f.value) {
+        const ids = new Set(e.options.map((o) => o.id));
+        const kept = f.value.selections.filter((x) => ids.has(x.optionId));
+        if (kept.length !== f.value.selections.length) {
+          if (!kept.length && !f.value.manual) s.fields[q.category] = restDown(f);
+          else {
+            f.value = { ...f.value, selections: kept };
+            f.provenance = f.provenance.map((p) => (p.kind === "user_option" ? { ...p, optionIds: kept.map((x) => x.optionId) } : p)).filter((p) => p.kind !== "user_option" || p.optionIds.length > 0);
+          }
+        }
+      }
+      return s;
+    }
     case "OptionSelected": {
       const q = s.openQuestion;
       if (!q || q.id !== e.questionId) throw new RuleViolation("no-open-question", "Selection does not match the open question.");

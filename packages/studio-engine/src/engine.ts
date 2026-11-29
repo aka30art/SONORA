@@ -2,7 +2,7 @@ import {
   CATEGORIES, CATEGORY_IDS, MAX_QUESTIONS, RuleViolation, applyEvent, diffBlueprints, diffPrompts, initialState, isCategoryId, snapshotFields,
   type CategoryId, type FieldValue, type PromptVersion, type SessionEvent, type SessionState,
 } from "@sonora/blueprint";
-import { CATALOGUE, buildQuestion, conflictingIds, conflictsWithin, familyScore, parseDirectInstruction, planNext, sessionFamilies, type CatalogueOption } from "@sonora/question-engine";
+import { CATALOGUE, buildQuestion, conflictingIds, conflictsWithin, familyScore, parseDirectInstruction, planNext, refreshOptions, sessionFamilies, type CatalogueOption } from "@sonora/question-engine";
 import { analyseReferences, forbiddenNames } from "@sonora/reference-analysis";
 import { blueprintView, buildDelivery, qualityControl, compileSunoPrompt, recommendSettings, type Delivery, type QcReport, type BlueprintSectionView } from "@sonora/prompt-compiler";
 import { diagnose } from "./refinement";
@@ -43,6 +43,7 @@ export type Command =
   | { type: "CONFIRM"; category?: CategoryId }
   | { type: "CHANGE"; category?: CategoryId }
   | { type: "SKIP" }
+  | { type: "REFRESH_OPTIONS"; questionId?: string }
   | { type: "DIRECT"; text: string }
   | { type: "CONFIRM_MAPPING" }
   | { type: "REJECT_MAPPING" }
@@ -89,7 +90,7 @@ function producerProposals(s: SessionState, env: Env): SessionEvent[] {
   const out: SessionEvent[] = [];
   for (const c of CATEGORY_IDS) {
     const f = s.fields[c];
-    if (!delegated(s, c) || f.state === "locked" || f.state === "pending" || f.recommendation || c === "genre" || c === "finalDirection") continue;
+    if (!delegated(s, c) || f.state === "locked" || f.state === "pending" || f.recommendation || c === "genre" || c === "subgenre" || c === "finalDirection") continue;
     const meta = CATEGORIES[c];
     const n = meta.selection.kind === "single" ? 1 : Math.min(2, meta.selection.max);
     const ranked = [...CATALOGUE[c]].map((o, i) => ({ o, i, sc: familyScore(o, fams) })).filter((x) => x.sc > 0 && !conflicts.has(x.o.id)).sort((a, b) => b.sc - a.sc || a.i - b.i).slice(0, n).map((x) => x.o);
@@ -241,7 +242,7 @@ export function dispatch(session: StudioSession, cmd: Command, env: Env = defaul
     }
     case "PROMOTE_VARIATION": {
       const open = cmd.variation.variation?.openCategories ?? [];
-      const events: SessionEvent[] = open.map((c) => ({ type: "LockedValueRestored" as const, at, category: c, value: cmd.variation.blueprintSnapshot[c].value!, provenance: [{ kind: "variation" as const, parentVersionId: cmd.variation.parentVersionId ?? cmd.variation.id }] })).filter((e) => !!e.value);
+      const events: SessionEvent[] = open.map((c) => ({ type: "LockedValueRestored" as const, at, category: c, value: cmd.variation.blueprintSnapshot[c]?.value!, provenance: [{ kind: "variation" as const, parentVersionId: cmd.variation.parentVersionId ?? cmd.variation.id }] })).filter((e) => !!e.value);
       return { session: emit(session, events), message: "Variation promoted: its varied fields are now your locked decisions." };
     }
     case "QUALITY_CONTROL": {
@@ -275,6 +276,16 @@ export function dispatch(session: StudioSession, cmd: Command, env: Env = defaul
       const c = cmd.category ?? s.openQuestion?.category;
       if (!c) throw new RuleViolation("no-open-question", "Nothing to change.");
       return { session: emit(session, [{ type: "SelectionCleared", at, category: c }]) };
+    }
+    case "REFRESH_OPTIONS": {
+      const q = s.openQuestion;
+      if (!q || (cmd.questionId && cmd.questionId !== q.id)) throw new RuleViolation("invalid-command", "Refresh does not match the open question.");
+      const r = refreshOptions(s, q);
+      const next = emit(session, [{ type: "OptionsRefreshed", at, questionId: q.id, options: r.options, shown: r.shown, reshuffled: r.reshuffled }]);
+      return {
+        session: next,
+        message: !r.reshuffled ? "Fresh options for this question." : q.category === "genre" ? "Every main genre is already listed; the order has been shuffled." : "You have seen every option for this question; showing earlier ones again.",
+      };
     }
     case "SKIP": {
       if (!s.openQuestion) throw new RuleViolation("no-open-question", "Nothing to skip.");

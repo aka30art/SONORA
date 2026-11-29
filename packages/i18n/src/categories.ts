@@ -11,9 +11,14 @@ const t = (en: string, cs: string, de: string): Tri => ({ en, cs, de });
 
 export const CATEGORY_COPY: Readonly<Record<CategoryId, CategoryCopy>> = {
   genre: {
-    title: t("Genre & Musical Identity", "Žánr a hudební identita", "Genre und musikalische Identität"),
-    question: t("What musical direction should this beat take?", "Jakým hudebním směrem se má beat vydat?", "In welche musikalische Richtung soll der Beat gehen?"),
+    title: t("Main Genre", "Hlavní žánr", "Hauptgenre"),
+    question: t("Which main genre is this beat?", "Jaký je hlavní žánr tohoto beatu?", "Welches Hauptgenre hat dieser Beat?"),
     referenceQuestion: t("Which genre identity should the reference-led beat settle on?", "Na jakém žánru se má beat podle reference ustálit?", "Auf welches Genre soll sich der referenzbasierte Beat festlegen?"),
+  },
+  subgenre: {
+    title: t("Sub-Genre", "Podžánr", "Subgenre"),
+    question: t("Which sub-genre within that?", "Jaký podžánr v jeho rámci?", "Welches Subgenre innerhalb davon?"),
+    referenceQuestion: t("Which sub-genre should the reference-led beat settle on?", "Na jakém podžánru se má beat podle reference ustálit?", "Auf welches Subgenre soll sich der referenzbasierte Beat festlegen?"),
   },
   atmosphere: {
     title: t("Emotional Atmosphere", "Emocionální atmosféra", "Emotionale Atmosphäre"),

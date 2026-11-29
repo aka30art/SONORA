@@ -1,0 +1,264 @@
+## subgenre
+@sg-modern-dancehall mains=mg-dancehall tags=bright
+Modern dancehall | Punchy digital riddims, bouncing bass and swaggering hooks. | modern dancehall | dancehall
+en: Today's Jamaican dancehall: punchy, digital riddims with bouncing bass, crisp snares and catchy, swaggering hooks made for whining and dancing. || Pick it for bouncy, confident Caribbean party beats.
+cs: Moderní dancehall | Dnešní jamajský dancehall: úderné digitální riddimy s pružnou basou, ostrými virbly a chytlavými, sebevědomými refrény k tanci. || Vyberte pro pružné, sebevědomé karibské párty beaty.
+de: ~Moderner Dancehall | Heutiger jamaikanischer Dancehall: knackige, digitale Riddims mit federndem Bass, scharfen Snares und eingängigen, lässigen Hooks zum Tanzen. || Wählen Sie dies für federnde, selbstbewusste karibische Party-Beats.
+
+@sg-roots-reggae mains=mg-dancehall tags=organic,warm
+Roots reggae | Laid-back one-drop drums, off-beat guitar skank and deep bass. | roots reggae | roots reggae
+en: Classic 1970s reggae with a laid-back one-drop drum beat, off-beat guitar and organ chops, a deep melodic bass and a warm, spiritual message. || Pick it for warm, conscious, swaying grooves.
+cs: Roots reggae | Klasické reggae 70. let s uvolněným rytmem one-drop, kytarou a varhanami mezi dobami, hlubokou melodickou basou a hřejivým, duchovním poselstvím. || Vyberte pro hřejivé, uvědomělé, houpavé groovy.
+de: Roots Reggae | Klassischer Reggae der 1970er mit entspanntem One-Drop-Beat, Offbeat-Gitarre und Orgel, tiefem melodischem Bass und warmer, spiritueller Botschaft. || Wählen Sie dies für warme, bewusste, wiegende Grooves.
+
+@sg-dub mains=mg-dancehall,mg-ambient tags=calm,experimental
+Dub | Stripped reggae drenched in echo, reverb and heavy bass. | echo-drenched dub | dub
+en: Reggae stripped down to drums and bass, then drenched in echo, reverb and spring delays so parts drop in and out like ghosts. Deep and hypnotic. || Pick it for spacey, bass-heavy, meditative grooves.
+cs: Dub | Reggae osekané na bicí a basu a pak zalité ozvěnou, dozvukem a pružinovými delayi, takže části vystupují a mizí jako duchové. Hluboké a hypnotické. || Vyberte pro vesmírné, meditativní groovy s mohutnou basou.
+de: Dub | Reggae, reduziert auf Drums und Bass und dann getränkt in Echo, Hall und Federhall, sodass Teile wie Geister auftauchen und verschwinden. Tief und hypnotisch. || Wählen Sie dies für spacige, bassstarke, meditative Grooves.
+
+@sg-lovers-rock mains=mg-dancehall,mg-rnb tags=smooth,soft
+Lovers rock | Romantic London reggae with soft, soulful melodies. | lovers rock reggae | lovers rock
+en: Romantic reggae born in 1970s London, blending a gentle reggae groove with soft, soulful R&B melodies and sweet, love-song warmth. || Pick it for tender, slow, swaying love songs.
+cs: Lovers rock | Romantické reggae zrozené v Londýně 70. let, spojující jemný reggae groove s měkkými, procítěnými R&B melodiemi a sladkou hřejivostí milostných písní. || Vyberte pro něžné, pomalé, houpavé milostné písně.
+de: Lovers Rock | Romantischer Reggae aus dem London der 1970er, der einen sanften Reggae-Groove mit weichen, gefühlvollen R&B-Melodien und süßer Liebeslied-Wärme verbindet. || Wählen Sie dies für zarte, langsame, wiegende Liebeslieder.
+
+@sg-ragga mains=mg-dancehall tags=aggressive
+Ragga | Raw, digital 90s dancehall with hard riddims and toasting energy. | 90s ragga | ragga
+en: Raw, digital 1990s dancehall with hard, minimal riddims, booming bass and rapid-fire toasting energy. Rougher and faster than reggae. || Pick it for gritty, old-school Jamaican energy.
+cs: Ragga | Syrový digitální dancehall 90. let s tvrdými, minimalistickými riddimy, dunivou basou a energií rychlého toastingu. Drsnější a rychlejší než reggae. || Vyberte pro drsnou jamajskou energii staré školy.
+de: Ragga | Roher, digitaler Dancehall der 1990er mit harten, minimalen Riddims, dröhnendem Bass und Schnellfeuer-Toasting-Energie. Rauer und schneller als Reggae. || Wählen Sie dies für raue Old-School-Energie aus Jamaika.
+
+@sg-ska mains=mg-dancehall,mg-rock tags=bright,fast
+Ska | Upbeat Jamaican rhythm with choppy off-beat guitar and horns. | upbeat ska | ska
+en: Fast, upbeat Jamaican music from the early 1960s with choppy off-beat guitar, walking bass and bright horn sections. Pure bouncing joy. || Pick it for lively, retro, horn-driven grooves.
+cs: Ska | Rychlá, svižná jamajská hudba z počátku 60. let se sekanou kytarou mezi dobami, kráčející basou a jasnými dechovými sekcemi. Čistá poskakující radost. || Vyberte pro živé, retro groovy hnané dechy.
+de: Ska | Schnelle, flotte jamaikanische Musik der frühen 1960er mit abgehackter Offbeat-Gitarre, laufendem Bass und hellen Bläsersätzen. Pure hüpfende Freude. || Wählen Sie dies für lebhafte, retro, bläsergetriebene Grooves.
+
+@sg-rocksteady mains=mg-dancehall tags=warm,retro
+Rocksteady | Slower, soulful late-60s Jamaican groove with heavy bass. | rocksteady | rocksteady
+en: The slower, soulful Jamaican sound between ska and reggae, with relaxed off-beat guitar, prominent heavy bass and sweet vocal-group harmonies. || Pick it for smooth, vintage, gently swaying grooves.
+cs: Rocksteady | Pomalejší, procítěný jamajský zvuk mezi ska a reggae, s uvolněnou kytarou mezi dobami, výraznou těžkou basou a sladkými harmoniemi vokálních skupin. || Vyberte pro hladké, vintage a jemně houpavé groovy.
+de: Rocksteady | Der langsamere, gefühlvolle jamaikanische Sound zwischen Ska und Reggae, mit entspannter Offbeat-Gitarre, markantem schwerem Bass und süßen Gesangsgruppen-Harmonien. || Wählen Sie dies für weiche, Vintage-, sanft wiegende Grooves.
+
+@sg-reggae-fusion mains=mg-dancehall,mg-pop tags=bright
+Reggae fusion | Pop-friendly reggae mixed with R&B, hip-hop and pop hooks. | pop reggae fusion | reggae fusion
+en: Pop-friendly reggae that mixes the off-beat groove with R&B, hip-hop and pop hooks, glossy production and big, sunny choruses. || Pick it for catchy, summery, radio-ready songs.
+cs: Reggae fusion | Popově přístupné reggae, které míchá groove mezi dobami s R&B, hip-hopem a popovými refrény, lesklou produkcí a velkými, slunečnými refrény. || Vyberte pro chytlavé, letní písně připravené do rádia.
+de: Reggae Fusion | Popfreundlicher Reggae, der den Offbeat-Groove mit R&B-, Hip-Hop- und Pop-Hooks, glänzender Produktion und großen, sonnigen Refrains mischt. || Wählen Sie dies für eingängige, sommerliche, radiotaugliche Songs.
+
+@sg-soca mains=mg-dancehall,mg-latin tags=bright,fast
+Soca | Fast, joyful Trinidad carnival music with driving percussion. | Trinidad soca | soca
+en: Fast, joyful carnival music from Trinidad and Tobago with driving percussion, bright horns and synths and an unstoppable, jumping energy. || Pick it for euphoric, carnival-style party beats.
+cs: Soca | Rychlá, radostná karnevalová hudba z Trinidadu a Tobaga s hnacími perkusemi, jasnými dechy a syntezátory a nezastavitelnou, skákavou energií. || Vyberte pro euforické párty beaty v karnevalovém stylu.
+de: Soca | Schnelle, fröhliche Karnevalsmusik aus Trinidad und Tobago mit treibender Percussion, hellen Bläsern und Synths und unaufhaltsamer, springender Energie. || Wählen Sie dies für euphorische Party-Beats im Karnevalsstil.
+
+@sg-trap-dancehall mains=mg-dancehall,mg-trap tags=dark
+Trap dancehall | Dancehall flows over dark trap drums and sliding 808s. | trap dancehall | trap dancehall
+en: Jamaican dancehall flows and swagger over dark trap drums, rattling hi-hats and sliding 808s. Moodier and harder than classic dancehall. || Pick it for dark, modern Caribbean street beats.
+cs: Trap dancehall | Jamajské dancehallové flow a styl nad temnými trapovými bicími, rachotícími hi-haty a klouzavými 808. Náladovější a tvrdší než klasický dancehall. || Vyberte pro temné, moderní karibské pouliční beaty.
+de: Trap Dancehall | Jamaikanische Dancehall-Flows und Swagger über dunklen Trap-Drums, rasselnden Hi-Hats und gleitenden 808s. Düsterer und härter als klassischer Dancehall. || Wählen Sie dies für dunkle, moderne karibische Street-Beats.
+
+@sg-digital-dancehall mains=mg-dancehall tags=retro,electronic
+80s digital dancehall | Early drum-machine riddims with simple, buzzing synth bass. | 80s digital dancehall | digital dancehall
+en: The mid-1980s moment when dancehall went digital: simple drum-machine riddims, buzzing, cheap-sounding synth bass and a raw, bouncing minimalism. || Pick it for retro, lo-fi Caribbean grooves.
+cs: Digitální dancehall 80. let | Okamžik poloviny 80. let, kdy dancehall zdigitalizoval: jednoduché riddimy z bicích automatů, bzučivá, lacině znějící syntezátorová basa a syrový, poskakující minimalismus. || Vyberte pro retro, lo-fi karibské groovy.
+de: ~Digitaler Dancehall der 80er | Der Moment Mitte der 1980er, als Dancehall digital wurde: einfache Drumcomputer-Riddims, summender, billig klingender Synth-Bass und roher, federnder Minimalismus. || Wählen Sie dies für retro, Lo-Fi-karibische Grooves.
+
+@sg-reggaeton mains=mg-latin tags=warm,conventional
+Reggaeton | The bouncing dembow beat with heavy bass and Latin hooks. | modern reggaeton | reggaeton
+en: Modern reggaeton built on the bouncing dembow drum pattern, with heavy bass, sensual synth or guitar melodies and catchy, chant-along hooks. || Pick it for sexy, danceable Latin party beats.
+cs: Reggaeton | Moderní reggaeton postavený na poskakujícím rytmu dembow, s těžkou basou, smyslnými melodiemi syntezátoru nebo kytary a chytlavými refrény k pokřikování. || Vyberte pro smyslné, taneční latinské párty beaty.
+de: Reggaeton | Moderner Reggaeton auf dem federnden Dembow-Drummuster, mit schwerem Bass, sinnlichen Synth- oder Gitarrenmelodien und eingängigen Hooks zum Mitrufen. || Wählen Sie dies für sexy, tanzbare Latin-Party-Beats.
+
+@sg-oldschool-reggaeton mains=mg-latin tags=retro,aggressive
+Old-school reggaeton | Raw 2000s perreo with hard dembow drums and sirens. | old-school 2000s reggaeton | old-school reggaeton
+en: The raw, early-2000s Puerto Rican sound: hard, cheap-sounding dembow drums, sirens, synth stabs and an all-out perreo party energy. || Pick it for gritty, nostalgic Latin party beats.
+cs: Reggaeton staré školy | Syrový portorický zvuk počátku tisíciletí: tvrdé, lacině znějící bicí dembow, sirény, syntezátorové údery a naplno rozjetá energie perrea. || Vyberte pro drsné, nostalgické latinské párty beaty.
+de: Old-School-Reggaeton | Der rohe puerto-ricanische Sound der frühen 2000er: harte, billig klingende Dembow-Drums, Sirenen, Synth-Stabs und volle Perreo-Party-Energie. || Wählen Sie dies für raue, nostalgische Latin-Party-Beats.
+
+@sg-dembow mains=mg-latin,mg-dancehall tags=fast,aggressive
+Dominican dembow | Fast, frantic Dominican dembow with relentless drums. | Dominican dembow | dembow
+en: The fast, frantic Dominican version of the dembow rhythm, with relentless, repetitive drums, rough synths and chanted, rapid-fire vocals. || Pick it for wild, high-speed Caribbean party energy.
+cs: Dominikánský dembow | Rychlá, zběsilá dominikánská verze rytmu dembow s neúprosnými, opakujícími se bicími, drsnými syntezátory a rychle pokřikovanými vokály. || Vyberte pro divokou, rychlou karibskou párty energii.
+de: ~Dominikanischer Dembow | Die schnelle, hektische dominikanische Version des Dembow-Rhythmus mit unerbittlichen, sich wiederholenden Drums, rauen Synths und gerufenen Schnellfeuer-Vocals. || Wählen Sie dies für wilde Hochgeschwindigkeits-Karibik-Party-Energie.
+
+@sg-moombahton mains=mg-latin,mg-house tags=warm
+Moombahton | Slowed-down house at 108 BPM on a reggaeton rhythm. | moombahton | moombahton
+en: House music slowed down to around 108 BPM and set on a reggaeton rhythm, with big synth drops, Latin percussion and a heavy, swaying groove. || Pick it for sultry, bass-heavy dance tracks.
+cs: Moombahton | House zpomalený na asi 108 BPM a posazený na reggaetonový rytmus, s velkými syntezátorovými dropy, latinskými perkusemi a těžkým, houpavým groovem. || Vyberte pro dusné taneční skladby s mohutnou basou.
+de: Moombahton | House, verlangsamt auf etwa 108 BPM und auf einen Reggaeton-Rhythmus gesetzt, mit großen Synth-Drops, Latin-Percussion und schwerem, wiegendem Groove. || Wählen Sie dies für schwüle, bassstarke Tanztracks.
+
+@sg-bachata mains=mg-latin tags=organic,smooth
+Bachata | Romantic Dominican guitar music with bongos and a swaying step. | bachata | bachata
+en: Romantic Dominican music with sweet, picked lead guitar, bongos and güira and a gentle, swaying four-step rhythm. Made for close dancing. || Pick it for tender, romantic Latin tracks.
+cs: Bachata | Romantická dominikánská hudba se sladkou drnkanou sólovou kytarou, bongy a güirou a jemným, houpavým čtyřkrokovým rytmem. Pro tanec zblízka. || Vyberte pro něžné, romantické latinské skladby.
+de: Bachata | Romantische dominikanische Musik mit süßer, gezupfter Leadgitarre, Bongos und Güira und einem sanften, wiegenden Vier-Schritt-Rhythmus. Für enges Tanzen gemacht. || Wählen Sie dies für zarte, romantische Latin-Tracks.
+
+@sg-salsa mains=mg-latin,mg-jazz tags=organic,bright
+Salsa | Big-band Latin dance with piano montunos, horns and clave. | salsa | salsa
+en: High-energy Latin dance music with a big band: syncopated piano patterns, punchy horns, congas and timbales, all locked to the clave rhythm. || Pick it for hot, live, brass-driven dance tracks.
+cs: Salsa | Energická latinská taneční hudba s big bandem: synkopované klavírní vzorce, úderné dechy, kongy a timbales, vše přesně na rytmus clave. || Vyberte pro žhavé, živé taneční skladby hnané dechy.
+de: Salsa | Energiegeladene Latin-Tanzmusik mit Big Band: synkopierte Klaviermuster, knackige Bläser, Congas und Timbales, alles auf den Clave-Rhythmus abgestimmt. || Wählen Sie dies für heiße, live gespielte, bläsergetriebene Tanztracks.
+
+@sg-cumbia mains=mg-latin tags=warm,organic
+Cumbia | Swaying Colombian rhythm with accordion, güira and bass. | cumbia | cumbia
+en: Swaying, hypnotic Colombian dance rhythm with accordion or synth melodies, scraping güira, walking bass and a relaxed, shuffling step. || Pick it for warm, folky, swaying Latin grooves.
+cs: Cumbia | Houpavý, hypnotický kolumbijský taneční rytmus s melodiemi akordeonu nebo syntezátoru, škrábající güirou, kráčející basou a uvolněným, šoupavým krokem. || Vyberte pro hřejivé, lidové, houpavé latinské groovy.
+de: Cumbia | Wiegender, hypnotischer kolumbianischer Tanzrhythmus mit Akkordeon- oder Synth-Melodien, kratzender Güira, laufendem Bass und entspanntem, schlurfendem Schritt. || Wählen Sie dies für warme, folkige, wiegende Latin-Grooves.
+
+@sg-corridos mains=mg-latin,mg-country tags=organic,acoustic
+Corridos tumbados | Mexican acoustic guitars and tuba with trap swagger. | corridos tumbados | corridos tumbados
+en: Modern Mexican street music that sets fast, intricate acoustic guitars and booming tuba under a laid-back, trap-influenced swagger. || Pick it for acoustic, rootsy Latin beats with an edge.
+cs: Corridos tumbados | Moderní mexická pouliční hudba, která dává rychlé, spletité akustické kytary a dunivou tubu pod uvolněný styl ovlivněný trapem. || Vyberte pro akustické, kořenové latinské beaty s ostřím.
+de: Corridos Tumbados | Moderne mexikanische Straßenmusik mit schnellen, kunstvollen Akustikgitarren und dröhnender Tuba unter einem lässigen, trapbeeinflussten Swagger. || Wählen Sie dies für akustische, wurzelechte Latin-Beats mit Kante.
+
+@sg-guaracha mains=mg-latin,mg-house tags=fast,aggressive
+Aleteo / guaracha | Fast Colombian tribal house with frantic percussion. | Colombian aleteo guaracha | guaracha
+en: Fast, high-energy Colombian tribal house with frantic Latin percussion, chopped chants, siren synths and a wild, flapping party energy. || Pick it for intense, percussive Latin club tracks.
+cs: Aleteo / guaracha | Rychlý, energický kolumbijský kmenový house se zběsilými latinskými perkusemi, rozsekanými popěvky, syrénovými syntezátory a divokou párty energií. || Vyberte pro intenzivní, perkusivní latinské klubové skladby.
+de: Aleteo / Guaracha | Schneller, energiegeladener kolumbianischer Tribal House mit hektischer Latin-Percussion, gechoppten Chants, Sirenen-Synths und wilder Party-Energie. || Wählen Sie dies für intensive, perkussive Latin-Club-Tracks.
+
+@sg-bossa-nova mains=mg-latin,mg-jazz tags=soft,organic
+Bossa nova | Gentle Brazilian guitar rhythm with soft jazz chords. | bossa nova | bossa nova
+en: Gentle, breezy Brazilian music with a softly syncopated nylon guitar rhythm, brushed drums and sophisticated, soft jazz chords. || Pick it for calm, elegant, sunny-afternoon beats.
+cs: Bossa nova | Jemná, svěží brazilská hudba s měkce synkopovaným rytmem nylonové kytary, bicími hranými metličkami a vytříbenými, měkkými jazzovými akordy. || Vyberte pro klidné, elegantní beaty na slunečné odpoledne.
+de: Bossa Nova | Sanfte, luftige brasilianische Musik mit weich synkopiertem Nylongitarren-Rhythmus, Besen-Drums und raffinierten, weichen Jazzakkorden. || Wählen Sie dies für ruhige, elegante Beats für sonnige Nachmittage.
+
+@sg-neoperreo mains=mg-latin,mg-hyperpop tags=experimental
+Neoperreo | Futuristic, minimal underground reggaeton with glitchy synths. | futuristic neoperreo | neoperreo
+en: Futuristic, minimal underground reggaeton with glitchy, icy synths, stripped dembow drums and a cool, detached, internet-age attitude. || Pick it for edgy, experimental Latin club beats.
+cs: Neoperreo | Futuristický, minimalistický undergroundový reggaeton s glitchovými, ledovými syntezátory, osekanými bicími dembow a cool postojem internetové éry. || Vyberte pro ostré, experimentální latinské klubové beaty.
+de: Neoperreo | Futuristischer, minimaler Underground-Reggaeton mit glitchigen, eisigen Synths, reduzierten Dembow-Drums und cooler Internet-Haltung. || Wählen Sie dies für kantige, experimentelle Latin-Club-Beats.
+
+@sg-latin-house mains=mg-latin,mg-house tags=warm
+Latin house | House grooves with Latin piano, congas and timbales. | Latin house | Latin house
+en: Four-on-the-floor house grooves spiced with Latin piano patterns, congas, timbales and sometimes Spanish vocals. Hot, percussive and joyful. || Pick it for warm, percussive, sunny club tracks.
+cs: Latin house | House s kopákem na každou dobu okořeněný latinskými klavírními vzorci, kongami, timbales a někdy španělským zpěvem. Žhavý, perkusivní a radostný. || Vyberte pro hřejivé, perkusivní a slunečné klubové skladby.
+de: Latin House | Four-on-the-Floor-House-Grooves, gewürzt mit lateinamerikanischen Klaviermustern, Congas, Timbales und manchmal spanischen Vocals. Heiß, perkussiv und fröhlich. || Wählen Sie dies für warme, perkussive, sonnige Club-Tracks.
+
+@sg-funk-carioca mains=mg-baile tags=aggressive,conventional
+Classic funk carioca | The original Rio baile funk on the tamborzão drum loop. | classic funk carioca | funk carioca
+en: The original baile funk from Rio's favelas: the booming tamborzão drum loop, simple bass hits, chopped vocal shouts and a raw, party-starting energy. || Pick it for straight, classic Brazilian funk.
+cs: Klasický funk carioca | Původní baile funk z favel Ria: dunivá bicí smyčka tamborzão, jednoduché basové údery, rozsekané vokální výkřiky a syrová energie, která rozjede párty. || Vyberte pro čistý, klasický brazilský funk.
+de: ~Klassischer Funk Carioca | Der ursprüngliche Baile Funk aus Rios Favelas: der dröhnende Tamborzão-Drumloop, einfache Basstreffer, gechoppte Vocal-Shouts und rohe Party-Energie. || Wählen Sie dies für puren, klassischen brasilianischen Funk.
+
+@sg-mandelao mains=mg-baile tags=aggressive,dark
+Funk mandelão | São Paulo's dark, heavy, minimal funk with distorted bass. | São Paulo funk mandelão | mandelão
+en: São Paulo's dark, heavy and minimal funk, with distorted, booming bass hits, sparse percussion and hypnotic, repetitive vocal chops. || Pick it for menacing, bass-heavy Brazilian beats.
+cs: Funk mandelão | Temný, těžký a minimalistický funk ze São Paula se zkreslenými, dunivými basovými ranami, řídkými perkusemi a hypnotickými, opakujícími se vokálními útržky. || Vyberte pro výhružné brazilské beaty s mohutnou basou.
+de: Funk Mandelão | São Paulos dunkler, schwerer und minimaler Funk mit verzerrten, dröhnenden Basstreffern, sparsamer Percussion und hypnotischen, sich wiederholenden Vocal-Chops. || Wählen Sie dies für bedrohliche, bassstarke brasilianische Beats.
+
+@sg-brega-funk mains=mg-baile tags=bright,fast
+Brega funk | Recife's bouncy, melodic funk with synth leads and fast hits. | Recife brega funk | brega funk
+en: A bouncy, melodic funk style from Recife with catchy synth leads, fast, snappy drums and a romantic, party-loving pop flavour. || Pick it for catchy, upbeat Brazilian dance tracks.
+cs: Brega funk | Pružný, melodický funk z Recife s chytlavými syntezátorovými linkami, rychlými, švihlými bicími a romantickou popovou příchutí milující párty. || Vyberte pro chytlavé, svižné brazilské taneční skladby.
+de: Brega Funk | Ein federnder, melodischer Funk-Stil aus Recife mit eingängigen Synth-Leads, schnellen, knackigen Drums und romantischem, partyfreudigem Pop-Flair. || Wählen Sie dies für eingängige, flotte brasilianische Tanztracks.
+
+@sg-funk-150 mains=mg-baile tags=fast,aggressive
+Funk 150 BPM | Rio funk sped up to 150 BPM with frantic, stuttering drums. | 150 BPM Rio funk | funk 150
+en: Rio's baile funk pushed up to around 150 BPM, with frantic, stuttering tamborzão drums, rapid vocal chops and a breathless, hyper energy. || Pick it for frantic, high-speed party tracks.
+cs: Funk 150 BPM | Baile funk z Ria zrychlený na asi 150 BPM, se zběsilými, zadrhávajícími bicími tamborzão, rychlými vokálními útržky a bez dechu hyperaktivní energií. || Vyberte pro zběsilé, rychlé párty skladby.
+de: Funk 150 BPM | Rios Baile Funk, hochgetrieben auf etwa 150 BPM, mit hektischen, stotternden Tamborzão-Drums, schnellen Vocal-Chops und atemloser, überdrehter Energie. || Wählen Sie dies für hektische Hochgeschwindigkeits-Party-Tracks.
+
+@sg-automotivo mains=mg-baile,mg-phonk tags=aggressive,experimental
+Funk automotivo | Distorted, car-speaker funk with blown-out bass and loops. | distorted funk automotivo | automotivo
+en: A loud, distorted funk style made for car sound systems, with blown-out bass, hypnotic looped samples and crunchy, aggressive drums. || Pick it for loud, gritty, car-rattling beats.
+cs: Funk automotivo | Hlasitý, zkreslený styl funku stvořený pro autosoustavy, s přebuzenou basou, hypnotickými smyčkami samplů a chrupavými, agresivními bicími. || Vyberte pro hlasité, drsné beaty, které rozechvějí auto.
+de: Funk Automotivo | Ein lauter, verzerrter Funk-Stil für Auto-Soundsysteme, mit übersteuertem Bass, hypnotischen Sample-Loops und knusprigen, aggressiven Drums. || Wählen Sie dies für laute, raue Beats, die das Auto zum Beben bringen.
+
+@sg-funk-melody mains=mg-baile,mg-pop tags=bright,smooth
+Funk melody | Romantic, melodic baile funk with sung hooks and soft synths. | melodic funk melody | funk melody
+en: The romantic, melodic side of Brazilian funk, with sung, love-song hooks, softer synths and the tamborzão rhythm toned down for dancing in pairs. || Pick it for sweet, catchy Brazilian pop-funk.
+cs: Funk melody | Romantická, melodická strana brazilského funku se zpívanými milostnými refrény, měkčími syntezátory a ztlumeným rytmem tamborzão pro tanec v páru. || Vyberte pro sladký, chytlavý brazilský pop-funk.
+de: Funk Melody | Die romantische, melodische Seite des brasilianischen Funk, mit gesungenen Liebeslied-Hooks, weicheren Synths und gedämpftem Tamborzão-Rhythmus für Paartanz. || Wählen Sie dies für süßen, eingängigen brasilianischen Pop-Funk.
+
+@sg-ostentacao mains=mg-baile,mg-trap tags=bright
+Funk ostentação | Flashy São Paulo funk about the good life, with glossy beats. | flashy funk ostentação | ostentação
+en: Flashy São Paulo funk that celebrates money and the good life, with glossier, cleaner beats, catchy synths and confident, show-off energy. || Pick it for bold, glossy, celebratory Brazilian beats.
+cs: Funk ostentação | Okázalý funk ze São Paula oslavující peníze a dobrý život, s lesklejšími, čistšími beaty, chytlavými syntezátory a sebevědomou, chlubivou energií. || Vyberte pro odvážné, lesklé, oslavné brazilské beaty.
+de: Funk Ostentação | Protziger Funk aus São Paulo, der Geld und das gute Leben feiert, mit glänzenderen, saubereren Beats, eingängigen Synths und selbstbewusster Angeber-Energie. || Wählen Sie dies für kühne, glänzende, feierliche brasilianische Beats.
+
+@sg-proibidao mains=mg-baile tags=dark,aggressive
+Funk proibidão | Raw, stripped Rio funk with heavy drums and street grit. | raw stripped funk proibidão | proibidão
+en: The rawest Rio funk: stripped, heavy tamborzão drums, deep bass hits and a gritty, unpolished street sound with nothing softened. || Pick it for rough, underground Brazilian beats.
+cs: Funk proibidão | Nejsyrovější funk z Ria: osekané, těžké bicí tamborzão, hluboké basové rány a drsný, neuhlazený pouliční zvuk bez jakéhokoli změkčení. || Vyberte pro drsné undergroundové brazilské beaty.
+de: Funk Proibidão | Der roheste Funk aus Rio: reduzierte, schwere Tamborzão-Drums, tiefe Basstreffer und ein rauer, unpolierter Straßensound ohne jede Abmilderung. || Wählen Sie dies für raue Underground-Beats aus Brasilien.
+
+@sg-rasteirinha mains=mg-baile tags=warm
+Rasteirinha | Slow, swaying 96 BPM funk with a laid-back, sensual groove. | slow rasteirinha funk | rasteirinha
+en: A slower Brazilian funk around 96 BPM with a swaying, laid-back groove, soft percussion and sensual, catchy melodies. Relaxed but still bouncing. || Pick it for smooth, sultry Brazilian dance beats.
+cs: Rasteirinha | Pomalejší brazilský funk kolem 96 BPM s houpavým, uvolněným groovem, měkkými perkusemi a smyslnými, chytlavými melodiemi. Klidný, ale pořád pružný. || Vyberte pro hladké, dusné brazilské taneční beaty.
+de: Rasteirinha | Ein langsamerer brasilianischer Funk um 96 BPM mit wiegendem, entspanntem Groove, weicher Percussion und sinnlichen, eingängigen Melodien. Entspannt, aber federnd. || Wählen Sie dies für geschmeidige, schwüle brasilianische Tanz-Beats.
+
+@sg-brazilian-phonk mains=mg-baile,mg-phonk tags=aggressive,dark
+Brazilian phonk | Phonk cowbells and 808s on aggressive baile funk drums. | Brazilian phonk | Brazilian phonk
+en: Phonk's cowbell melodies and distorted 808s set on aggressive baile funk drums, with chopped vocal shouts and a loud, chaotic energy. || Pick it for wild, distorted, viral-style beats.
+cs: Brazilský phonk | Melodie kravských zvonců a zkreslené 808 z phonku na agresivních bicích baile funku, s rozsekanými vokálními výkřiky a hlasitou, chaotickou energií. || Vyberte pro divoké, zkreslené beaty ve virálním stylu.
+de: ~Brasilianischer Phonk | Phonk-Cowbell-Melodien und verzerrte 808s auf aggressiven Baile-Funk-Drums, mit gechoppten Vocal-Shouts und lauter, chaotischer Energie. || Wählen Sie dies für wilde, verzerrte Beats im Viral-Stil.
+
+@sg-miami-bass mains=mg-baile,mg-phonk,mg-hiphop,mg-club tags=fast,retro
+Miami bass | 80s booming 808 kicks, fast drum-machine beats and party chants. | 80s Miami bass | Miami bass
+en: The 1980s Florida party sound with booming, long 808 kicks, fast drum-machine beats and chanted party hooks. The root of baile funk and much phonk. || Pick it for retro, bass-booming party beats.
+cs: Miami bass | Floridský párty zvuk 80. let s dunivými, dlouhými kopáky 808, rychlými beaty bicích automatů a pokřikovanými refrény. Kořen baile funku i velké části phonku. || Vyberte pro retro párty beaty s dunivou basou.
+de: Miami Bass | Der Party-Sound Floridas der 1980er mit dröhnenden, langen 808-Kicks, schnellen Drumcomputer-Beats und gerufenen Party-Hooks. Die Wurzel des Baile Funk und vieler Phonk-Stile. || Wählen Sie dies für retro, bassdröhnende Party-Beats.
+
+@sg-funk-mineiro mains=mg-baile tags=warm
+Funk mineiro | Belo Horizonte funk with stripped, bouncing beats and bass hits. | Belo Horizonte funk mineiro | funk mineiro
+en: Funk from Belo Horizonte with stripped, bouncing beats, punchy bass hits and playful, minimal arrangements that leave space for the MC. || Pick it for bouncy, minimal Brazilian party beats.
+cs: Funk mineiro | Funk z Belo Horizonte s osekanými, poskakujícími beaty, údernými basovými ranami a hravými, minimalistickými aranžmá, která nechávají prostor pro MC. || Vyberte pro pružné, minimalistické brazilské párty beaty.
+de: Funk Mineiro | Funk aus Belo Horizonte mit reduzierten, federnden Beats, knackigen Basstreffern und verspielten, minimalen Arrangements, die dem MC Platz lassen. || Wählen Sie dies für federnde, minimale brasilianische Party-Beats.
+
+@sg-tamborzao mains=mg-baile tags=organic
+Tamborzão funk | Funk built on live-sounding, Afro-Brazilian tamborzão percussion. | tamborzão-led baile funk | tamborzão funk
+en: Baile funk that puts the Afro-Brazilian tamborzão percussion up front, with live-sounding hand drums, call-and-response chants and a rolling, earthy groove. || Pick it for percussive, rootsy Brazilian beats.
+cs: Funk tamborzão | Baile funk, který dává do popředí afrobrazilské perkuse tamborzão, s živě znějícími ručními bubny, pokřikem ve stylu výzva–odpověď a valivým, zemitým groovem. || Vyberte pro perkusivní, kořenové brazilské beaty.
+de: Tamborzão Funk | Baile Funk, der die afrobrasilianische Tamborzão-Percussion nach vorne stellt, mit live klingenden Handtrommeln, Call-and-Response-Chants und rollendem, erdigem Groove. || Wählen Sie dies für perkussive, wurzelechte brasilianische Beats.
+
+@sg-drift-phonk mains=mg-phonk tags=aggressive,dark
+Drift phonk | Fast cowbell riffs, distorted 808s and racing energy. | drift phonk | drift phonk
+en: The viral, fast phonk style with loud cowbell melody riffs, heavily distorted 808s, chopped Memphis vocals and a racing, adrenaline-filled drive. || Pick it for drifting, racing or gym edits.
+cs: Drift phonk | Virální rychlý styl phonku s hlasitými riffy kravských zvonců, silně zkreslenými 808, rozsekanými memphiskými vokály a závodní energií plnou adrenalinu. || Vyberte pro videa z driftu, závodů nebo posilovny.
+de: Drift Phonk | Der virale, schnelle Phonk-Stil mit lauten Cowbell-Riffs, stark verzerrten 808s, gechoppten Memphis-Vocals und rasendem, adrenalingeladenem Antrieb. || Wählen Sie dies für Drift-, Renn- oder Gym-Edits.
+
+@sg-phonk-house mains=mg-phonk,mg-house tags=dark
+Phonk house | Four-on-the-floor house with phonk cowbells and Memphis vocals. | phonk house | phonk house
+en: Four-on-the-floor house beats carrying phonk's dark cowbell melodies, Memphis vocal chops and distorted bass. Dark, bouncy and ready for the club. || Pick it for dark, danceable phonk.
+cs: Phonk house | House beaty s kopákem na každou dobu nesoucí temné melodie kravských zvonců z phonku, memphiské vokální útržky a zkreslenou basu. Temný, pružný a připravený do klubu. || Vyberte pro temný, taneční phonk.
+de: Phonk House | Four-on-the-Floor-House-Beats mit den dunklen Cowbell-Melodien des Phonk, Memphis-Vocal-Chops und verzerrtem Bass. Dunkel, federnd und clubtauglich. || Wählen Sie dies für dunklen, tanzbaren Phonk.
+
+@sg-dark-phonk mains=mg-phonk tags=dark,aggressive
+Dark phonk | Slow, evil-sounding phonk with eerie samples and heavy bass. | dark aggressive phonk | dark phonk
+en: Slower, evil-sounding phonk with eerie, horror-film samples, crushing distorted 808s and whispered, menacing vocal chops. Heavy and threatening. || Pick it for sinister, aggressive night beats.
+cs: Temný phonk | Pomalejší, zle znějící phonk se strašidelnými samply z hororů, drtivými zkreslenými 808 a šeptanými, výhružnými vokálními útržky. Těžký a hrozivý. || Vyberte pro zlověstné, agresivní noční beaty.
+de: ~Dunkler Phonk | Langsamerer, böse klingender Phonk mit unheimlichen Horrorfilm-Samples, zermalmenden verzerrten 808s und geflüsterten, bedrohlichen Vocal-Chops. Schwer und bedrohlich. || Wählen Sie dies für finstere, aggressive Nacht-Beats.
+
+@sg-lofi-phonk mains=mg-phonk,mg-lofi tags=lofi,soft
+Lo-fi phonk | Mellow phonk with tape-worn samples and soft, dusty beats. | mellow lo-fi phonk | lo-fi phonk
+en: A mellow, chilled-out phonk with tape-worn jazz or soul samples, soft dusty drums and gentle cowbell or bell melodies. Moody but relaxed. || Pick it for late-night, laid-back phonk vibes.
+cs: Lo-fi phonk | Jemný, odpočinkový phonk s ošoupanými jazzovými nebo soulovými samply z pásky, měkkými zaprášenými bicími a jemnými melodiemi zvonců. Náladový, ale uvolněný. || Vyberte pro noční, pohodovou phonkovou atmosféru.
+de: Lo-Fi Phonk | Ein milder, entspannter Phonk mit bandabgenutzten Jazz- oder Soul-Samples, weichen, staubigen Drums und sanften Cowbell- oder Glockenmelodien. Düster, aber entspannt. || Wählen Sie dies für entspannte Late-Night-Phonk-Stimmung.
+
+@sg-classic-phonk mains=mg-phonk,mg-hiphop tags=lofi,dark
+Classic phonk | The 2010s SoundCloud style: Memphis samples, jazzy loops and tape hiss. | classic SoundCloud phonk | classic phonk
+en: The original 2010s SoundCloud phonk: chopped Memphis rap vocals, jazzy or funky loops, punchy 808s and a heavy layer of tape hiss and grit. || Pick it for underground, old-school phonk.
+cs: Klasický phonk | Původní phonk ze SoundCloudu 2010s: rozsekané vokály memphiského rapu, jazzové nebo funkové smyčky, úderné 808 a silná vrstva šumu pásky a špíny. || Vyberte pro undergroundový phonk staré školy.
+de: ~Klassischer Phonk | Der ursprüngliche SoundCloud-Phonk der 2010er: gechoppte Memphis-Rap-Vocals, jazzige oder funkige Loops, knackige 808s und eine dicke Schicht Bandrauschen und Dreck. || Wählen Sie dies für Underground-Phonk der alten Schule.
+
+@sg-gym-phonk mains=mg-phonk tags=aggressive,big
+Gym phonk | Hard, pumped phonk with pounding 808s and triumphant cowbells. | hard gym phonk | gym phonk
+en: Hard, pumped-up phonk built for workouts, with pounding 808s, triumphant cowbell riffs, punchy drums and a relentless, motivating drive. || Pick it for intense, high-adrenaline training beats.
+cs: Gym phonk | Tvrdý, nabuzený phonk pro trénink, s dunícími 808, vítěznými riffy kravských zvonců, údernými bicími a neúprosnou, motivující energií. || Vyberte pro intenzivní tréninkové beaty plné adrenalinu.
+de: Gym Phonk | Harter, aufgepumpter Phonk fürs Training, mit stampfenden 808s, triumphalen Cowbell-Riffs, knackigen Drums und unerbittlichem, motivierendem Antrieb. || Wählen Sie dies für intensive Trainings-Beats voller Adrenalin.
+
+@sg-horrorcore mains=mg-phonk,mg-hiphop tags=dark
+Horrorcore | Spooky, horror-film rap beats with eerie bells and dark bass. | horrorcore | horrorcore
+en: Spooky rap beats inspired by horror films, with eerie bells, creepy music-box or choir sounds, dark bass and a gloomy, haunted atmosphere. || Pick it for scary, Halloween-style rap beats.
+cs: Horrorcore | Strašidelné rapové beaty inspirované horory, se zlověstnými zvonci, děsivými zvuky hrací skříňky nebo sboru, temnou basou a ponurou, strašidelnou atmosférou. || Vyberte pro děsivé rapové beaty ve stylu Halloweenu.
+de: Horrorcore | Gruselige Rap-Beats nach Horrorfilm-Vorbild, mit unheimlichen Glocken, schaurigen Spieluhr- oder Chorklängen, dunklem Bass und düsterer, gespenstischer Atmosphäre. || Wählen Sie dies für gruselige Rap-Beats im Halloween-Stil.
+
+@sg-chopped-screwed mains=mg-phonk,mg-hiphop tags=slow,dark
+Chopped & screwed | Slowed-down, pitched-down Houston rap with stutter edits. | chopped and screwed | chopped & screwed
+en: The Houston technique of slowing rap down until it sounds syrupy and deep, then adding stuttering chops and skips. Hazy, heavy and dream-like. || Pick it for slow, woozy, hypnotic beats.
+cs: Chopped & screwed | Houstonská technika zpomalení rapu, až zní hustě jako sirup a hluboko, s přidanými zadrhávajícími střihy a přeskoky. Zamlžené, těžké a snové. || Vyberte pro pomalé, omámené, hypnotické beaty.
+de: Chopped & Screwed | Die Houston-Technik, Rap so weit zu verlangsamen, bis er sirupartig und tief klingt, und dann stotternde Schnitte und Sprünge hinzuzufügen. Dunstig, schwer und traumartig. || Wählen Sie dies für langsame, benommene, hypnotische Beats.

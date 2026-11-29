@@ -11,6 +11,8 @@ export type SessionEvent =
   | (Base & { type: "RecommendationProposed"; category: CategoryId; value: FieldValue; reason: string; provenance: Provenance[] })
   | (Base & { type: "RecommendationRejected"; category: CategoryId })
   | (Base & { type: "QuestionAsked"; question: Question })
+  /** “Show different options”: same question, same number, a fresh page of answers. Never locks anything. */
+  | (Base & { type: "OptionsRefreshed"; questionId: string; options: Question["options"]; shown: string[]; reshuffled: boolean })
   | (Base & { type: "OptionSelected"; questionId: string; optionIds: string[] })
   | (Base & { type: "ManualEntered"; category: CategoryId; questionId?: string; manual: ManualValue; source: "manual" | "direct" })
   | (Base & { type: "DirectMappingProposed"; mapping: DirectMapping; values: { category: CategoryId; value: FieldValue }[] })

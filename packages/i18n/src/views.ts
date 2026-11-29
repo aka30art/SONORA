@@ -4,6 +4,8 @@ import { OPTION_COPY } from "./options";
 import { OPTION_USE } from "./uses";
 import { localiseLabel } from "./messages";
 import { ui } from "./format";
+import { DE_KEEP_C, DE_LOWER_C } from "./options-c";
+import { findCatalogueOption } from "@sonora/question-engine";
 
 /** Localised option label by id, falling back to the stored English label. */
 export function optionLabel(id: string, fallback: string, l: Locale): string {
@@ -41,6 +43,7 @@ export const DE_KEEP_CAPITALISED: ReadonlySet<string> = new Set([
   "Sub-Drops", "Filter-Sweeps", "Glitch-Stotterer", "Band-Leiern", "Ping-Pong-Delays", "Beat-Switch", "Build-up",
   "Strophe/Hook-Struktur", "Kaltstart", "Höhepunkt", "Terrassendynamik", "Sidechain-Pumpen", "Tiefenstaffelung",
   "Radiolänge", "Platz", "Kurzformat", "Frage", "Regen-", "Sonstiges",
+  ...DE_KEEP_C,
 ]);
 export const DE_LOWERCASE_FIRST: ReadonlySet<string> = new Set([
   "Dunkler", "Organischer", "Intim", "Analoger", "Filmische", "Filmischer", "Lange", "Warme", "Klare", "Tiefer",
@@ -55,6 +58,7 @@ export const DE_LOWERCASE_FIRST: ReadonlySet<string> = new Set([
   "Unberechenbar", "Durchgehend", "Saubere", "Sub-betont", "Breite", "Fokussierter", "Schmal", "Laut", "Dynamisch",
   "Nur", "Den", "Straff", "Experimenteller", "Loopbar", "DJ-tauglich", "Sync-/medientauglich", "Menschliches", "Exakt",
   "Keine",
+  ...DE_LOWER_C,
 ]);
 const firstWord = (x: string) => (x.split(" ")[0] ?? "").replace(/,$/, "");
 function lowerItemDe(x: string): string {
@@ -101,6 +105,17 @@ function names(fields: Record<CategoryId, BlueprintField>, c: CategoryId, max: n
   if (!parts.length && v.manual) parts.push(v.manual.text);
   return joinList(parts, l);
 }
+/** Sub-genre names, plus any main genre the chosen sub-genres do not already imply (older snapshots lack the sub-genre). */
+function genreNames(fields: Record<CategoryId, BlueprintField>, l: Locale): string {
+  if (!fields.subgenre || !locked(fields, "subgenre")) return names(fields, "genre", 2, l);
+  const sub = names(fields, "subgenre", 2, l);
+  if (!locked(fields, "genre")) return sub;
+  const implied = new Set(fields.subgenre.value!.selections.flatMap((x) => findCatalogueOption(x.optionId)?.option.mains ?? []));
+  const v = fields.genre.value!;
+  const extra = v.selections.filter((x) => !implied.has(x.optionId)).map((x) => optionLabel(x.optionId, x.label, l));
+  if (v.manual?.text && v.manual.mode !== "override") extra.push(v.manual.text);
+  return extra.length ? joinList([sub, ...extra], l) : sub;
+}
 /** A value after a colon in running text ("Stimmung: nächtlich, melancholisch"). */
 const lower = (s: string, l: Locale) => (s ? lowerFor(s, l) : s);
 
@@ -115,7 +130,7 @@ export function productionIdentity(
 ): string[] | null {
   if (l === "en") return null;
   const out: string[] = [];
-  const genre = names(fields, "genre", 2, l) || (l === "cs" ? "Původní instrumentálka" : "Ein eigenständiges Instrumental");
+  const genre = genreNames(fields, l) || (l === "cs" ? "Původní instrumentálka" : "Ein eigenständiges Instrumental");
   const tempo = names(fields, "tempo", 1, l);
   const key = names(fields, "harmony", 1, l);
   out.push(`${genre}${tempo ? ` · ${tempo}` : ""}${key ? ` · ${key}` : ""}.`);

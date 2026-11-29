@@ -1,0 +1,204 @@
+## subgenre
+@sg-afroswing mains=mg-afrobeats,mg-ukg tags=warm
+Afroswing | London blend of Afrobeats bounce, dancehall and UK rap. | Afroswing | Afroswing
+en: A London blend of Afrobeats bounce, dancehall swing and UK rap, with light, syncopated percussion, warm chords and melodic, sung-rap hooks. || Pick it for smooth, danceable UK street-pop.
+cs: Afroswing | Londýnský mix afrobeatsového poskakování, dancehallového švihu a britského rapu, s lehkými synkopovanými perkusemi, hřejivými akordy a melodickými refrény mezi zpěvem a rapem. || Vyberte pro hladký, taneční britský street-pop.
+de: Afroswing | Eine Londoner Mischung aus Afrobeats-Bounce, Dancehall-Swing und UK-Rap, mit leichter, synkopierter Percussion, warmen Akkorden und melodischen Sing-Rap-Hooks. || Wählen Sie dies für geschmeidigen, tanzbaren UK-Street-Pop.
+
+@sg-alte mains=mg-afrobeats,mg-rnb tags=soft,experimental
+Alté | Nigerian alternative: dreamy, genre-mixing Afro-R&B with indie colour. | Nigerian alté | alté
+en: Nigeria's alternative scene: dreamy, genre-mixing music that blends Afrobeats rhythm with R&B, indie and electronic colour. Relaxed, stylish and a little left-field. || Pick it for artsy, laid-back Afro beats.
+cs: Alté | Nigerijská alternativní scéna: snová hudba, která míchá rytmus afrobeats s R&B, indie a elektronickou barvou. Uvolněná, stylová a trochu neotřelá. || Vyberte pro umělecké, pohodové afro beaty.
+de: Alté | Nigerias Alternative-Szene: verträumte, genreübergreifende Musik, die Afrobeats-Rhythmus mit R&B-, Indie- und Elektronik-Farben verbindet. Entspannt, stilvoll und etwas abseits. || Wählen Sie dies für künstlerische, entspannte Afro-Beats.
+
+@sg-street-pop mains=mg-afrobeats tags=bright
+Naija street-pop | Raw, high-energy Lagos party music with log drums and chants. | Naija street-pop | street-pop
+en: Raw, high-energy party music from the streets of Lagos, with punchy percussion, log drums, chanted hooks and a gritty, celebratory edge. || Pick it for wild, crowd-chanting Afro beats.
+cs: Nigerijský street-pop | Syrová, energická párty hudba z ulic Lagosu s údernými perkusemi, log drumy, pokřikovanými refrény a drsným, oslavným nádechem. || Vyberte pro divoké afro beaty, které skanduje dav.
+de: Naija Street-Pop | Rohe, energiegeladene Partymusik von den Straßen von Lagos, mit knackiger Percussion, Log-Drums, gerufenen Hooks und rauer, feierlicher Kante. || Wählen Sie dies für wilde Afro-Beats zum Mitgrölen.
+
+@sg-afro-house mains=mg-afrobeats,mg-amapiano,mg-house tags=warm,electronic
+Afro-house | Four-on-the-floor house with African percussion and soulful chants. | Afro-house | Afro-house
+en: Deep, rolling four-on-the-floor house with layered African percussion, tribal chants and soulful, hypnotic chords. Earthy and spiritual on the dance floor. || Pick it for warm, percussive club tracks.
+cs: Afro-house | Hluboký, valivý house s kopákem na každou dobu, vrstvenými africkými perkusemi, kmenovými popěvky a procítěnými, hypnotickými akordy. Zemitý a duchovní na parketu. || Vyberte pro hřejivé klubové skladby plné perkusí.
+de: Afro House | Tiefer, rollender Four-on-the-Floor-House mit geschichteter afrikanischer Percussion, Stammes-Chants und gefühlvollen, hypnotischen Akkorden. Erdig und spirituell auf der Tanzfläche. || Wählen Sie dies für warme, perkussive Club-Tracks.
+
+@sg-afrobeat-classic mains=mg-afrobeats,mg-funk,mg-jazz tags=organic,retro
+Classic Afrobeat | 70s Lagos big band: funk guitars, horns and long, hypnotic jams. | classic 70s Afrobeat | Afrobeat
+en: The original 1970s Afrobeat from Lagos: interlocking funk guitars, punchy horn sections, busy live drums and long, hypnotic jams. || Pick it for vintage, live-band, groove-heavy beats.
+cs: Klasický afrobeat | Původní afrobeat ze 70. let z Lagosu: proplétající se funkové kytary, úderné dechové sekce, rušné živé bicí a dlouhé, hypnotické jamy. || Vyberte pro vintage beaty živé kapely plné groovu.
+de: ~Klassischer Afrobeat | Der originale Afrobeat der 1970er aus Lagos: ineinandergreifende Funk-Gitarren, knackige Bläsersätze, bewegte Live-Drums und lange, hypnotische Jams. || Wählen Sie dies für Vintage-Beats mit Live-Band und viel Groove.
+
+@sg-highlife mains=mg-afrobeats tags=organic,bright
+Highlife | Ghanaian dance music with bright, chiming guitars and horns. | Ghanaian highlife | highlife
+en: Joyful dance music from Ghana and Nigeria with bright, chiming guitar melodies, gentle horns and a lilting, swaying rhythm. The grandparent of Afrobeats. || Pick it for sunny, elegant, organic grooves.
+cs: Highlife | Radostná taneční hudba z Ghany a Nigérie s jasnými, zvonivými kytarovými melodiemi, jemnými dechy a houpavým rytmem. Prarodič afrobeats. || Vyberte pro slunečné, elegantní a přirozené groovy.
+de: Highlife | Fröhliche Tanzmusik aus Ghana und Nigeria mit hellen, klingenden Gitarrenmelodien, sanften Bläsern und einem schwingenden, wiegenden Rhythmus. Der Großvater des Afrobeats. || Wählen Sie dies für sonnige, elegante, organische Grooves.
+
+@sg-azonto mains=mg-afrobeats tags=bright,fast
+Azonto | Upbeat Ghanaian dance beats with bouncy synths and claps. | Ghanaian azonto | azonto
+en: Upbeat dance music from Ghana with bouncy synth riffs, crisp claps and quick, playful percussion that matches its famous dance moves. || Pick it for fun, energetic Afro party beats.
+cs: Azonto | Svižná taneční hudba z Ghany s pružnými syntezátorovými riffy, ostrými tlesky a rychlými, hravými perkusemi, které sedí k jejímu slavnému tanci. || Vyberte pro zábavné, energické afro párty beaty.
+de: Azonto | Flotte Tanzmusik aus Ghana mit federnden Synth-Riffs, knackigen Claps und schneller, verspielter Percussion passend zu den berühmten Tanzschritten. || Wählen Sie dies für spaßige, energiegeladene Afro-Party-Beats.
+
+@sg-gqom mains=mg-afrobeats,mg-amapiano,mg-club tags=dark,electronic
+Gqom | Dark, broken South African club beats with booming kicks. | Durban gqom | gqom
+en: Dark, raw club music from Durban with booming, broken kick patterns, sparse percussion and eerie chants, minimal and heavy at once. || Pick it for hypnotic, menacing dance-floor beats.
+cs: Gqom | Temná, syrová klubová hudba z Durbanu s dunivými, rozbitými vzorci kopáku, řídkými perkusemi a strašidelnými popěvky, minimalistická a těžká zároveň. || Vyberte pro hypnotické, výhružné taneční beaty.
+de: Gqom | Dunkle, rohe Clubmusik aus Durban mit dröhnenden, gebrochenen Kick-Mustern, sparsamer Percussion und unheimlichen Chants, minimal und schwer zugleich. || Wählen Sie dies für hypnotische, bedrohliche Tanzflächen-Beats.
+
+@sg-kuduro mains=mg-afrobeats,mg-club tags=fast,aggressive
+Kuduro | Fast, frenetic Angolan dance beats with hard electronic drums. | Angolan kuduro | kuduro
+en: Fast, frenetic dance music from Angola with hard, punchy electronic drums, stuttering percussion and wild, high-energy chants that never let up. || Pick it for explosive, non-stop dance energy.
+cs: Kuduro | Rychlá, zběsilá taneční hudba z Angoly s tvrdými, údernými elektronickými bicími, zadrhávajícími perkusemi a divokými, energickými popěvky. || Vyberte pro výbušnou, nepřetržitou taneční energii.
+de: Kuduro | Schnelle, frenetische Tanzmusik aus Angola mit harten, knackigen elektronischen Drums, stotternder Percussion und wilden, energiegeladenen Chants. || Wählen Sie dies für explosive Tanzenergie ohne Pause.
+
+@sg-bongo-flava mains=mg-afrobeats tags=warm
+Bongo flava | Tanzanian pop mixing Afro rhythms, R&B and taarab melodies. | Tanzanian bongo flava | bongo flava
+en: Tanzanian pop that mixes Afro rhythms, R&B smoothness and East African taarab melodies, with warm guitars and a gentle, swaying groove. || Pick it for romantic, melodic East African beats.
+cs: Bongo flava | Tanzanský pop, který míchá afro rytmy, hladkost R&B a východoafrické melodie taarab, s hřejivými kytarami a jemným, houpavým groovem. || Vyberte pro romantické, melodické východoafrické beaty.
+de: Bongo Flava | Tansanischer Pop, der Afro-Rhythmen, R&B-Geschmeidigkeit und ostafrikanische Taarab-Melodien mischt, mit warmen Gitarren und sanft wiegendem Groove. || Wählen Sie dies für romantische, melodische ostafrikanische Beats.
+
+@sg-afro-dancehall mains=mg-afrobeats,mg-dancehall tags=warm
+Afro-dancehall | Afrobeats percussion with Jamaican dancehall riddims and swagger. | Afro-dancehall fusion | Afro-dancehall
+en: Afrobeats percussion and melodies fused with Jamaican dancehall riddims, off-beat chords and swaggering, sing-along hooks with a laid-back bounce. || Pick it for sunny, swaying, cross-Atlantic party beats.
+cs: Afro-dancehall | Afrobeatsové perkuse a melodie spojené s jamajskými dancehallovými riddimy, akordy mezi dobami a sebevědomými refrény ke zpívání. || Vyberte pro slunečné, houpavé párty beaty přes Atlantik.
+de: Afro-Dancehall | Afrobeats-Percussion und -Melodien, verschmolzen mit jamaikanischen Dancehall-Riddims, Offbeat-Akkorden und lässigen Mitsing-Hooks. || Wählen Sie dies für sonnige, wiegende, transatlantische Party-Beats.
+
+@sg-private-school mains=mg-amapiano tags=smooth,soft
+Private-school amapiano | Soulful, jazzy, refined amapiano with soft keys and vocals. | soulful private-school amapiano | private-school amapiano
+en: The refined, soulful side of amapiano: soft jazzy keys, gentle log drums, smooth sax or vocals and an elegant, laid-back groove. || Pick it for classy, mellow, late-night amapiano.
+cs: Private-school amapiano | Vytříbená, procítěná strana amapiana: měkké jazzové klávesy, jemné log drumy, hladký saxofon nebo zpěv a elegantní, pohodový groove. || Vyberte pro noblesní, jemné noční amapiano.
+de: Private-School-Amapiano | Die feine, gefühlvolle Seite des Amapiano: weiche, jazzige Keys, sanfte Log-Drums, geschmeidiges Saxofon oder Gesang und ein eleganter, entspannter Groove. || Wählen Sie dies für edles, mildes Late-Night-Amapiano.
+
+@sg-sgija mains=mg-amapiano tags=aggressive
+Sgija | Hard, gritty Soweto amapiano with heavy log drums and sparse keys. | hard Sgija amapiano | Sgija
+en: A harder, grittier amapiano style from Soweto, with heavy, distorted log drums, sparse keys and a raw, stripped-back, street energy. || Pick it for punchy, bass-heavy amapiano.
+cs: Sgija | Tvrdší, drsnější styl amapiana ze Soweta s těžkými, zkreslenými log drumy, řídkými klávesami a syrovou, osekanou pouliční energií. || Vyberte pro úderné amapiano s mohutnou basou.
+de: Sgija | Ein härterer, rauerer Amapiano-Stil aus Soweto mit schweren, verzerrten Log-Drums, sparsamen Keys und roher, reduzierter Straßenenergie. || Wählen Sie dies für knackiges, bassstarkes Amapiano.
+
+@sg-soulful-amapiano mains=mg-amapiano tags=warm,soft
+Soulful amapiano | Warm, vocal-led amapiano with gospel chords and gentle shuffle. | soulful vocal amapiano | soulful amapiano
+en: Warm amapiano led by soaring vocals and gospel-tinged piano chords, with a gentle shuffle, soft log drums and an uplifting, emotional feel. || Pick it for heartfelt, melodic amapiano.
+cs: Soulové amapiano | Hřejivé amapiano vedené stoupajícím zpěvem a klavírními akordy s gospelovým nádechem, s jemným šoupáním, měkkými log drumy a povznášejícím, emotivním pocitem. || Vyberte pro procítěné, melodické amapiano.
+de: ~Souliges Amapiano | Warmes Amapiano, getragen von aufsteigendem Gesang und gospelartigen Klavierakkorden, mit sanftem Shuffle, weichen Log-Drums und erhebendem, emotionalem Gefühl. || Wählen Sie dies für gefühlvolles, melodisches Amapiano.
+
+@sg-kwaito mains=mg-amapiano,mg-house tags=warm,retro
+Kwaito | 90s South African slowed-down house with chanted vocals. | 90s kwaito | kwaito
+en: The 1990s South African township sound: slowed-down house beats, deep basslines, catchy keyboard riffs and chanted, call-out vocals. || Pick it for retro, laid-back South African grooves.
+cs: Kwaito | Zvuk jihoafrických townshipů 90. let: zpomalené house beaty, hluboké basové linky, chytlavé klávesové riffy a pokřikovaný zpěv. || Vyberte pro retro, pohodové jihoafrické groovy.
+de: Kwaito | Der südafrikanische Township-Sound der 1990er: verlangsamte House-Beats, tiefe Basslines, eingängige Keyboard-Riffs und gerufene Vocals. || Wählen Sie dies für retro, entspannte südafrikanische Grooves.
+
+@sg-bacardi mains=mg-amapiano,mg-house tags=fast
+Bacardi house | Pretoria's bouncy, percussive house with whistles and chants. | Pretoria Bacardi house | Bacardi house
+en: A bouncy, percussion-heavy house style from Pretoria with whistles, chants, rattling drums and a playful, street-party energy. || Pick it for lively, percussive South African dance beats.
+cs: Bacardi house | Pružný styl house z Pretorie plný perkusí, s píšťalkami, popěvky, rachotícími bicími a hravou energií pouliční párty. || Vyberte pro živé, perkusivní jihoafrické taneční beaty.
+de: Bacardi House | Ein federnder, percussionlastiger House-Stil aus Pretoria mit Pfeifen, Chants, rasselnden Drums und verspielter Straßenparty-Energie. || Wählen Sie dies für lebhafte, perkussive südafrikanische Tanz-Beats.
+
+@sg-3-step mains=mg-amapiano,mg-house tags=warm
+3-step | South African house with a rolling three-step kick pattern. | South African 3-step | 3-step
+en: A South African house style where the kick rolls in a three-step pattern instead of four, giving a hypnotic, swaying lilt with deep chords and percussion. || Pick it for unusual, rolling dance grooves.
+cs: 3-step | Jihoafrický styl house, kde se kopák valí ve třídobém vzorci místo čtyřdobého, což dává hypnotické houpání s hlubokými akordy a perkusemi. || Vyberte pro neobvyklé, valivé taneční groovy.
+de: 3-Step | Ein südafrikanischer House-Stil, bei dem die Kick in einem Drei-Schritt-Muster statt vier rollt, mit hypnotischem, wiegendem Schwung, tiefen Akkorden und Percussion. || Wählen Sie dies für ungewöhnliche, rollende Tanz-Grooves.
+
+@sg-afro-tech mains=mg-amapiano,mg-techno,mg-house tags=dark,electronic
+Afro-tech | Afro-house percussion with darker, driving techno synths. | Afro-tech | Afro-tech
+en: Afro-house percussion and chants pushed into techno territory, with darker, driving synths, tight kicks and hypnotic, rolling tension. || Pick it for deep, dark, percussive club tracks.
+cs: Afro-tech | Perkuse a popěvky afro-house posunuté do techna, s temnějšími, hnacími syntezátory, těsnými kopáky a hypnotickým, valivým napětím. || Vyberte pro hluboké, temné, perkusivní klubové skladby.
+de: Afro Tech | Afro-House-Percussion und Chants im Techno-Gebiet, mit dunkleren, treibenden Synths, engen Kicks und hypnotischer, rollender Spannung. || Wählen Sie dies für tiefe, dunkle, perkussive Club-Tracks.
+
+@sg-afro-piano mains=mg-amapiano,mg-afrobeats tags=warm,bright
+Afro-piano | Afrobeats melodies and vocals over amapiano log drums. | Afrobeats-amapiano crossover | Afro-piano
+en: The crossover between Nigerian Afrobeats and South African amapiano: catchy Afro melodies and vocals riding log drums and shuffled amapiano percussion. || Pick it for melodic, chart-ready Afro dance beats.
+cs: Afro-piano | Spojení nigerijských afrobeats a jihoafrického amapiana: chytlavé afro melodie a zpěv na log drumech a šoupavých perkusích amapiana. || Vyberte pro melodické afro taneční beaty do hitparád.
+de: Afro-Piano | Die Brücke zwischen nigerianischem Afrobeats und südafrikanischem Amapiano: eingängige Afro-Melodien und Vocals über Log-Drums und schlurfender Amapiano-Percussion. || Wählen Sie dies für melodische, charttaugliche Afro-Tanz-Beats.
+
+@sg-sa-deep-house mains=mg-amapiano,mg-house tags=soft,warm
+South African deep house | Soulful, slow-burning deep house with warm pads and vocals. | South African deep house | SA deep house
+en: South Africa's soulful deep house: warm, lush pads, rolling bass, gentle percussion and emotional vocals that slowly build without rushing. || Pick it for deep, emotional, late-night dance tracks.
+cs: Jihoafrický deep house | Procítěný jihoafrický deep house: hřejivé, bohaté pady, valivá basa, jemné perkuse a emotivní zpěv, který pomalu graduje bez spěchu. || Vyberte pro hluboké, emotivní noční taneční skladby.
+de: ~Südafrikanischer Deep House | Südafrikas gefühlvoller Deep House: warme, üppige Pads, rollender Bass, sanfte Percussion und emotionale Vocals, die sich langsam und ohne Eile steigern. || Wählen Sie dies für tiefe, emotionale Late-Night-Tanztracks.
+
+@sg-afro-soul mains=mg-amapiano,mg-afrobeats tags=organic,soft
+Afro-soul | South African acoustic soul with guitar, choir-like vocals and warmth. | South African Afro-soul | Afro-soul
+en: South African soul built on acoustic guitar, warm keys and choir-like vocal harmonies, gentle and spiritual with a light, organic groove. || Pick it for tender, heartfelt, acoustic African beats.
+cs: Afro-soul | Jihoafrický soul postavený na akustické kytaře, hřejivých klávesách a sborových vokálních harmoniích, jemný a duchovní, s lehkým přirozeným groovem. || Vyberte pro něžné, procítěné akustické africké beaty.
+de: Afro-Soul | Südafrikanischer Soul aus Akustikgitarre, warmen Keys und chorartigen Gesangsharmonien, sanft und spirituell mit leichtem, organischem Groove. || Wählen Sie dies für zarte, gefühlvolle, akustische afrikanische Beats.
+
+@sg-chicago-house mains=mg-house tags=retro,conventional
+Chicago house | The original 80s house: raw drum machines, piano stabs and soul. | classic Chicago house | Chicago house
+en: The original 1980s house sound from Chicago: raw drum-machine kicks and claps, bright piano stabs, simple basslines and soulful vocal samples. || Pick it for classic, raw, feel-good house.
+cs: Chicagský house | Původní zvuk house z Chicaga 80. let: syrové kopáky a tlesky z bicích automatů, jasné klavírní údery, jednoduché basové linky a soulové vokální samply. || Vyberte pro klasický, syrový house s dobrou náladou.
+de: Chicago House | Der ursprüngliche House-Sound der 1980er aus Chicago: rohe Drumcomputer-Kicks und Claps, helle Klavier-Stabs, einfache Basslines und soulige Vocal-Samples. || Wählen Sie dies für klassischen, rohen Gute-Laune-House.
+
+@sg-soulful-house mains=mg-house,mg-gospel tags=warm
+Soulful house | Uplifting house with gospel chords, live keys and big vocals. | soulful house | soulful house
+en: Uplifting, warm house with gospel-tinged chords, live-sounding keys and bass, and big, soaring vocals. It feels joyful and full of heart. || Pick it for uplifting, emotional dance tracks.
+cs: Soulful house | Povznášející, hřejivý house s akordy s gospelovým nádechem, klávesami a basou jako od živé kapely a velkým, stoupajícím zpěvem. Působí radostně a srdečně. || Vyberte pro povznášející, emotivní taneční skladby.
+de: Soulful House | Erhebender, warmer House mit gospelartigen Akkorden, live klingenden Keys und Bass und großen, aufsteigenden Vocals. Fühlt sich fröhlich und herzlich an. || Wählen Sie dies für erhebende, emotionale Tanztracks.
+
+@sg-tech-house mains=mg-house,mg-techno tags=electronic
+Tech house | Groovy, minimal house with punchy drums and rubbery bass. | tech house | tech house
+en: A groovy middle ground between house and techno: punchy, swinging drums, rubbery basslines, minimal melodies and quirky vocal snippets. || Pick it for tight, groove-focused club tracks.
+cs: Tech house | Groovy střední cesta mezi house a technem: úderné, swingující bicí, gumové basové linky, minimum melodií a svérázné vokální útržky. || Vyberte pro těsné klubové skladby zaměřené na groove.
+de: Tech House | Ein grooviger Mittelweg zwischen House und Techno: knackige, swingende Drums, gummiartige Basslines, minimale Melodien und schräge Vocal-Schnipsel. || Wählen Sie dies für enge, grooveorientierte Club-Tracks.
+
+@sg-progressive-house mains=mg-house,mg-trance tags=electronic,wide
+Progressive house | Slowly evolving, melodic house with long builds. | progressive house | progressive house
+en: Melodic house that evolves slowly over long sections, layering pads, arpeggios and plucks until it reaches a wide, emotional peak. || Pick it for journey-like, melodic club tracks.
+cs: Progressive house | Melodický house, který se pomalu vyvíjí v dlouhých úsecích a vrství pady, arpeggia a plucky, dokud nedosáhne širokého, emotivního vrcholu. || Vyberte pro melodické klubové skladby jako cesta.
+de: Progressive House | Melodischer House, der sich langsam über lange Abschnitte entwickelt und Pads, Arpeggios und Plucks schichtet, bis er einen weiten, emotionalen Höhepunkt erreicht. || Wählen Sie dies für melodische Club-Tracks wie eine Reise.
+
+@sg-french-house mains=mg-house,mg-funk tags=bright,retro
+French / filter house | Disco samples run through sweeping filters with a funky pump. | French filter house | French house
+en: Funky house built on chopped disco samples run through sweeping filters, with a pumping, compressed groove and a playful, glittering feel. || Pick it for funky, disco-flavoured dance tracks.
+cs: Francouzský / filtrovaný house | Funkový house postavený na rozsekaných disco samplech prohnaných rozmáchlými filtry, s pumpujícím, komprimovaným groovem a hravým, třpytivým pocitem. || Vyberte pro funkové taneční skladby s příchutí disca.
+de: French House / Filter House | Funkiger House aus gechoppten Disco-Samples, die durch schwungvolle Filter laufen, mit pumpendem, komprimiertem Groove und verspieltem, glitzerndem Gefühl. || Wählen Sie dies für funkige Tanztracks mit Disco-Note.
+
+@sg-acid-house mains=mg-house,mg-techno tags=electronic,retro
+Acid house | Squelchy 303 basslines over raw drum machines. | acid house | acid house
+en: Late-1980s house built around the squelchy, squealing sound of the Roland 303 bassline, over raw drum machines. Hypnotic, trippy and rave-ready. || Pick it for wild, squelchy, retro rave tracks.
+cs: Acid house | House konce 80. let postavený kolem čvachtavého, kvílivého zvuku basové linky Roland 303 nad syrovými bicími automaty. Hypnotický, trippy a připravený na rave. || Vyberte pro divoké, čvachtavé retro rave skladby.
+de: Acid House | House der späten 1980er rund um den quietschenden, schmatzenden Klang der Roland-303-Bassline über rohen Drumcomputern. Hypnotisch, trippig und rave-tauglich. || Wählen Sie dies für wilde, schmatzende Retro-Rave-Tracks.
+
+@sg-melodic-techno mains=mg-house,mg-techno tags=dark,wide
+Melodic house & techno | Emotional, dark-hued arpeggios and wide pads over steady kicks. | melodic house and techno | melodic techno
+en: Emotional, cinematic dance music with dark, hypnotic arpeggios, wide atmospheric pads and a steady, driving kick that builds slowly to big melodic peaks. || Pick it for moody, euphoric club journeys.
+cs: Melodický house & techno | Emotivní, filmová taneční hudba s temnými, hypnotickými arpeggii, širokými atmosférickými pady a stálým, hnacím kopákem, který pomalu graduje k velkým melodickým vrcholům. || Vyberte pro náladové, euforické klubové cesty.
+de: ~Melodischer House & Techno | Emotionale, filmische Tanzmusik mit dunklen, hypnotischen Arpeggios, weiten atmosphärischen Pads und gleichmäßig treibender Kick, die sich langsam zu großen melodischen Höhepunkten steigert. || Wählen Sie dies für stimmungsvolle, euphorische Club-Reisen.
+
+@sg-uk-funky mains=mg-house,mg-ukg,mg-club tags=warm
+UK funky | London house with syncopated, soca-like percussion and bass. | UK funky house | UK funky
+en: A London club style that mixes house with syncopated, soca- and Afro-influenced percussion, rolling bass and a loose, bumping groove. || Pick it for bouncy, percussive UK club beats.
+cs: UK funky | Londýnský klubový styl, který míchá house se synkopovanými perkusemi ovlivněnými socou a afro hudbou, valivou basou a volným, poskakujícím groovem. || Vyberte pro pružné, perkusivní britské klubové beaty.
+de: UK Funky | Ein Londoner Clubstil, der House mit synkopierter, von Soca und Afro beeinflusster Percussion, rollendem Bass und lockerem, stampfendem Groove verbindet. || Wählen Sie dies für federnde, perkussive UK-Club-Beats.
+
+@sg-big-room mains=mg-house,mg-trance tags=big,electronic
+Big-room / EDM house | Festival house with huge drops, sirens and stomping kicks. | big-room festival house | big-room house
+en: Festival-sized EDM house with long build-ups, siren-like synths and huge, stomping drops designed for massive crowds and hands in the air. || Pick it for loud, mainstage-ready drops.
+cs: Big-room / EDM house | EDM house festivalové velikosti s dlouhými gradacemi, syrénovými syntezátory a obrovskými, dupavými dropy pro obří davy a ruce nahoře. || Vyberte pro hlasité dropy na hlavní pódium.
+de: Big Room / EDM House | Festival-EDM-House mit langen Build-ups, sirenenartigen Synths und riesigen, stampfenden Drops für riesige Menschenmengen und Hände in der Luft. || Wählen Sie dies für laute, mainstage-taugliche Drops.
+
+@sg-future-house mains=mg-house tags=bright,electronic
+Future house | Bouncy house with metallic, pitch-bending bass stabs. | future house | future house
+en: Bouncy, modern house with metallic, pitch-bending bass stabs, crisp drums and catchy vocal chops. Bright, playful and very danceable. || Pick it for fresh, bass-driven, upbeat club tracks.
+cs: Future house | Pružný moderní house s kovovými basovými údery s ohýbáním výšky, ostrými bicími a chytlavými vokálními útržky. Jasný, hravý a velmi taneční. || Vyberte pro svěží, svižné klubové skladby hnané basou.
+de: Future House | Federnder, moderner House mit metallischen, tonhöhenbiegenden Bass-Stabs, knackigen Drums und eingängigen Vocal-Chops. Hell, verspielt und sehr tanzbar. || Wählen Sie dies für frische, bassgetriebene, flotte Club-Tracks.
+
+@sg-lofi-house mains=mg-house,mg-lofi tags=lofi
+Lo-fi house | Dusty, tape-warped house with muffled chords and hiss. | lo-fi house | lo-fi house
+en: House that sounds deliberately worn out: dusty drums, muffled, tape-warped chords, hiss and saturation, with a nostalgic, bedroom-made charm. || Pick it for hazy, nostalgic dance tracks.
+cs: Lo-fi house | House, který záměrně zní opotřebovaně: zaprášené bicí, tlumené akordy zkroucené páskou, šum a saturace, s nostalgickým kouzlem domácí tvorby. || Vyberte pro zamlžené, nostalgické taneční skladby.
+de: Lo-Fi House | House, der absichtlich abgenutzt klingt: staubige Drums, gedämpfte, bandverzerrte Akkorde, Rauschen und Sättigung, mit nostalgischem Charme aus dem Schlafzimmer. || Wählen Sie dies für dunstige, nostalgische Tanztracks.
+
+@sg-electro-house mains=mg-house,mg-electronic tags=aggressive,electronic
+Electro house | Gritty, distorted synth bass and hard, punchy house drums. | electro house | electro house
+en: Loud, gritty house with distorted, buzzing synth basslines, hard punchy drums and big, aggressive drops. Edgier than regular house. || Pick it for hard-hitting, energetic club tracks.
+cs: Electro house | Hlasitý, drsný house se zkreslenými, bzučivými syntezátorovými basami, tvrdými údernými bicími a velkými, agresivními dropy. Ostřejší než běžný house. || Vyberte pro tvrdé, energické klubové skladby.
+de: Electro House | Lauter, rauer House mit verzerrten, summenden Synth-Basslines, harten, knackigen Drums und großen, aggressiven Drops. Kantiger als normaler House. || Wählen Sie dies für harte, energiegeladene Club-Tracks.
+
+@sg-gospel-house mains=mg-house,mg-gospel tags=bright,warm
+Gospel house | House with church organ, choirs and praise-filled vocals. | gospel house | gospel house
+en: House music with church organ, choir harmonies, handclaps and joyful, praise-filled vocals, so the dance floor feels like Sunday service. || Pick it for uplifting, spiritual dance tracks.
+cs: Gospel house | House s kostelními varhanami, sborovými harmoniemi, tlesky a radostným, chválícím zpěvem, takže taneční parket působí jako nedělní bohoslužba. || Vyberte pro povznášející, duchovní taneční skladby.
+de: Gospel House | House mit Kirchenorgel, Chorharmonien, Handclaps und freudigem, lobpreisendem Gesang, sodass sich die Tanzfläche wie ein Sonntagsgottesdienst anfühlt. || Wählen Sie dies für erhebende, spirituelle Tanztracks.

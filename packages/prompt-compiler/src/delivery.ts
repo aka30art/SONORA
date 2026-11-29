@@ -3,7 +3,7 @@ import {
   type BlueprintSectionId, type CategoryId, type SessionState, type SettingRecommendation,
 } from "@sonora/blueprint";
 import { canCopy, type NameEntry, type Verification } from "@sonora/verifier";
-import { compileSunoPrompt, type CompiledPrompt, type CompileOptions } from "./compile";
+import { compileSunoPrompt, impliedMains, type CompiledPrompt, type CompileOptions } from "./compile";
 import { qualityControl, type QcReport } from "./qc";
 import { recommendSettings } from "./settings";
 
@@ -82,9 +82,21 @@ const phrase = (s: SessionState, c: CategoryId, max = 2) => {
   return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}` : parts[0] ?? "";
 };
 
+/** Sub-genre labels, plus any main genre a chosen sub-genre does not already imply. */
+export function genreIdentityLabel(s: SessionState): string {
+  const sub = s.fields.subgenre?.state === "locked" ? lockedLabels(s, "subgenre") : "";
+  if (!sub) return lockedLabels(s, "genre");
+  const main = s.fields.genre;
+  if (main.state !== "locked" || !main.value) return sub;
+  const implied = impliedMains(s);
+  const extra = main.value.selections.filter((x) => !implied.includes(x.optionId)).map((x) => x.label);
+  if (main.value.manual?.text) extra.push(main.value.manual.text);
+  return [sub, ...extra].join(", ");
+}
+
 function identity(s: SessionState, compiled: CompiledPrompt): string[] {
   const out: string[] = [];
-  const genre = lockedLabels(s, "genre") || "An original instrumental";
+  const genre = genreIdentityLabel(s) || "An original instrumental";
   const tempo = phrase(s, "tempo", 1);
   const key = phrase(s, "harmony", 1);
   out.push(`${genre}${tempo ? ` at ${tempo}` : ""}${key ? `, ${key}` : ""}.`);

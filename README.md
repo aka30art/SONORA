@@ -2,7 +2,7 @@
 
 **Shape the Sound. Build the Music.**
 
-SONORA is a professional Beat Builder **prompt studio** for SUNO users. A guided session asks one question at a time from a curated catalogue (at least 12 options per question plus *Other — manual input*, never more than 15 questions), locks decisions only when you confirm them, and delivers:
+SONORA is a professional Beat Builder **prompt studio** for SUNO users. A guided session asks one question at a time — the main genre first (all 30), then a sub-genre of it, then the details — from a curated catalogue (at least 12 options per question plus *Show different options* for a fresh set and *Other — manual input*, never more than 15 questions), locks decisions only when you confirm them, and delivers:
 
 - **A.** Production Identity
 - **B.** Locked Production Blueprint
@@ -61,6 +61,8 @@ apps/web                     Next.js app: studio UI, projects; API + JSON file s
 packages/verifier            1,000-character verifier, name filter, settings guard, prompt-language QC
 packages/blueprint           categories, types, events, rule-guarding reducer, versions and diffs
 packages/question-engine     curated catalogue, option validator, planner, direct-instruction parser
+scripts/catalogue            source text for the extended catalogue (EN/CS/DE); `python3 scripts/catalogue/build.py`
+                             regenerates the TypeScript, `--check` fails if the generated files drift
 packages/reference-analysis  starting-mode resolution and reference trait blending
 packages/prompt-compiler     prompt compiler, settings, Quality Control, delivery A–E
 packages/studio-engine       session state machine and the 10 commands

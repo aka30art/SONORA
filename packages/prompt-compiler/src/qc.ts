@@ -27,7 +27,7 @@ export interface QcReport {
 }
 
 const DOMAIN_OF: Record<CategoryId, QcDomain> = {
-  genre: "arrangement", atmosphere: "sound-design", melodicIdentity: "melody", instrumentation: "instrumentation",
+  genre: "arrangement", subgenre: "arrangement", atmosphere: "sound-design", melodicIdentity: "melody", instrumentation: "instrumentation",
   drums: "rhythm", bass: "low-end", melodicArrangement: "melody", tempo: "rhythm", harmony: "harmony",
   productionAesthetic: "production", soundDesign: "sound-design", arrangement: "arrangement", energy: "arrangement",
   mixing: "production", finalDirection: "arrangement",
@@ -107,7 +107,7 @@ export function qualityControl(s: SessionState, compiled?: CompiledPrompt | null
   if (open.length) issues.push({ domain: "settings", severity: "info", code: "open-recommendations", message: `${open.length} recommendation${open.length > 1 ? "s are" : " is"} not accepted and will not be compiled: ${open.map((c) => CATEGORIES[c].title).join(", ")}.`, categories: open });
   const pending = CATEGORY_IDS.filter((c) => s.fields[c].state === "pending");
   if (pending.length) issues.push({ domain: "settings", severity: "warning", code: "pending", message: `Pending, not confirmed: ${pending.map((c) => CATEGORIES[c].title).join(", ")}. Confirm to include.`, categories: pending });
-  if (!locked(s, "genre")) issues.push({ domain: "arrangement", severity: "warning", code: "no-genre", message: "Genre & Musical Identity is not locked — the crucial detail for the prompt.", categories: ["genre"] });
+  if (!locked(s, "genre")) issues.push({ domain: "arrangement", severity: "warning", code: "no-genre", message: "Main Genre is not locked — the crucial detail for the prompt.", categories: ["genre"] });
 
   if (compiled) {
     const lang: LanguageIssue[] = promptLanguageQc(compiled.text, { names });

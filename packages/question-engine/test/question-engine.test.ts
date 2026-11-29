@@ -9,7 +9,7 @@ const opt = (id: string, label: string): QuestionOption => ({ id, kind: "option"
 const twelve = () => Array.from({ length: 12 }, (_, i) => opt(`o${i}`, ["Felt piano", "Analogue pads", "Nylon guitar", "Strings", "Rhodes", "Supersaws", "Brass", "Organ", "FM bells", "Choir", "Harp", "Kalimba"][i]!));
 
 describe("catalogue", () => {
-  it("has at least 12 meaningful, distinct options in every one of the 15 categories", () => {
+  it("has at least 12 meaningful, distinct options in every one of the 16 categories", () => {
     expect(Object.keys(CATALOGUE).sort()).toEqual([...CATEGORY_IDS].sort());
     for (const c of CATEGORY_IDS) {
       const r = validateOptionSet(CATALOGUE[c].map(toQuestionOption));
@@ -90,7 +90,7 @@ describe("planner", () => {
   it("skips locked and supplied fields and categories below the material threshold", () => {
     let s = initialState();
     s = applyEvent(s, { type: "QuestionAsked", at: "t", question: buildQuestion(s, "genre", "t", { id: "q1" }) });
-    s = applyEvent(s, { type: "OptionSelected", at: "t", questionId: "q1", optionIds: ["g-ambient"] });
+    s = applyEvent(s, { type: "OptionSelected", at: "t", questionId: "q1", optionIds: ["mg-ambient"] });
     s = applyEvent(s, { type: "DecisionConfirmed", at: "t", category: "genre", source: "pending" });
     const plan = planNext(s);
     expect(plan.category).not.toBe("genre");
@@ -110,7 +110,8 @@ describe("direct instructions", () => {
     const p = parseDirectInstruction("UK drill, 144 bpm, sliding 808, dark piano melody, no vocals");
     const cats = p.values.map((v) => v.category);
     expect(cats).toEqual(expect.arrayContaining(["genre", "tempo", "bass", "finalDirection"]));
-    expect(p.values.find((v) => v.category === "genre")!.value.selections[0]!.optionId).toBe("g-uk-drill");
+    expect(p.values.find((v) => v.category === "subgenre")!.value.selections[0]!.optionId).toBe("g-uk-drill");
+    expect(p.values.find((v) => v.category === "genre")!.value.selections[0]!.optionId).toBe("mg-drill");
     expect(p.values.find((v) => v.category === "finalDirection")!.value.selections[0]!.optionId).toBe("f-instrumental-only");
   });
 });
