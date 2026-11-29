@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { CATEGORIES, diffBlueprints, diffPrompts, type Project, type ProjectStatus, type PromptVersion } from "@sonora/blueprint";
 import { canCopy, verifyStylePrompt } from "@sonora/verifier";
 import { Section, Tag } from "./bits";
+import { client } from "@/lib/client";
+import { studioHref } from "@/lib/routes";
 
 type Detail = {
   project: Project;
@@ -23,19 +25,18 @@ export function ProjectView({ initial }: { initial: Detail }) {
   const [tagText, setTagText] = useState(p.tags.join(", "));
 
   async function patch(update: Partial<Project>) {
-    const res = await fetch(`/api/projects/${p.id}`, { method: "PATCH", headers: { "content-type": "application/json" }, body: JSON.stringify(update) });
-    if (res.ok) setP(await res.json());
+    const next = await client.updateProject(p.id, update);
+    if (next) setP(next);
   }
   async function copy(v: PromptVersion) {
     if (!canCopy(v.stylePrompt, verifyStylePrompt(v.stylePrompt))) return;
     await navigator.clipboard?.writeText(v.stylePrompt).catch(() => undefined);
-    const res = await fetch(`/api/versions/${v.id}/copy`, { method: "POST" });
-    if (res.ok) { const nv = await res.json(); setVersions(versions.map((x) => (x.id === nv.id ? nv : x))); }
+    const nv = await client.recordCopy(v.id).catch(() => null);
+    if (nv) setVersions(versions.map((x) => (x.id === nv.id ? nv : x)));
   }
   async function newSession() {
-    const res = await fetch("/api/sessions", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ projectId: p.id, text: "" }) });
-    const data = await res.json();
-    if (res.ok) router.push(`/studio/${data.session.id}`);
+    const view = await client.startSession({ projectId: p.id, text: "" });
+    router.push(studioHref(view.session.id));
   }
   const [a, b] = compare.map((id) => versions.find((v) => v.id === id)!);
 
@@ -54,7 +55,7 @@ export function ProjectView({ initial }: { initial: Detail }) {
         <ul className="space-y-2 text-sm">
           {initial.sessions.map((s) => (
             <li key={s.id} className="flex flex-wrap items-center gap-3">
-              <Link className="hover:underline" href={`/studio/${s.id}`}>{fmt(s.createdAt)}</Link>
+              <Link className="hover:underline" href={studioHref(s.id)}>{fmt(s.createdAt)}</Link>
               <Tag>{s.mode === "reference_led" ? "Reference-Led" : "Blank Canvas"}</Tag>
               <span className="mono text-xs text-steel">{s.questionsAsked} / 15 · {s.phase}</span>
               {s.references.length > 0 && <span className="text-xs text-steel">{s.references.join("; ")}</span>}

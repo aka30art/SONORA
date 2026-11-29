@@ -1,5 +1,6 @@
 import { handle } from "@/lib/http";
-import { runCommand, type ClientCommand } from "@/lib/service";
+import { runCommand } from "@/lib/server";
+import type { ClientCommand } from "@/lib/service";
 
 export const dynamic = "force-dynamic";
 /** Every studio action goes through the server-side engine, where the rules live. */

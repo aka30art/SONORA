@@ -6,7 +6,9 @@ import {
   type CategoryId, type PromptVersion, type Question,
 } from "@sonora/blueprint";
 import { canCopy, verifyStylePrompt } from "@sonora/verifier";
-import type { SessionView } from "@/lib/service";
+import type { ClientCommand, SessionView } from "@/lib/service";
+import { client, errorMessage } from "@/lib/client";
+import { projectHref } from "@/lib/routes";
 import { LockIcon, Section, Tag } from "./bits";
 import { SYMPTOM_OPTIONS } from "./symptoms";
 
@@ -51,10 +53,11 @@ export function Studio({ initial }: { initial: SessionView }) {
   const send = useCallback(async (cmd: Cmd, opts: { stay?: boolean } = {}) => {
     setBusy(true); setError(null);
     try {
-      const res = await fetch(`/api/sessions/${s.id}/commands`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(cmd) });
-      const data = await res.json();
-      if (!res.ok) { setError(data.error ?? "Rejected."); return null; }
-      const v = data as SessionView;
+      let v: SessionView;
+      // Rules are enforced by the engine (on the server, or in this browser on GitHub Pages);
+      // a RuleViolation surfaces here and nothing is applied.
+      try { v = await client.runCommand(s.id, cmd as unknown as ClientCommand); }
+      catch (e) { setError(errorMessage(e)); return null; }
       setView(v);
       setMessage(v.message ?? null);
       if (v.variations) setVariations(v.variations);
@@ -94,7 +97,7 @@ export function Studio({ initial }: { initial: SessionView }) {
         <div className="pt-4 text-xs text-steel">
           <div className="eyebrow mb-1">Session</div>
           <div className="mono">{s.startingMode === "reference_led" ? "REFERENCE-LED" : "BLANK CANVAS"}</div>
-          <Link href={`/projects/${view.project.id}`} className="mt-1 block truncate hover:text-bone">{view.project.name}</Link>
+          <Link href={projectHref(view.project.id)} className="mt-1 block truncate hover:text-bone">{view.project.name}</Link>
         </div>
       </nav>
 
@@ -390,7 +393,7 @@ function PromptDesk({ view, busy, send, onRefine, onVary }: P & { onRefine: () =
   async function copy() {
     if (!copyEnabled || !d) return;
     await navigator.clipboard?.writeText(d.C.text).catch(() => undefined);
-    await fetch(`/api/versions/${d.versionId}/copy`, { method: "POST" });
+    await client.recordCopy(d.versionId).catch(() => null);
     setCopied(true); setTimeout(() => setCopied(false), 1500);
   }
   return (
@@ -454,7 +457,7 @@ function RefinementDesk({ view, latest, busy, send }: P & { latest?: PromptVersi
       <textarea className="input mt-3 min-h-16" placeholder="Generation note (what you heard in SUNO)" value={note} onChange={(e) => setNote(e.target.value)} />
       <div className="mt-3 flex gap-2">
         <button className="btn btn-primary" data-testid="refine" disabled={busy || !symptoms.length || !parentId} onClick={async () => {
-          if (note.trim()) await fetch(`/api/versions/${parentId}/notes`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: note, symptoms }) });
+          if (note.trim()) await client.addGenerationNote(parentId, { text: note, symptoms }).catch(() => null);
           await send({ type: "PROMPT_REFINEMENT", parentVersionId: parentId, symptoms, note });
         }}>Diagnose and reopen</button>
       </div>

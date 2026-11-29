@@ -1,5 +1,5 @@
 import { handle } from "@/lib/http";
-import { createProject, listProjects } from "@/lib/service";
+import { createProject, listProjects } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
 export const GET = () => handle(() => listProjects());

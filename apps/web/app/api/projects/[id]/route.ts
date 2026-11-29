@@ -1,5 +1,5 @@
 import { handle } from "@/lib/http";
-import { projectDetail, updateProject } from "@/lib/service";
+import { projectDetail, updateProject } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
 type Ctx = { params: Promise<{ id: string }> };
