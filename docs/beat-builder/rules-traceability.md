@@ -158,4 +158,6 @@ Paths are abbreviated:
 | Copy disabled unless `withinLimit` | `canCopy` client and server | T-V copy gate | Done |
 | Projects, sessions, prompt versions (immutable once delivered), copy history, generation notes | `apps/web/lib/service.ts`, `store.ts` | T-WEB store test, E2E | Done (no search/filter yet) |
 | Event store: blueprint is a projection of events | `reducer.replay`; sessions persisted as event logs | T-BP “is a projection…”, T-SE “the stored event log replays to the same state” | Done (undo/redo UI not built) |
+| Same rules on the GitHub Pages build | Static build runs the same `createService` → `dispatch` → `applyEvent` and `verifyStylePrompt` in the browser; `RuleViolation` is thrown and nothing is saved | `apps/web/test/browser-store.test.ts`; E2E-UI with `SONORA_URL=…/SONORA/` | Done |
+| Hard refresh and shared links work on Pages | Query-string routes are real static files; `not-found.tsx` (404.html) redirects legacy `/studio/:id`, `/projects/:id` | E2E-UI refresh and legacy-link checks | Done |
 | 20 producer test sessions end to end (Phase 1 exit criterion) | — | — | Human |

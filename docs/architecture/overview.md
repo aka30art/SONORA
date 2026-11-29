@@ -3,7 +3,7 @@
 SONORA is a pnpm + Turborepo monorepo. All rule logic lives in framework-free TypeScript packages; the Next.js app is a thin shell over them.
 
 ```
-apps/web                    Next.js 16 (App Router) UI + route handlers (/api/*), JSON file store
+apps/web                    Next.js 16 UI; server runtime: /api/* + JSON file store; static runtime (GitHub Pages): in-browser service + localStorage
 packages/verifier           SUNO_PROMPT_CONFIG, verifyStylePrompt, name filter, settings guard, prompt-language QC
 packages/blueprint          15 categories, field/session types, events, applyEvent reducer (rule guard), versions & diffs
 packages/question-engine    curated catalogue, option validator, manual-option injection, planner, direct-instruction parser
@@ -26,3 +26,6 @@ packages/config             shared tsconfig
 - **Event-sourced.** The stored event log is the source of truth; state is `replay(events)`.
 - **Deterministic.** No LLM is needed. An optional LLM gateway (later phase) may only *propose* option sets, which still pass the same validator.
 - **No SUNO connection.** No calls to any third-party service.
+
+## Runtimes
+See [ADR 0002](./adr/0002-github-pages-static-build.md). `lib/service.ts` (`createService(repo)`) is shared: the API routes bind it to `JsonFileRepository` (`lib/server.ts`); the static build binds it to `BrowserRepository` in the browser (`lib/client.ts`). The UI only talks to `client` (`lib/client.ts`).
