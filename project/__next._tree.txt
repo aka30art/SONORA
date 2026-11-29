@@ -1,4 +1,4 @@
 :HL["/SONORA/_next/static/chunks/352y9v6byvkgi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"project","h":96,"c":"$Q2"}]]
-0:{"b":"-kXOYrHOIYf9kxN6tOxC0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fGb0fsvWQIUyYnmE0HNE_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
