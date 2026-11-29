@@ -48,9 +48,9 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
     ["Afro-fusion", "Teplé, taneční rytmy inspirované Afrikou, se spoustou ručních perkusí, propojené s hladkými R&B melodiemi. Slunečné, uvolněné a stvořené k pohybu."],
     ["Afro-Fusion", "Warme, tanzbare, afrikanisch inspirierte Rhythmen mit viel Handpercussion, verbunden mit weichen R&B-Melodien. Sonnig, entspannt und zum Bewegen gemacht."]),
   "g-amapiano": op(
-    ["Amapiano", "South African dance music with a deep, bouncy “log drum” bass (a deep, bouncy, slightly woody bass sound), shuffling percussion and jazzy piano chords. Laid-back, but full of groove."],
-    ["Amapiano", "Jihoafrická taneční hudba s hlubokou, pružnou basou „log drum“ (hluboký, pružný basový zvuk s dřevitým nádechem), šoupavými perkusemi a jazzovými klavírními akordy. Pohodová, ale s výrazným groovem."],
-    ["Amapiano", "Südafrikanische Tanzmusik mit tiefem, federndem „Log Drum“-Bass (ein tiefer, federnder Bassklang mit holziger Färbung), schlurfender Percussion und jazzigen Pianoakkorden. Entspannt, aber mit viel Groove."]),
+    ["Amapiano", "South African dance music with a deep, bouncy “log drum” bass (a slightly woody, pitched bass sound), shuffling percussion and jazzy piano chords. Laid-back, but full of groove."],
+    ["Amapiano", "Jihoafrická taneční hudba s hlubokou, pružnou basou „log drum“ (basový zvuk s dřevitým nádechem), šoupavými perkusemi a jazzovými klavírními akordy. Pohodová, ale s výrazným groovem."],
+    ["Amapiano", "Südafrikanische Tanzmusik mit tiefem, federndem „Log Drum“-Bass (ein Bassklang mit holziger Färbung), schlurfender Percussion und jazzigen Pianoakkorden. Entspannt, aber mit viel Groove."]),
   "g-deep-house": op(
     ["Deep house", "Club music with a steady kick drum on every beat, warm chords and a round, smooth bassline. Hypnotic and danceable without being aggressive."],
     ["Deep house", "Klubová hudba s pravidelným kopákem na každou dobu, teplými akordy a kulatou, hladkou basovou linkou. Hypnotická a taneční, ale ne agresivní."],

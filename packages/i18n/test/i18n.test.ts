@@ -5,7 +5,7 @@ import { SYMPTOMS, dispatch, newSession, type Command, type Env, type StudioSess
 import { blueprintView } from "@sonora/prompt-compiler";
 import {
   CATEGORY_COPY, LOCALES, OPTION_COPY, OPTION_USE, PLURALS, SECTION_COPY, SYMPTOM_COPY, UI,
-  KEEP_ENGLISH, detectLocale, fieldText, isTranslatable, localiseLabelList, optionSummary, plural, productionIdentity,
+  KEEP_ENGLISH, DE_KEEP_CAPITALISED, DE_LOWERCASE_FIRST, detectLocale, fieldText, isTranslatable, localiseLabelList, optionSummary, plural, productionIdentity,
   settingLabel, translateMessage, ui, type Tri,
 } from "../src";
 
@@ -262,5 +262,44 @@ describe("engine text is translated at display time, never in the engine", () =>
     expect(settingLabel(v.settings[0]!, "en")).toBe(v.settings[0]!.label);
     expect(JSON.stringify(v)).toBe(before); // nothing mutated
     expect(r.delivery!.C.countLabel).toMatch(/^Characters: \d+ \/ 1,000$/);
+  });
+});
+
+/* ---------- German list casing (display only) ---------- */
+type AnyField = Parameters<typeof fieldText>[0];
+const fld = (...ids: string[]): AnyField => ({
+  state: "locked",
+  value: { selections: ids.map((id) => ({ optionId: id, label: OPTION_COPY[id]!.label.en })) },
+} as unknown as AnyField);
+
+describe("German and Czech list casing", () => {
+  it("classifies the first word of every German label as keep-capitalised or lowercase-able", () => {
+    const unclassified = Object.values(OPTION_COPY)
+      .map((c) => c.label.de.split(" ")[0]!.replace(/,$/, ""))
+      .filter((w) => /^\p{Lu}/u.test(w) && !DE_KEEP_CAPITALISED.has(w) && !DE_LOWERCASE_FIRST.has(w));
+    expect([...new Set(unclassified)]).toEqual([]);
+    for (const w of DE_KEEP_CAPITALISED) expect(DE_LOWERCASE_FIRST.has(w), w).toBe(false);
+  });
+  it("lowercases German adjectives after the first item, keeps nouns, genres, notes and instruments", () => {
+    expect(fieldText(fld("a-nocturnal", "a-melancholic"), "de")).toBe("Nächtlich, melancholisch");
+    expect(fieldText(fld("g-dark-trap", "g-lofi"), "de")).toBe("Dunkler melodischer Trap, Lo-Fi Hip-Hop");
+    expect(fieldText(fld("g-dark-trap", "g-deep-house"), "de")).toBe("Dunkler melodischer Trap, Deep House");
+    expect(fieldText(fld("g-dark-trap", "g-uk-drill"), "de")).toBe("Dunkler melodischer Trap, UK / NY Drill");
+    expect(fieldText(fld("i-analogue-pads", "i-felt-piano", "i-fm-bells"), "de")).toBe("Analoge Pads, Felt Piano, FM-Glocken");
+    expect(fieldText(fld("h-modal-interchange", "h-aeolian"), "de")).toMatch(/^Modale .+, c-Moll/);
+    expect(fieldText(fld("d-punchy-kick-clap", "d-rolling-hats"), "de")).toBe("Knackiger Kick und gelayerter Clap, rollende 1/32-Hi-Hats");
+  });
+  it("lowercases German values after a colon in section A", () => {
+    const fields = { bass: fld("b-long-808"), atmosphere: fld("a-nocturnal", "a-melancholic"), melodicIdentity: fld("m-bell-motif"), harmony: fld("h-aeolian") } as unknown as Parameters<typeof productionIdentity>[0];
+    const a = productionIdentity(fields, { references: 0, instrumentalOnly: false }, "de")!.join(" ");
+    expect(a).toContain("Bass: lange verzerrte 808");
+    expect(a).toContain("Stimmung: nächtlich, melancholisch");
+    expect(a).toContain("Leitmelodie: verstimmtes Glockenmotiv");
+    expect(a).toContain("c-Moll");
+  });
+  it("keeps Czech behaviour unchanged", () => {
+    expect(fieldText(fld("a-nocturnal", "a-melancholic"), "cs")).toBe("Noční, melancholická");
+    expect(fieldText(fld("i-analogue-pads", "i-fm-bells"), "cs")).toBe("Analogové pady, FM zvonky");
+    expect(fieldText(fld("a-nocturnal", "a-melancholic"), "en")).toBe("Nocturnal, Melancholic");
   });
 });

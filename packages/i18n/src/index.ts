@@ -6,5 +6,5 @@ export { OPTION_USE } from "./uses";
 export { CATEGORY_COPY, SECTION_COPY, categoryTitle, categoryQuestion, sectionTitle } from "./categories";
 export { SYMPTOM_COPY } from "./symptoms";
 export { translateMessage, isTranslatable, KEEP_ENGLISH, localiseTitle, localiseTitles, localiseLabel, localiseLabelList, localiseSymptom } from "./messages";
-export { optionLabel, optionSummary, optionDemonstrates, fieldText, settingLabel, projectName, productionIdentity } from "./views";
+export { optionLabel, optionSummary, optionDemonstrates, fieldText, settingLabel, projectName, productionIdentity, DE_KEEP_CAPITALISED, DE_LOWERCASE_FIRST } from "./views";
 export { detectLocale, HTML_LANG, LOCALE_NAMES, STORAGE_KEY } from "./locale";
