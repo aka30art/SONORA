@@ -7,6 +7,7 @@
  *   SONORA_URL=https://aka30art.github.io/SONORA/ pnpm e2e:ui   # live GitHub Pages
  * Uses playwright-core with a locally installed Chrome/Chromium (CHROME_PATH, default /usr/bin/google-chrome).
  * Screenshots are written to tests/e2e/output/.
+ * The last part switches the UI to Czech and German and checks that the SUNO prompt stays English.
  */
 import { mkdirSync } from "node:fs";
 import { chromium } from "playwright-core";
@@ -46,6 +47,9 @@ await page.waitForURL(/\/studio\/?\?id=/);
 await page.getByTestId("options").waitFor();
 ok(`legacy /studio/${sid} link redirected and loaded`);
 await page.screenshot({ path: `${out}02-question-1.png`, fullPage: true });
+const enSummary = (await page.getByTestId("option-g-dark-trap").getByTestId("option-summary").textContent()) ?? "";
+const enWords = enSummary.trim().split(/\s+/).length;
+enWords >= 25 && enWords <= 45 ? ok(`EN card explanation is ${enWords} words`) : fail(`EN card explanation has ${enWords} words`);
 
 const PICK = { genre: ["g-dark-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"], drums: ["d-punchy-kick-clap", "d-rolling-hats", "d-rimshot-shaker"], melodicIdentity: ["m-bell-motif"], bass: ["b-long-808", "b-saturated-sub"], atmosphere: ["a-nocturnal", "a-melancholic"], arrangement: ["ar-atmos-intro", "ar-drums-hook", "ar-mid-breakdown"], soundDesign: ["s-vinyl", "s-risers", "s-tape-stop"], harmony: ["h-aeolian"], productionAesthetic: ["p-warm-tape"], melodicArrangement: ["ma-counter-piano"], mixing: ["x-clean-transients", "x-wide-top"], energy: ["e-peak-release"], finalDirection: ["f-instrumental-only"] };
 const ORDER = Object.keys(PICK);
@@ -133,6 +137,62 @@ await page.goto(at(`projects/${projectUrl.searchParams.get("id")}`));
 await page.waitForURL(/\/project\/?\?id=/);
 await page.getByText("New session in this project").waitFor();
 ok(`project page loads, survives refresh, and legacy /projects/:id redirects`);
+
+// Language switch: EN / CS / DE. The interface changes; the SUNO prompt and its count label do not.
+const LANGS = {
+  cs: { html: "cs", nav: "Nový beat", confirm: "Potvrdit a zamknout", commands: "Příkazy", qc: "KONTROLA KVALITY", copy: "Kopírovat prompt" },
+  de: { html: "de", nav: "Neuer Beat", confirm: "Bestätigen und sperren", commands: "Befehle", qc: "QUALITÄTSKONTROLLE", copy: "Prompt kopieren" },
+};
+const ENGLISH_CHROME = ["Confirm and lock", "Skip question", "Blueprint review", "Single choice", "Recommended", "Commands", "Prompt Desk", "Copy prompt", "Production Identity", "Producer's Final Notes", "recommended.", "Previously locked"];
+const leftovers = async () => { const body = (await page.locator("main").innerText()).replace(/Characters: [\d,]+ \/ 1,000/g, ""); return ENGLISH_CHROME.filter((w) => body.includes(w)); };
+await page.goto(BASE);
+await page.screenshot({ path: `${out}lang-en-start.png`, fullPage: true });
+for (const [l, x] of Object.entries(LANGS)) {
+  await page.goto(BASE);
+  await page.getByTestId(`lang-${l}`).click();
+  await page.waitForFunction((h) => document.documentElement.lang === h, x.html);
+  (await page.getByTestId("nav-new-beat").textContent()) === x.nav ? ok(`${l}: header switched, <html lang="${x.html}">`) : fail(`${l}: header not translated`);
+  await page.reload();
+  await page.waitForFunction((h) => document.documentElement.lang === h, x.html).then(() => ok(`${l}: choice survives a reload`), () => fail(`${l}: choice lost on reload`));
+  await page.getByTestId("start-blank").click();
+  await page.waitForURL(/\/studio\/?\?id=/);
+  await page.getByTestId("options").waitFor();
+  const rail = (await page.getByRole("navigation").filter({ has: page.getByTestId("cmd-reset") }).innerText());
+  const qcLabel = await page.getByTestId("cmd-quality-control").textContent();
+  rail.toLowerCase().includes(x.commands.toLowerCase()) && qcLabel === x.qc ? ok(`${l}: command rail translated (test ids unchanged)`) : fail(`${l}: command rail not translated`);
+  const summary = (await page.getByTestId("option-g-dark-trap").getByTestId("option-summary").textContent()) ?? "";
+  summary && summary !== enSummary && summary.split(/\s+/).length >= 20 ? ok(`${l}: plain-language card copy (${summary.split(/\s+/).length} words): “${summary.slice(0, 70)}…”`) : fail(`${l}: card copy missing or English`);
+  const confirmText = await page.getByTestId("confirm").textContent();
+  confirmText === x.confirm ? ok(`${l}: “${confirmText}” button`) : fail(`${l}: confirm button reads “${confirmText}”`);
+  await page.screenshot({ path: `${out}lang-${l}-q1.png`, fullPage: true });
+  await page.getByTestId("option-g-dark-trap").click();
+  await page.waitForTimeout(200);
+  await page.getByTestId("confirm").click();
+  await page.locator('[data-testid="bp-genre"][data-status="confirmed"]').waitFor().then(() => ok(`${l}: Confirm still locks the field`), () => fail(`${l}: Confirm did not lock`));
+  const left1 = await leftovers();
+  left1.length ? fail(`${l}: English left on the question screen: ${left1.join(", ")}`) : ok(`${l}: no English UI leftovers on the question screen`);
+  // The delivered Blank Canvas session from above, shown in this language.
+  await page.goto(studioUrl);
+  await page.getByTestId("delivery").waitFor();
+  const lText = await page.getByTestId("prompt-text").textContent();
+  const lLabel = await page.getByTestId("char-count").textContent();
+  lText === text ? ok(`${l}: SUNO prompt unchanged and English`) : fail(`${l}: prompt text changed`);
+  lLabel === label && lLabel === `Characters: ${n} / 1,000` ? ok(`${l}: count label still “${lLabel}”`) : fail(`${l}: count label is “${lLabel}”`);
+  (await page.getByTestId("copy").textContent()) === x.copy ? ok(`${l}: delivery chrome translated`) : fail(`${l}: copy button not translated`);
+  const left2 = await leftovers();
+  left2.length ? fail(`${l}: English left on the delivery screen: ${left2.join(", ")}`) : ok(`${l}: no English UI leftovers on the delivery screen`);
+  await page.screenshot({ path: `${out}lang-${l}-delivery.png`, fullPage: true });
+}
+await page.goto(studioUrl);
+await page.getByTestId("lang-en").click();
+await page.waitForFunction(() => document.documentElement.lang === "en-GB");
+await page.getByTestId("delivery").waitFor();
+(await page.getByTestId("prompt-text").textContent()) === text ? ok("back to English: same prompt") : fail("prompt changed after switching back");
+await page.screenshot({ path: `${out}lang-en-delivery.png`, fullPage: true });
+await page.goto(BASE);
+await page.getByTestId("start-blank").click();
+await page.getByTestId("options").waitFor();
+await page.screenshot({ path: `${out}lang-en-q1.png`, fullPage: true });
 
 await browser.close();
 console.log(process.exitCode ? "UI e2e failed." : "UI e2e passed. Screenshots in tests/e2e/output/.");
