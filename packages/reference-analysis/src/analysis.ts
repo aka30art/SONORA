@@ -2,6 +2,7 @@ import { CATEGORIES, CATEGORY_IDS, type CategoryId, type FieldValue, type Proven
 import type { NameEntry } from "@sonora/verifier";
 import { CATALOGUE, familiesFromText, findCatalogueOption } from "@sonora/question-engine";
 import { ARTISTS, SONGS, type ArtistEntry, type SongEntry, type TraitSet } from "./traits";
+import { inferTraits } from "./fallback";
 
 function esc(s: string) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 function fold(s: string) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
@@ -93,21 +94,28 @@ export function resolveStartingMode(input: string): StartingMode {
 
 // Generic trait mapper for names not in the curated catalogue.
 const TITLE_HINTS: [RegExp, CategoryId, string, string][] = [
-  [/night|midnight|dark|moon|3am|late/i, "atmosphere", "a-nocturnal", "night imagery in the title"],
-  [/rain|storm|ocean|sea|wave/i, "soundDesign", "s-field-rain", "weather imagery in the title"],
-  [/sad|cry|tears|alone|lonely|blue|gone|lost/i, "atmosphere", "a-melancholic", "melancholic title"],
-  [/summer|sun|gold|shine|happy|party/i, "atmosphere", "a-euphoric", "bright title"],
-  [/love|slow|touch|body|kiss/i, "atmosphere", "a-sensual", "intimate title"],
-  [/dream|float|cloud|sky|heaven/i, "atmosphere", "a-dreamy", "dreamlike title"],
-  [/war|blood|demon|devil|villain|kill/i, "atmosphere", "a-menacing", "confrontational title"],
+  [/\b(?:night|midnight|dark|moon|3am|late)/i, "atmosphere", "a-nocturnal", "night imagery in the title"],
+  [/\b(?:rain|storm|ocean|sea|wave)/i, "soundDesign", "s-field-rain", "weather imagery in the title"],
+  [/\b(?:sad|cry|tears|alone|lonely|blue|gone|lost)/i, "atmosphere", "a-melancholic", "melancholic title"],
+  [/\b(?:summer|sun|gold|shine|happy|party)/i, "atmosphere", "a-euphoric", "bright title"],
+  [/\b(?:love|slow|touch|body|kiss)/i, "atmosphere", "a-sensual", "intimate title"],
+  [/\b(?:dream|float|cloud|sky|heaven)/i, "atmosphere", "a-dreamy", "dreamlike title"],
+  [/\b(?:war|blood|demon|devil|villain|kill)/i, "atmosphere", "a-menacing", "confrontational title"],
 ];
 
+/**
+ * Traits for a name that is not in the curated library: style words in the text
+ * mapped onto catalogue options (fallback.ts), then genre-family keywords and
+ * title-mood hints. Recommendations only; may be empty for a bare name.
+ * (An optional keyless style-tag lookup, e.g. Discogs/MusicBrainz, is deferred: no network here.)
+ */
 function genericTraits(text: string): TraitSet {
-  const options: TraitSet["options"] = {};
-  const notes: TraitSet["notes"] = {};
-  for (const fam of familiesFromText(text)) {
-    const g = CATALOGUE.genre.find((x) => x.defines?.[0] === fam) ?? CATALOGUE.genre.find((x) => x.defines?.includes(fam));
-    if (g && !(options.genre ?? []).includes(g.id)) { (options.genre ??= []).push(g.id); notes.genre = "genre word in the reference text — confirm"; }
+  const { options, notes } = inferTraits(text);
+  if (!options.genre?.length) {
+    for (const fam of familiesFromText(text)) {
+      const g = CATALOGUE.genre.find((x) => x.defines?.[0] === fam) ?? CATALOGUE.genre.find((x) => x.defines?.includes(fam));
+      if (g && !(options.genre ?? []).includes(g.id) && (options.genre ?? []).length < 2) { (options.genre ??= []).push(g.id); notes.genre = "genre word in the reference text — confirm"; }
+    }
   }
   for (const [re, cat, opt, why] of TITLE_HINTS) {
     if (re.test(text) && !(options[cat] ?? []).includes(opt)) { (options[cat] ??= []).push(opt); notes[cat] = `${why} — inferred, confirm or replace`; }
@@ -153,7 +161,7 @@ export function analyseReferences(input: string, idFactory: () => string = refId
     const id = idFactory();
     if (p.song && p.artist) {
       const traits = mergeTraits(p.song.traits, p.artist.traits);
-      return { ref: { id, raw: p.raw, artist: p.artist.name, song: p.song.title, known: true, level: "song", traits: toNotes(traits), names: [...artistNames(p.artist), ...songNames(p.song)], ...(p.artist.ambiguous ? { ambiguousNames: [p.artist.name] } : {}) }, traits };
+      return { ref: { id, raw: p.raw, artist: p.artist.name, song: p.song.title, known: true, level: "song", traits: toNotes(traits), names: [...artistNames(p.artist), ...songNames(p.song)], ...songAmbiguous(p.artist, p.song) }, traits };
     }
     if (p.artist) {
       const generic = p.unknownSong ? genericTraits(p.unknownSong) : { options: {}, notes: {} };
@@ -196,6 +204,12 @@ export function analyseReferences(input: string, idFactory: () => string = refId
   return { references: refs.map((r) => r.ref), direction, summary, concept: parsed.concept, unknownCount: refs.filter((r) => !r.ref.known).length };
 }
 
+/** Case-sensitive session names: an ambiguous artist name, and song titles that are ordinary phrases (not always-on). */
+function songAmbiguous(artist: ArtistEntry, song: SongEntry): { ambiguousNames?: string[] } {
+  const names = [...(artist.ambiguous ? [artist.name] : []), ...(song.alwaysOn ? [] : songNames(song))];
+  return names.length ? { ambiguousNames: names } : {};
+}
+
 function label(r: ReferenceInput): string {
   return [r.artist, r.song].filter(Boolean).join(" — ") || r.raw;
 }
@@ -204,11 +218,40 @@ function toNotes(t: TraitSet): { category: CategoryId; note: string }[] {
   return CATEGORY_IDS.filter((c) => t.options[c]?.length).map((c) => ({ category: c, note: t.notes[c] ?? (t.options[c] ?? []).map((id) => findCatalogueOption(id)?.option.label).join(", ") }));
 }
 
-/** Every name that must never reach the compiled prompt. */
-export function forbiddenNames(sessionRefs: readonly ReferenceInput[] = []): NameEntry[] {
+/** Names shorter than this (ignoring spaces) are never always-on. */
+const SHORT_NAME = 4;
+
+/**
+ * Library names filtered from EVERY prompt, even when they are not a reference in
+ * the session. Only names that cannot collide with catalogue or ordinary language:
+ * - artist primary names, unless the artist is `ambiguous` or the name is listed in `sessionOnly`;
+ * - song titles marked `alwaysOn`.
+ * Aliases, ordinary song titles and short names (< 4 letters) are session-only.
+ * The reference-analysis tests check every always-on name against the whole catalogue.
+ */
+export function alwaysOnNames(): NameEntry[] {
   const out: NameEntry[] = [];
-  for (const a of ARTISTS) for (const n of artistNames(a)) out.push({ name: n, caseSensitive: !!a.ambiguous });
-  for (const s of SONGS) for (const n of songNames(s)) out.push({ name: n, caseSensitive: !s.distinctive });
+  const ok = (n: string) => n.replace(/\s/g, "").length >= SHORT_NAME;
+  for (const a of ARTISTS) {
+    if (a.ambiguous || a.sessionOnly?.includes(a.name) || !ok(a.name)) continue;
+    out.push({ name: a.name, caseSensitive: false });
+  }
+  for (const s of SONGS) if (s.alwaysOn && ok(s.title)) out.push({ name: s.title, caseSensitive: false });
+  return out;
+}
+
+/** Library names that are filtered only when that artist or song is a reference in the session. */
+export function sessionOnlyNames(): string[] {
+  const always = new Set(alwaysOnNames().map((n) => n.name));
+  return [...ARTISTS.flatMap(artistNames), ...SONGS.flatMap(songNames)].filter((n) => !always.has(n));
+}
+
+/**
+ * Every name that must never reach the compiled prompt: the always-on library names
+ * plus every name of every reference in this session (known or unknown, aliases included).
+ */
+export function forbiddenNames(sessionRefs: readonly ReferenceInput[] = []): NameEntry[] {
+  const out: NameEntry[] = [...alwaysOnNames()];
   for (const r of sessionRefs) {
     for (const n of r.names) out.push({ name: n, caseSensitive: !!r.ambiguousNames?.includes(n) });
   }
