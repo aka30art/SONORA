@@ -18,7 +18,7 @@ export function ConfirmButton({ label, question, confirmLabel, onConfirm, testId
       <div className="flex flex-wrap gap-2">
         <button type="button" className="btn border-error py-1 text-xs text-error" disabled={busy}
           onClick={async () => { setBusy(true); try { await onConfirm(); } finally { setBusy(false); setAsking(false); } }} data-testid={`${testId}-yes`}>{confirmLabel}</button>
-        <button type="button" className="btn btn-ghost py-1 text-xs" disabled={busy} onClick={() => setAsking(false)} data-testid={`${testId}-no`}>{t("admin.cancel")}</button>
+        <button type="button" className="btn btn-ghost py-1 text-xs" disabled={busy} onClick={() => setAsking(false)} data-testid={`${testId}-no`}>{t("common.cancel")}</button>
       </div>
     </div>
   );

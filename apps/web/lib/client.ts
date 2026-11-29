@@ -1,7 +1,6 @@
 "use client";
 import type { Project, PromptVersion } from "@sonora/blueprint";
 import { BrowserRepository } from "./browser-store";
-import { createAuth, type Auth } from "./auth";
 import { createService, type ClientCommand, type SessionView, type StudioService } from "./service";
 
 /**
@@ -61,18 +60,11 @@ export const httpClient: SonoraClient = {
 
 let local: StudioService | null = null;
 let localRepo: BrowserRepository | null = null;
-let localAuth: Auth | null = null;
-function repo(): BrowserRepository {
-  if (!localRepo) localRepo = new BrowserRepository(window.localStorage);
-  return localRepo;
-}
-/** Browser accounts (static build only). Projects are scoped to the account signed in on this browser. */
-export function browserAuth(): Auth {
-  if (!localAuth) localAuth = createAuth({ repo: repo(), storage: window.localStorage });
-  return localAuth;
-}
 function localService(): StudioService {
-  if (!local) local = createService(repo, { owner: () => browserAuth().signedInId() });
+  if (!local) {
+    localRepo = new BrowserRepository(window.localStorage);
+    local = createService(() => localRepo!);
+  }
   return local;
 }
 

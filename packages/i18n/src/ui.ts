@@ -15,9 +15,9 @@ export const UI = {
     "SONORA slouží pouze k sestavování promptů. Nepřipojuje se k SUNO, negeneruje zvuk a neautomatizuje žádnou službu. SUNO je samostatné předplatné, které máte u společnosti Suno.",
     "SONORA ist ausschließlich ein Prompt-Builder. Es verbindet sich nicht mit SUNO, erzeugt kein Audio und automatisiert keinen Dienst. SUNO ist ein separates Abonnement, das Sie bei Suno abschließen."),
   "footer.storage": t(
-    "Your projects and accounts are saved in this browser on this device only. Nothing is sent to a server, and the public link is not locked by one.",
-    "Vaše projekty a účty se ukládají pouze v tomto prohlížeči na tomto zařízení. Nic se neodesílá na server a veřejný odkaz není serverem chráněn.",
-    "Ihre Projekte und Konten werden nur in diesem Browser auf diesem Gerät gespeichert. Es wird nichts an einen Server gesendet, und der öffentliche Link ist nicht serverseitig gesperrt."),
+    "Your projects are saved in this browser on this device only — no account, nothing sent to a server.",
+    "Vaše projekty se ukládají pouze v tomto prohlížeči na tomto zařízení – bez účtu, nic se neodesílá na server.",
+    "Ihre Projekte werden nur in diesem Browser auf diesem Gerät gespeichert – ohne Konto, nichts wird an einen Server gesendet."),
   "footer.promptEnglish": t(
     "The interface is available in English, Czech and German; the SUNO prompt itself is always written in English.",
     "Rozhraní je k dispozici v angličtině, češtině a němčině; samotný prompt pro SUNO je vždy v angličtině.",
@@ -311,92 +311,6 @@ export const UI = {
     "Verfeinert die aktuelle Sitzung – gesperrte Entscheidungen bleiben, wie sie sind; neue Merkmale kommen als Empfehlungen."),
   "rm.placeholder": t("Artist — Song, or an artist name", "Interpret — Skladba, nebo jméno interpreta", "Künstler — Song oder ein Künstlername"),
   "rm.analyse": t("Analyse", "Analyzovat", "Analysieren"),
-  // accounts: one-time admin setup, sign-in (static build; accounts live in this browser)
-  "auth.loading": t("Loading…", "Načítání…", "Wird geladen…"),
-  "auth.working": t("Checking…", "Ověřování…", "Wird geprüft…"),
-  "auth.username": t("Username", "Uživatelské jméno", "Benutzername"),
-  "auth.password": t("Password", "Heslo", "Passwort"),
-  "auth.confirm": t("Confirm password", "Potvrzení hesla", "Passwort bestätigen"),
-  "auth.rules": t(
-    "Username: 3–32 letters, digits, dots, hyphens or underscores. Password: at least 8 characters.",
-    "Uživatelské jméno: 3–32 znaků (písmena, číslice, tečky, pomlčky nebo podtržítka). Heslo: alespoň 8 znaků.",
-    "Benutzername: 3–32 Zeichen (Buchstaben, Ziffern, Punkte, Binde- oder Unterstriche). Passwort: mindestens 8 Zeichen."),
-  "auth.setup.eyebrow": t("First-time setup", "První nastavení", "Ersteinrichtung"),
-  "auth.setup.title": t("Create the admin account", "Vytvořte účet správce", "Legen Sie das Admin-Konto an"),
-  "auth.setup.explain": t(
-    "There are no accounts in this browser yet. The first account is the admin: it can add, edit and remove users. This setup runs only once.",
-    "V tomto prohlížeči zatím není žádný účet. První účet patří správci: může přidávat, upravovat a odebírat uživatele. Toto nastavení proběhne jen jednou.",
-    "In diesem Browser gibt es noch kein Konto. Das erste Konto ist das Admin-Konto: Damit können Sie Benutzer hinzufügen, bearbeiten und entfernen. Diese Einrichtung erfolgt nur einmal."),
-  "auth.setup.existing": t(
-    "Projects already saved in this browser will belong to the admin.",
-    "Projekty, které už jsou v tomto prohlížeči uložené, připadnou správci.",
-    "Bereits in diesem Browser gespeicherte Projekte werden dem Admin-Konto zugeordnet."),
-  "auth.setup.submit": t("Create admin account", "Vytvořit účet správce", "Admin-Konto anlegen"),
-  "auth.login.eyebrow": t("Sign in", "Přihlášení", "Anmeldung"),
-  "auth.login.title": t("Sign in to SONORA", "Přihlášení do aplikace SONORA", "Bei SONORA anmelden"),
-  "auth.login.explain": t(
-    "Only accounts created by the admin can use the studio.",
-    "Studio mohou používat jen účty, které vytvořil správce.",
-    "Das Studio können nur Konten nutzen, die der Admin angelegt hat."),
-  "auth.login.submit": t("Sign in", "Přihlásit se", "Anmelden"),
-  "auth.logout": t("Sign out", "Odhlásit se", "Abmelden"),
-  "auth.signedInAs": t("Signed in as {name}", "Přihlášený účet: {name}", "Angemeldet als {name}"),
-  "auth.note": t(
-    "Accounts live in this browser only. The public link is not locked by a server: anyone can open it in another browser and set up their own accounts there.",
-    "Účty existují pouze v tomto prohlížeči. Veřejný odkaz není uzamčen na serveru: kdokoli ho může otevřít v jiném prohlížeči a založit si tam vlastní účty.",
-    "Konten gibt es nur in diesem Browser. Der öffentliche Link ist nicht serverseitig gesperrt: Jeder kann ihn in einem anderen Browser öffnen und dort eigene Konten anlegen."),
-  "auth.err.setup-done": t("An admin account already exists. Please sign in.", "Účet správce už existuje. Přihlaste se prosím.", "Es gibt bereits ein Admin-Konto. Bitte melden Sie sich an."),
-  "auth.err.username-invalid": t(
-    "The username must be 3–32 characters: letters, digits, dots, hyphens or underscores.",
-    "Uživatelské jméno musí mít 3–32 znaků: písmena, číslice, tečky, pomlčky nebo podtržítka.",
-    "Der Benutzername muss 3–32 Zeichen lang sein: Buchstaben, Ziffern, Punkte, Binde- oder Unterstriche."),
-  "auth.err.username-taken": t("That username is already taken.", "Toto uživatelské jméno už je obsazené.", "Dieser Benutzername ist bereits vergeben."),
-  "auth.err.password-short": t("The password needs at least 8 characters.", "Heslo musí mít alespoň 8 znaků.", "Das Passwort muss mindestens 8 Zeichen lang sein."),
-  "auth.err.password-mismatch": t("The passwords do not match.", "Hesla se neshodují.", "Die Passwörter stimmen nicht überein."),
-  "auth.err.bad-credentials": t("Wrong username or password.", "Nesprávné uživatelské jméno nebo heslo.", "Benutzername oder Passwort ist falsch."),
-  "auth.err.not-signed-in": t("Please sign in first.", "Nejprve se prosím přihlaste.", "Bitte melden Sie sich zuerst an."),
-  "auth.err.not-admin": t("Only the admin can do this.", "Tuto akci může provést jen správce.", "Das kann nur der Admin."),
-  "auth.err.not-found": t("That account no longer exists.", "Tento účet už neexistuje.", "Dieses Konto existiert nicht mehr."),
-  "auth.err.last-admin": t("The last admin account cannot be removed.", "Poslední účet správce nelze odebrat.", "Das letzte Admin-Konto kann nicht entfernt werden."),
-
-  // administration (admin only)
-  "nav.admin": t("Administration", "Správa", "Verwaltung"),
-  "admin.eyebrow": t("Administration", "Správa", "Verwaltung"),
-  "admin.title": t("Users", "Uživatelé", "Benutzer"),
-  "admin.explain": t(
-    "Add, edit or remove the people who can use SONORA in this browser. New accounts are regular users.",
-    "Přidávejte, upravujte nebo odebírejte lidi, kteří mohou SONORA v tomto prohlížeči používat. Nové účty jsou běžní uživatelé.",
-    "Hier legen Sie fest, wer SONORA in diesem Browser nutzen darf: Benutzer hinzufügen, bearbeiten oder entfernen. Neue Konten sind normale Benutzerkonten."),
-  "admin.add.title": t("Add a user", "Přidat uživatele", "Benutzer hinzufügen"),
-  "admin.add.submit": t("Add user", "Přidat", "Hinzufügen"),
-  "admin.role.admin": t("Admin", "Správce", "Administrator"),
-  "admin.role.user": t("User", "Uživatel", "Benutzer"),
-  "admin.you": t("you", "vy", "Sie"),
-  "admin.created": t("created {date}", "založeno {date}", "angelegt am {date}"),
-  "admin.edit": t("Edit", "Upravit", "Bearbeiten"),
-  "admin.newPassword": t("New password (leave blank to keep the current one)", "Nové heslo (nechte prázdné, pokud ho nechcete měnit)", "Neues Passwort (leer lassen, um das bisherige zu behalten)"),
-  "admin.save": t("Save changes", "Uložit změny", "Änderungen speichern"),
-  "admin.cancel": t("Cancel", "Zrušit", "Abbrechen"),
-  "admin.remove": t("Remove", "Odebrat", "Entfernen"),
-  "admin.removeConfirm": t(
-    "Remove {name}? This also deletes all of their projects, sessions and prompt versions in this browser. This cannot be undone.",
-    "Odebrat uživatele {name}? Tím se v tomto prohlížeči smažou i všechny jeho projekty, relace a verze promptů. Tuto akci nelze vrátit.",
-    "{name} entfernen? Dabei werden auch alle Projekte, Sitzungen und Prompt-Versionen dieses Kontos in diesem Browser gelöscht. Das lässt sich nicht rückgängig machen."),
-  "admin.removeYes": t("Remove user and projects", "Odebrat uživatele i projekty", "Benutzer und Projekte entfernen"),
-  "admin.lastAdmin": t("The only admin cannot be removed.", "Jediného správce nelze odebrat.", "Das einzige Admin-Konto kann nicht entfernt werden."),
-  "admin.added": t("Added {name}.", "Uživatel {name} byl přidán.", "{name} wurde hinzugefügt."),
-  "admin.saved": t("Changes to {name} saved.", "Změny účtu {name} byly uloženy.", "Änderungen an {name} gespeichert."),
-  "admin.removed": t("Removed {name} and their projects.", "Uživatel {name} byl odebrán i se svými projekty.", "{name} wurde samt Projekten entfernt."),
-  "admin.denied.title": t("Administration is for the admin only", "Správa je jen pro správce", "Die Verwaltung ist nur für den Admin"),
-  "admin.denied.body": t(
-    "Your account can use the studio, but cannot manage users.",
-    "Váš účet může používat studio, ale nemůže spravovat uživatele.",
-    "Mit Ihrem Konto können Sie das Studio nutzen, aber keine Benutzer verwalten."),
-  "admin.serverOnly": t(
-    "Accounts exist only in the GitHub Pages version, where everything is saved in the browser. This local server version has no accounts.",
-    "Účty existují jen ve verzi na GitHub Pages, kde se vše ukládá v prohlížeči. Tato lokální serverová verze účty nemá.",
-    "Konten gibt es nur in der Version auf GitHub Pages, in der alles im Browser gespeichert wird. Diese lokale Serverversion hat keine Konten."),
-
   // deleting projects
   "projects.delete": t("Delete", "Smazat", "Löschen"),
   "projects.deleteConfirm": t(
@@ -404,6 +318,7 @@ export const UI = {
     "Smazat „{name}“? Smažou se i jeho relace a verze promptů. Tuto akci nelze vrátit.",
     "„{name}“ löschen? Die zugehörigen Sitzungen und Prompt-Versionen werden ebenfalls gelöscht. Das lässt sich nicht rückgängig machen."),
   "projects.deleteYes": t("Delete project", "Smazat projekt", "Projekt löschen"),
+  "common.cancel": t("Cancel", "Zrušit", "Abbrechen"),
   "projects.deleted": t("Project deleted.", "Projekt byl smazán.", "Das Projekt wurde gelöscht."),
 } as const satisfies Record<string, Tri>;
 
