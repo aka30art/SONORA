@@ -23,7 +23,7 @@ export const MANUAL_OPTION_LABEL = "Other — manual input";
 
 export interface Question {
   id: string;
-  number: number; // 1..15 within the session
+  number: number; // 1..MAX_QUESTIONS (20) within the session
   category: CategoryId;
   categoryNumber: string;
   categoryTitle: string;

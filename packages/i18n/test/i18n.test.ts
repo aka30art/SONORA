@@ -119,7 +119,7 @@ describe("UI dictionary", () => {
     }
   });
   it("interpolates and pluralises (Czech has three forms)", () => {
-    expect(ui("q.number", "de", { n: 3 })).toBe("Frage 3 von max. 15");
+    expect(ui("q.number", "de", { n: 3 })).toBe("Frage 3 von max. 20");
     expect(plural("projects.versionCount", 1, "cs")).toBe("1 verze");
     expect(plural("projects.versionCount", 3, "cs")).toBe("3 verze");
     expect(plural("projects.versionCount", 5, "cs")).toBe("5 verzí");

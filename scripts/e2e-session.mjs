@@ -56,7 +56,8 @@ async function walk(view, pick) {
     view = await cmd(view.session.id, { type: "CONFIRM" });
     check(view.session.fields[q.category].state === "locked", `Q${q.number}: locked after Confirm`);
   }
-  check(view.session.questionsAsked <= 15, `questions asked: ${view.session.questionsAsked} (≤ 15)`);
+  check(view.session.questionsAsked <= 20, `questions asked: ${view.session.questionsAsked} (≤ 20)`);
+  view.__seen = seen;
   return view;
 }
 
@@ -109,6 +110,9 @@ check(mains.length === 30 && mains.every((o) => o.id.startsWith("mg-")), `Q1 lis
   blank = r2;
 }
 blank = await walk(blank, TRAP);
+check(blank.plan.max === 20, `question cap is ${blank.plan.max}`);
+check(blank.session.questionsAsked === 16 && blank.__seen.size === 16, `full walk asked ${blank.session.questionsAsked} questions, all 16 categories (beyond question 15)`);
+check(blank.session.questionLog.at(-1)?.category === "finalDirection", "Final Direction was the last question");
 blank = await cmd(blank.session.id, { type: "SUNO_PROMPT" });
 const n1 = checkDelivery(blank, "Blank");
 check(n1 >= 850 && n1 <= 950, `Blank: ${n1} characters is inside the 850–950 band`);

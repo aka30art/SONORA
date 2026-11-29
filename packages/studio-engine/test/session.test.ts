@@ -50,7 +50,7 @@ describe("one question at a time", () => {
 });
 
 describe("Blank Canvas session", () => {
-  it("assumes nothing, opens with genre and stays within 15 questions", () => {
+  it("assumes nothing, opens with genre and stays within 20 questions", () => {
     const env = testEnv();
     const first = start("", env).session;
     expect(first.state.startingMode).toBe("blank_canvas");
@@ -59,6 +59,16 @@ describe("Blank Canvas session", () => {
     const { s } = walk(first, env, (c) => TRAP[c] ?? 1);
     expect(s.state.questionsAsked).toBeLessThanOrEqual(MAX_QUESTIONS);
     expect(s.state.phase).toBe("review");
+  });
+
+  it("cap of 20: a full trap walk asks all 16 categories, beyond question 15, Final Direction last", () => {
+    const env = testEnv();
+    expect(MAX_QUESTIONS).toBe(20);
+    const { s, seen } = walk(start("", env).session, env, (c) => TRAP[c] ?? 1);
+    expect(seen.slice(0, 2)).toEqual(["genre", "subgenre"]);
+    expect(new Set(seen)).toEqual(new Set(CATEGORY_IDS));
+    expect(s.state.questionsAsked).toBe(16);
+    expect(seen.at(-1)).toBe("finalDirection");
   });
 
   it("delivers A–E with a verified prompt in the 850–950 band", () => {
@@ -90,7 +100,7 @@ describe("Blank Canvas session", () => {
 });
 
 describe("rules hold across every genre family", () => {
-  it("≥ 12 options, Other last, ≤ 15 questions, never re-asking, for every Q1 genre", () => {
+  it("≥ 12 options, Other last, ≤ 20 questions, never re-asking, for every Q1 genre", () => {
     for (const g of CATALOGUE.genre) {
       const env = testEnv();
       const { s } = walk(start("", env).session, env, (c) => (c === "genre" ? [g.id] : 3));
@@ -215,7 +225,7 @@ describe("Prompt Refinement", () => {
       if (sym.affects.includes(c)) expect(s.state.fields[c].state).not.toBe("locked");
       else expect(s.state.fields[c].state, c).toBe("locked");
     }
-    // Cap reached (15 asked): fixes come back as recommendations to accept.
+    // Cap reached (20 asked): fixes come back as recommendations to accept.
     expect(s.state.questionsAsked).toBeLessThanOrEqual(MAX_QUESTIONS);
     s = dispatch(s, { type: "ACCEPT_RECOMMENDATIONS", categories: sym.affects }, env).session;
     const second = dispatch(s, { type: "SUNO_PROMPT", versionNumber: 2 }, env);

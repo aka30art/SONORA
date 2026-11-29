@@ -100,7 +100,7 @@ describe("planner", () => {
     expect(bass.skippedBecause).toMatch(/materially/);
   });
   it("stops at the cap", () => {
-    const s = { ...initialState(), questionsAsked: 15 };
+    const s = { ...initialState(), questionsAsked: 20 };
     expect(planNext(s)).toMatchObject({ category: null, stop: "cap" });
   });
 });

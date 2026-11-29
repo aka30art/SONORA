@@ -1,4 +1,4 @@
-import { RuleViolation, replay, type CategoryId, type Project, type PromptVersion, type SessionState } from "@sonora/blueprint";
+import { MAX_QUESTIONS, RuleViolation, replay, type CategoryId, type Project, type PromptVersion, type SessionState } from "@sonora/blueprint";
 import { blueprintView, type BlueprintSectionView, type QcReport } from "@sonora/prompt-compiler";
 import { planNext } from "@sonora/question-engine";
 import { dispatch, defaultEnv, newSession, type Command, type StudioSession } from "@sonora/studio-engine";
@@ -18,7 +18,7 @@ export interface SessionView {
   versions: PromptVersion[];
   blueprint: BlueprintSectionView[];
   lastDelivery: SessionRecord["lastDelivery"] | null;
-  plan: { questionsAsked: number; max: 15; nextReason: string | null; stop?: string };
+  plan: { questionsAsked: number; max: typeof MAX_QUESTIONS; nextReason: string | null; stop?: string };
   qc?: QcReport;
   message?: string;
   variations?: PromptVersion[];
@@ -50,7 +50,7 @@ export function createService(getRepo: () => Repository) {
     const plan = planNext(state);
     return {
       session: state, project, versions, blueprint: blueprintView(state), lastDelivery: r.lastDelivery ?? null,
-      plan: { questionsAsked: state.questionsAsked, max: 15, nextReason: state.openQuestion?.reason ?? plan.reason, ...(plan.stop ? { stop: plan.stop } : {}) },
+      plan: { questionsAsked: state.questionsAsked, max: MAX_QUESTIONS, nextReason: state.openQuestion?.reason ?? plan.reason, ...(plan.stop ? { stop: plan.stop } : {}) },
       ...(r.meta.pendingRefinement ? { pendingRefinement: r.meta.pendingRefinement } : {}),
       ...extra,
     };

@@ -3,7 +3,7 @@ import { RuleViolation } from "./errors";
 import type { SessionEvent } from "./events";
 import { MANUAL_OPTION_ID, type BlueprintField, type FieldValue, type SessionState } from "./types";
 
-export const MAX_QUESTIONS = 15;
+export const MAX_QUESTIONS = 20;
 export const MIN_MEANINGFUL_OPTIONS = 12;
 
 function emptyField(category: CategoryId): BlueprintField {
@@ -73,7 +73,7 @@ export function applyEvent(prev: SessionState, e: SessionEvent): SessionState {
     }
     case "QuestionAsked": {
       if (s.openQuestion) throw new RuleViolation("one-question-at-a-time", "A question is already open. Answer, confirm or skip it first.");
-      if (s.questionsAsked >= MAX_QUESTIONS) throw new RuleViolation("max-15-questions", "Fifteen questions have been asked. Question 16 cannot be created.");
+      if (s.questionsAsked >= MAX_QUESTIONS) throw new RuleViolation("max-questions", "Twenty questions have been asked. Question 21 cannot be created.");
       const q = e.question;
       if (s.fields[q.category].state === "locked") throw new RuleViolation("no-re-ask-locked", `${CATEGORIES[q.category].title} is already locked.`);
       const meaningful = q.options.filter((o) => o.kind === "option");

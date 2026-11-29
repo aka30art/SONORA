@@ -2,7 +2,7 @@
 
 **Shape the Sound. Build the Music.**
 
-SONORA is a professional Beat Builder **prompt studio** for SUNO users. A guided session asks one question at a time — the main genre first (all 30), then a sub-genre of it, then the details — from a curated catalogue (at least 12 options per question plus *Show different options* for a fresh set and *Other — manual input*, never more than 15 questions), locks decisions only when you confirm them, and delivers:
+SONORA is a professional Beat Builder **prompt studio** for SUNO users. A guided session asks one question at a time — the main genre first (all 30), then a sub-genre of it, then the details — from a curated catalogue (at least 12 options per question plus *Show different options* for a fresh set and *Other — manual input*, never more than 20 questions), locks decisions only when you confirm them, and delivers:
 
 - **A.** Production Identity
 - **B.** Locked Production Blueprint

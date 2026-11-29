@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
-  CATEGORIES, CATEGORY_IDS, MANUAL_OPTION_ID, diffBlueprints, diffPrompts,
+  CATEGORIES, CATEGORY_IDS, MANUAL_OPTION_ID, MAX_QUESTIONS, diffBlueprints, diffPrompts,
   type BlueprintField, type CategoryId, type PromptVersion, type Question,
 } from "@sonora/blueprint";
 import {
@@ -98,7 +98,7 @@ export function Studio({ initial }: { initial: SessionView }) {
       <nav className="space-y-1" aria-label={t("studio.commandsAria")}>
         <div className="mb-2 flex items-center justify-between">
           <span className="eyebrow">{t("studio.commands")}</span>
-          <span className="mono text-xs text-steel" data-testid="question-counter">{s.questionsAsked} / 15</span>
+          <span className="mono text-xs text-steel" data-testid="question-counter">{s.questionsAsked} / {MAX_QUESTIONS}</span>
         </div>
         {COMMANDS.map((c) => (
           c.id === "new-beat" ? (
@@ -169,7 +169,7 @@ function QuestionPanel({ view, busy, send, onReview }: P & { onReview: () => voi
   const q = s.openQuestion;
   if (!q) {
     return (
-      <Section eyebrow={t("q.eyebrow")} title={t(s.questionsAsked >= 15 ? "q.capTitle" : "q.noOpen")}>
+      <Section eyebrow={t("q.eyebrow")} title={t(s.questionsAsked >= MAX_QUESTIONS ? "q.capTitle" : "q.noOpen")}>
         <p className="text-sm text-steel">{m(view.plan.nextReason)}</p>
         <div className="mt-4 flex gap-2">
           <button className="btn" disabled={busy} onClick={() => void send({ type: "NEXT_QUESTION" })}>{t("q.next")}</button>
@@ -347,7 +347,7 @@ function BlueprintReview({ view, busy, send }: P) {
   return (
     <Section eyebrow={t("bp.eyebrow")} title={t("bp.title")} actions={<>
       {recs.length > 0 && <button className="btn" disabled={busy} onClick={() => void send({ type: "ACCEPT_RECOMMENDATIONS", categories: "all" }, { stay: true })}>{tp("bp.acceptAll", recs.length)}</button>}
-      {s.questionsAsked < 15 && <button className="btn" disabled={busy} onClick={() => void send({ type: "NEXT_QUESTION" })}>{t("bp.continue")}</button>}
+      {s.questionsAsked < MAX_QUESTIONS && <button className="btn" disabled={busy} onClick={() => void send({ type: "NEXT_QUESTION" })}>{t("bp.continue")}</button>}
       <button className="btn btn-primary" data-testid="build-prompt" disabled={busy} onClick={() => void send({ type: "SUNO_PROMPT" })}>{t("bp.build")}</button>
     </>}>
       <BlueprintSections view={view} busy={busy} send={send} editable />

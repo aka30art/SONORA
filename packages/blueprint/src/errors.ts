@@ -1,6 +1,6 @@
 export type RuleCode =
   | "one-question-at-a-time"
-  | "max-15-questions"
+  | "max-questions"
   | "min-12-options"
   | "manual-option-last"
   | "near-duplicate-options"

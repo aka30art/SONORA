@@ -29,7 +29,7 @@ describe("BrowserRepository (GitHub Pages runtime)", () => {
     const storage = new MemoryStorage();
     const service = createService(() => new BrowserRepository(storage));
     let v = await service.startSession({ text: "", mode: "blank_canvas" });
-    for (let i = 0; i < 15 && v.session.openQuestion; i++) {
+    for (let i = 0; i < 20 && v.session.openQuestion; i++) {
       const q = v.session.openQuestion;
       v = await service.runCommand(v.session.id, { type: "SELECT", questionId: q.id, optionIds: [q.options.find((o) => o.kind === "option")!.id] });
       v = await service.runCommand(v.session.id, { type: "CONFIRM" });

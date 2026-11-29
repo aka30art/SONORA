@@ -106,10 +106,10 @@ const EXACT: Record<string, Pair> = {
   "No mapping to confirm.": { cs: "Žádné přiřazení k potvrzení.", de: "Keine Zuordnung zu bestätigen." },
   "Unlocked.": { cs: "Odemčeno.", de: "Entsperrt." },
   "Continue to reopen its question.": { cs: "Pokračujte a otázka se znovu otevře.", de: "Fahren Sie fort, um die Frage erneut zu öffnen." },
-  "The 15-question cap is reached, so accept the recommendation or edit it manually.": { cs: "Limit 15 otázek je vyčerpán, proto doporučení přijměte, nebo ho upravte ručně.", de: "Das Limit von 15 Fragen ist erreicht – nehmen Sie die Empfehlung an oder bearbeiten Sie sie manuell." },
+  "The 20-question cap is reached, so accept the recommendation or edit it manually.": { cs: "Limit 20 otázek je vyčerpán, proto doporučení přijměte, nebo ho upravte ručně.", de: "Das Limit von 20 Fragen ist erreicht – nehmen Sie die Empfehlung an oder bearbeiten Sie sie manuell." },
   // planner
   "One question at a time: a question is already open.": { cs: "Vždy jen jedna otázka: jedna už je otevřená.", de: "Immer nur eine Frage: Es ist bereits eine offen." },
-  "Fifteen questions asked — the hard cap.": { cs: "Položeno 15 otázek – to je pevný limit.", de: "15 Fragen gestellt – das feste Limit." },
+  "Twenty questions asked — the hard cap.": { cs: "Položeno 20 otázek – to je pevný limit.", de: "20 Fragen gestellt – das feste Limit." },
   "Reopened by Prompt Refinement.": { cs: "Znovu otevřeno úpravou promptu.", de: "Durch die Prompt-Verfeinerung wieder geöffnet." },
   "Nothing left that would materially improve the prompt.": { cs: "Nic dalšího by prompt výrazně nezlepšilo.", de: "Nichts mehr, das den Prompt wesentlich verbessern würde." },
   "Main genre first: it shapes every other question.": { cs: "Nejprve hlavní žánr: určuje všechny další otázky.", de: "Zuerst das Hauptgenre: Es prägt alle weiteren Fragen." },
@@ -125,8 +125,8 @@ const EXACT: Record<string, Pair> = {
   // reducer
   "A question is already open.": { cs: "Jedna otázka už je otevřená.", de: "Es ist bereits eine Frage offen." },
   "Answer, confirm or skip it first.": { cs: "Nejprve ji zodpovězte, potvrďte, nebo přeskočte.", de: "Beantworten, bestätigen oder überspringen Sie sie zuerst." },
-  "Fifteen questions have been asked.": { cs: "Bylo položeno 15 otázek.", de: "Es wurden 15 Fragen gestellt." },
-  "Question 16 cannot be created.": { cs: "Otázku č. 16 nelze vytvořit.", de: "Frage 16 kann nicht erstellt werden." },
+  "Twenty questions have been asked.": { cs: "Bylo položeno 20 otázek.", de: "Es wurden 20 Fragen gestellt." },
+  "Question 21 cannot be created.": { cs: "Otázku č. 21 nelze vytvořit.", de: "Frage 21 kann nicht erstellt werden." },
   "“Other — manual input” must be present exactly once, as the last option.": { cs: "„Jiné — vlastní zadání“ musí být uvedeno právě jednou, a to jako poslední možnost.", de: "„Sonstiges — eigene Eingabe“ muss genau einmal vorhanden sein, und zwar als letzte Option." },
   "Selection does not match the open question.": { cs: "Výběr neodpovídá otevřené otázce.", de: "Die Auswahl passt nicht zur offenen Frage." },
   "This question allows one selection.": { cs: "U této otázky lze vybrat jen jednu možnost.", de: "Bei dieser Frage ist nur eine Auswahl möglich." },
