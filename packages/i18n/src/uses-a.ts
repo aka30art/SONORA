@@ -14,7 +14,7 @@ export const USES_A: Record<string, Tri> = {
   "g-uk-drill": u("Pick it for dark, hard-edged street rap.", "Hodí se pro temný, tvrdý pouliční rap.", "Wählen Sie dies für dunklen, harten Straßenrap."),
   "g-boombap": u("Pick it for classic rap beats with a timeless feel.", "Hodí se pro klasické rapové beaty s nadčasovým pocitem.", "Wählen Sie dies für klassische Rap-Beats mit zeitlosem Gefühl."),
   "g-lofi": u("Pick it for calm, cosy background beats.", "Hodí se pro klidné, útulné beaty do pozadí.", "Wählen Sie dies für ruhige, gemütliche Hintergrund-Beats."),
-  "g-alt-rnb": u("Pick it for smooth, emotional beats for singing over.", "Hodí se pro hladké, emotivní beaty, na které se dá zpívat.", "Wählen Sie dies für weiche, emotionale Beats zum Darübersingen."),
+  "g-alt-rnb": u("Pick it for smooth, emotional beats for singing over.", "Hodí se pro hladké, emotivní beaty, na které se dá zpívat.", "Wählen Sie dies für weiche, emotionale Beats, über die man singen kann."),
   "g-pop-rap": u("Pick it if you want something catchy that could play on the radio.", "Zvolte, pokud chcete něco chytlavého, co by mohlo hrát v rádiu.", "Wählen Sie dies, wenn Sie etwas Eingängiges fürs Radio möchten."),
   "g-afro-fusion": u("Pick it for feel-good, summery music that gets people dancing.", "Hodí se pro pohodovou, letní hudbu, při které lidé tančí.", "Wählen Sie dies für gut gelaunte, sommerliche Musik, die zum Tanzen bringt."),
   "g-amapiano": u("Pick it for laid-back but danceable South African club vibes.", "Hodí se pro uvolněnou, ale taneční klubovou atmosféru z Jižní Afriky.", "Wählen Sie dies für entspannte, aber tanzbare südafrikanische Club-Vibes."),
@@ -59,7 +59,7 @@ export const USES_A: Record<string, Tri> = {
   "m-melodic-rnb": u("Choose it for smooth, singable R&B.", "Hodí se pro hladké, zpěvné R&B.", "Wählen Sie dies für weichen, singbaren R&B."),
   // Instrumentation
   "i-felt-piano": u("Add it for soft, emotional beats, lo-fi or quiet late-night moods.", "Hodí se pro jemné, emotivní beaty, lo-fi nebo tichou noční náladu.", "Ideal für sanfte, emotionale Beats, Lo-Fi oder leise Nachtstimmungen."),
-  "i-analogue-pads": u("Add them to make a beat feel full.", "Díky nim beat působí plněji.", "Sorgt dafür, dass der Beat voller wirkt."),
+  "i-analogue-pads": u("Add them to make a beat feel full.", "Díky nim beat působí plněji.", "Damit wirkt der Beat voller."),
   "i-nylon-guitar": u("Add it for warm Latin, Afro or emotional rap beats with a natural, unplugged touch.", "Hodí se pro teplé latinské, afro nebo emotivní rapové beaty s přirozeným akustickým nádechem.", "Ideal für warme Latin-, Afro- oder emotionale Rap-Beats mit natürlichem Unplugged-Touch."),
   "i-strings": u("Add them for dramatic, cinematic or emotional beats that need to sound bigger.", "Hodí se pro dramatické, filmové nebo emotivní beaty, které mají znít mohutněji.", "Ideal für dramatische, filmische oder emotionale Beats, die größer klingen sollen."),
   "i-rhodes": u("Add it for jazzy chords in R&B, lo-fi or neo-soul beats.", "Hodí se pro jazzové akordy v R&B, lo-fi nebo neo-soulu.", "Ideal für jazzige Akkorde in R&B, Lo-Fi oder Neo-Soul."),
@@ -73,7 +73,7 @@ export const USES_A: Record<string, Tri> = {
   "i-modular": u("Add them for experimental, futuristic or ambient tracks that should sound unusual and evolving.", "Hodí se pro experimentální, futuristické nebo ambientní skladby, které mají znít neobvykle a proměnlivě.", "Ideal für experimentelle, futuristische oder Ambient-Tracks, die ungewöhnlich und wandelbar klingen sollen."),
   "i-flute": u("Add it for trap melodies, world music touches or calm, natural-sounding beats.", "Hodí se pro trapové melodie, nádech world music nebo klidné, přirozeně znějící beaty.", "Ideal für Trap-Melodien, Weltmusik-Anklänge oder ruhige, natürlich klingende Beats."),
   "i-harp": u("Add it for dreamy, cinematic or magical moments that should sparkle softly.", "Hodí se pro snové, filmové nebo kouzelné chvíle, které mají jemně třpytit.", "Ideal für verträumte, filmische oder magische Momente, die sanft funkeln sollen."),
-  "i-log-drum": u("Add it for amapiano grooves or any beat that needs a bouncy low end.", "Hodí se pro grooves amapiana nebo jakýkoli beat, který potřebuje pružný spodek.", "Ideal für Amapiano-Grooves oder jeden Beat, der einen federnden Bass braucht."),
+  "i-log-drum": u("Add it for amapiano grooves or any beat that needs a bouncy low end.", "Hodí se pro amapiano groovy nebo jakýkoli beat, který potřebuje pružnou basu.", "Ideal für Amapiano-Grooves oder jeden Beat, der einen federnden Bass braucht."),
   // Drums
   "d-rolling-hats": u("Choose them for modern trap.", "Hodí se pro moderní trap.", "Wählen Sie dies für modernen Trap."),
   "d-punchy-kick-clap": u("Choose it for clean, modern pop-rap and R&B.", "Hodí se pro čistý, moderní pop-rap a R&B.", "Wählen Sie dies für sauberen, modernen Pop-Rap und R&B."),

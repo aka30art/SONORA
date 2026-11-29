@@ -36,7 +36,7 @@ export const CATEGORY_COPY: Readonly<Record<CategoryId, CategoryCopy>> = {
     referenceQuestion: t("How close to the reference's drum character should the groove sit?", "Nakolik se mají bicí držet charakteru reference?", "Wie nah soll der Groove am Drum-Charakter der Referenz bleiben?"),
   },
   bass: {
-    title: t("Bass & Low-End", "Basy a spodek", "Bass und Tiefen"),
+    title: t("Bass & Low-End", "Basa a hluboké tóny", "Bass und Tiefen"),
     question: t("What should carry the low end?", "Co má nést basovou složku?", "Was soll den Bassbereich tragen?"),
     referenceQuestion: t("Which low-end character should carry over from the reference?", "Jaký charakter basů se má převzít z reference?", "Welcher Bass-Charakter soll aus der Referenz übernommen werden?"),
   },
@@ -47,11 +47,11 @@ export const CATEGORY_COPY: Readonly<Record<CategoryId, CategoryCopy>> = {
   },
   tempo: {
     title: t("Tempo & Rhythm", "Tempo a rytmus", "Tempo und Rhythmus"),
-    question: t("What tempo and rhythmic feel?", "Jaké tempo a rytmický pocit?", "Welches Tempo und welches rhythmische Feeling?"),
-    referenceQuestion: t("Keep the reference's tempo and feel, or move it?", "Zachovat tempo a pocit reference, nebo je změnit?", "Tempo und Feeling der Referenz beibehalten oder ändern?"),
+    question: t("What tempo and rhythmic feel?", "Jaké tempo a rytmický pocit?", "Welches Tempo und welches Rhythmusgefühl?"),
+    referenceQuestion: t("Keep the reference's tempo and feel, or move it?", "Zachovat tempo a pocit reference, nebo je změnit?", "Tempo und Groove-Gefühl der Referenz beibehalten oder ändern?"),
   },
   harmony: {
-    title: t("Harmony & Musical Key", "Harmonie a tónina", "Harmonik und Tonart"),
+    title: t("Harmony & Musical Key", "Harmonie a tónina", "Harmonie und Tonart"),
     question: t("What harmonic world and key?", "Jaké akordy a jaká tónina?", "Welche Harmonien und welche Tonart?"),
     referenceQuestion: t("Which harmonic colour should the reference-led beat use?", "Jakou harmonickou barvu má beat podle reference použít?", "Welche harmonische Farbe soll der referenzbasierte Beat nutzen?"),
   },

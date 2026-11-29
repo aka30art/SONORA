@@ -7,7 +7,7 @@ export const UI = {
   // header, footer, language
   "nav.newBeat": t("New Beat", "Nový beat", "Neuer Beat"),
   "nav.projects": t("Projects", "Projekty", "Projekte"),
-  "brand.tagline": t("Shape the Sound. Build the Music.", "Vytvarujte zvuk. Poskládejte hudbu.", "Den Sound formen. Die Musik bauen."),
+  "brand.tagline": t("Shape the Sound. Build the Music.", "Tvarujte zvuk. Stavějte hudbu.", "Den Sound formen. Die Musik gestalten."),
   "brand.product": t("Beat Builder Prompt Studio", "Studio promptů pro tvorbu beatů", "Prompt-Studio für Beats"),
   "lang.label": t("Language", "Jazyk", "Sprache"),
   "footer.disclaimer": t(
@@ -62,7 +62,7 @@ export const UI = {
   // projects
   "projects.title": t("Projects", "Projekty", "Projekte"),
   "projects.loading": t("Loading projects…", "Načítání projektů…", "Projekte werden geladen…"),
-  "projects.emptyRecent": t("No projects yet. Start a beat and it is saved here.", "Zatím žádné projekty. Začněte beat a uloží se sem.", "Noch keine Projekte. Starten Sie einen Beat, dann wird er hier gespeichert."),
+  "projects.emptyRecent": t("No projects yet. Start a beat and it is saved here.", "Zatím žádné projekty. Začněte nový beat a uloží se sem.", "Noch keine Projekte. Starten Sie einen Beat, dann wird er hier gespeichert."),
   "projects.empty": t("No projects yet.", "Zatím žádné projekty.", "Noch keine Projekte."),
   "projects.updated": t("updated {date}", "upraveno {date}", "aktualisiert {date}"),
   "project.eyebrow": t("Project", "Projekt", "Projekt"),
@@ -115,9 +115,9 @@ export const UI = {
 
   // command rail (short: the rail is 200px wide)
   "cmd.newBeat": t("NEW BEAT", "NOVÝ BEAT", "NEUER BEAT"),
-  "cmd.producer": t("PRODUCER MODE", "REŽIM PRODUCENTA", "PRODUCER-MODUS"),
+  "cmd.producer": t("PRODUCER MODE", "REŽIM PRODUCENTA", "PRODUZENTEN-MODUS"),
   "cmd.manual": t("MANUAL MODE", "RUČNÍ REŽIM", "MANUELLER MODUS"),
-  "cmd.reference": t("REFERENCE MODE", "REŽIM REFERENCE", "REFERENZ-MODUS"),
+  "cmd.reference": t("REFERENCE MODE", "REFERENČNÍ REŽIM", "REFERENZ-MODUS"),
   "cmd.blueprint": t("BEAT BLUEPRINT", "PLÁN BEATU", "BEAT-BAUPLAN"),
   "cmd.prompt": t("SUNO PROMPT", "PROMPT PRO SUNO", "SUNO-PROMPT"),
   "cmd.refine": t("PROMPT REFINEMENT", "ÚPRAVA PROMPTU", "PROMPT VERFEINERN"),
@@ -129,7 +129,7 @@ export const UI = {
   "hint.manual": t("Write fields directly", "Vyplnit pole ručně", "Felder direkt ausfüllen"),
   "hint.reference": t("Add an artist or song reference", "Přidat referenci na interpreta či skladbu", "Künstler- oder Song-Referenz hinzufügen"),
   "hint.blueprint": t("Review the specification", "Zkontrolovat zadání", "Spezifikation prüfen"),
-  "hint.prompt": t("Compile, verify and deliver A–E", "Sestavit, ověřit a vydat A–E", "Erstellen, prüfen und A–E ausgeben"),
+  "hint.prompt": t("Compile, verify and deliver A–E", "Sestavit, ověřit a zobrazit A–E", "Erstellen, prüfen und A–E ausgeben"),
   "hint.refine": t("Fix a generation by symptom", "Opravit generování podle příznaku", "Generierung nach Symptom korrigieren"),
   "hint.variations": t("2–4 sibling directions", "2–4 alternativní směry", "2–4 alternative Richtungen"),
   "hint.qc": t("Coherence and prompt checks", "Kontrola soudržnosti a promptu", "Kohärenz- und Prompt-Prüfung"),
@@ -166,7 +166,7 @@ export const UI = {
   "q.directPlaceholder": t(
     "Or tell the producer directly — e.g. “144 bpm, sliding 808s, no vocals”",
     "Nebo to řekněte producentovi přímo (anglicky) – např. „144 bpm, sliding 808s, no vocals“",
-    "Oder sagen Sie es dem Producer direkt (auf Englisch) – z. B. „144 bpm, sliding 808s, no vocals“"),
+    "Oder sagen Sie es dem Produzenten direkt (auf Englisch) – z. B. „144 bpm, sliding 808s, no vocals“"),
   "q.map": t("Map", "Přiřadit", "Zuordnen"),
   "map.eyebrow": t("Direct instruction", "Přímý pokyn", "Direkte Anweisung"),
   "map.title": t("Confirm the mapping", "Potvrďte přiřazení", "Zuordnung prüfen"),
@@ -183,7 +183,7 @@ export const UI = {
   "ref.levelGeneric": t("Not in catalogue · generic traits", "Není v katalogu · obecné vlastnosti", "Nicht im Katalog · allgemeine Merkmale"),
   "ref.explain": t(
     "These are recommendations, not locks. Tick the traits to keep — they lock only when you continue. References are inspiration: the prompt will carry traits, never names, lyrics or note-for-note recreation.",
-    "Jde o doporučení, ne o zámky. Zaškrtněte vlastnosti, které chcete ponechat – zamknou se, až když budete pokračovat. Reference slouží jako inspirace: prompt přenese vlastnosti, nikdy jména, texty ani věrné kopie.",
+    "Jde o doporučení, nic se ještě nezamyká. Zaškrtněte vlastnosti, které chcete ponechat – zamknou se, až když budete pokračovat. Reference slouží jako inspirace: prompt přenese vlastnosti, nikdy jména, texty ani věrné kopie.",
     "Das sind Empfehlungen, keine Sperren. Haken Sie die Merkmale an, die Sie behalten möchten – sie werden erst gesperrt, wenn Sie fortfahren. Referenzen sind Inspiration: Der Prompt überträgt Merkmale, niemals Namen, Songtexte oder notengetreue Nachbildungen."),
   "ref.none": t(
     "No curated traits for this reference. The questions will refine it from scratch without restarting the concept.",
@@ -222,7 +222,7 @@ export const UI = {
   "pd.B": t("Locked Production Blueprint", "Zamčený produkční plán", "Gesperrter Produktionsbauplan"),
   "pd.C": t("Final SUNO Style of Music Prompt", "Finální prompt pro Style of Music v SUNO", "Finaler SUNO-Prompt für „Style of Music“"),
   "pd.D": t("SUNO Advanced Settings", "Pokročilá nastavení SUNO", "Erweiterte SUNO-Einstellungen"),
-  "pd.E": t("Producer's Final Notes", "Závěrečné poznámky producenta", "Abschließende Hinweise des Producers"),
+  "pd.E": t("Producer's Final Notes", "Závěrečné poznámky producenta", "Abschließende Hinweise des Produzenten"),
   "pd.inBand": t("Verified · in 850–950 band", "Ověřeno · v pásmu 850–950", "Geprüft · im Bereich 850–950"),
   "pd.outBand": t("Verified · outside target band", "Ověřeno · mimo cílové pásmo", "Geprüft · außerhalb des Zielbereichs"),
   "pd.copy": t("Copy prompt", "Kopírovat prompt", "Prompt kopieren"),
@@ -242,7 +242,7 @@ export const UI = {
   "rf.version": t("Version", "Verze", "Fassung"),
   "rf.reopens": t("Reopens: {list}", "Znovu otevře: {list}", "Öffnet erneut: {list}"),
   "rf.notePlaceholder": t("Generation note (what you heard in SUNO)", "Poznámka ke generování (co jste v SUNO slyšeli)", "Notiz zur Generierung (was Sie in SUNO gehört haben)"),
-  "rf.diagnose": t("Diagnose and reopen", "Diagnostikovat a znovu otevřít", "Diagnostizieren und neu öffnen"),
+  "rf.diagnose": t("Diagnose and reopen", "Zjistit příčinu a znovu otevřít", "Diagnostizieren und neu öffnen"),
   "rf.inProgress": t(
     "Refinement in progress: answer the reopened questions or accept the fixes in Blueprint review, then run SUNO PROMPT for the new version.",
     "Úprava probíhá: odpovězte na znovu otevřené otázky nebo přijměte opravy v přehledu plánu a pak spusťte PROMPT PRO SUNO pro novou verzi.",
@@ -267,8 +267,8 @@ export const UI = {
   "qc.pass": t("No blocking issues", "Žádné blokující problémy", "Keine blockierenden Probleme"),
   "qc.clear": t("Clear", "V pořádku", "In Ordnung"),
   "qc.d.rhythm": t("Rhythm", "Rytmus", "Rhythmus"),
-  "qc.d.harmony": t("Harmony", "Harmonie", "Harmonik"),
-  "qc.d.melody": t("Melody", "Melodie", "Melodik"),
+  "qc.d.harmony": t("Harmony", "Harmonie", "Harmonie"),
+  "qc.d.melody": t("Melody", "Melodie", "Melodie"),
   "qc.d.low-end": t("Low end", "Basy", "Bassbereich"),
   "qc.d.instrumentation": t("Instrumentation", "Nástroje", "Instrumentierung"),
   "qc.d.sound-design": t("Sound design", "Zvukový design", "Sounddesign"),
@@ -291,7 +291,7 @@ export const UI = {
   "mm.confirm": t("Confirm", "Potvrdit", "Bestätigen"),
 
   // producer mode
-  "pr.eyebrow": t("Producer Mode", "Režim producenta", "Producer-Modus"),
+  "pr.eyebrow": t("Producer Mode", "Režim producenta", "Produzenten-Modus"),
   "pr.title": t("Grant creative control", "Svěřit tvůrčí kontrolu", "Kreative Kontrolle abgeben"),
   "pr.update": t("Update", "Aktualizovat", "Aktualisieren"),
   "pr.on": t("Switch on", "Zapnout", "Einschalten"),
@@ -299,7 +299,7 @@ export const UI = {
   "pr.explain": t(
     "The producer fills delegated fields as recommendations, each with a reason. Nothing locks until you accept it. With no genre established, the genre question is still asked first — no starting concept is assumed.",
     "Producent vyplní svěřená pole jako doporučení, každé s odůvodněním. Nic se nezamkne, dokud to nepřijmete. Dokud není určen žánr, otázka na žánr přijde vždy jako první – žádný výchozí koncept se nepředpokládá.",
-    "Der Producer füllt übertragene Felder als Empfehlungen aus, jeweils mit Begründung. Nichts wird gesperrt, bevor Sie zustimmen. Solange kein Genre feststeht, wird zuerst nach dem Genre gefragt – es wird kein Ausgangskonzept vorausgesetzt."),
+    "Der Produzent füllt übertragene Felder als Empfehlungen aus, jeweils mit Begründung. Nichts wird gesperrt, bevor Sie zustimmen. Solange kein Genre feststeht, wird zuerst nach dem Genre gefragt – es wird kein Ausgangskonzept vorausgesetzt."),
   "pr.whole": t("Whole session", "Celá relace", "Gesamte Sitzung"),
 
   // reference mode

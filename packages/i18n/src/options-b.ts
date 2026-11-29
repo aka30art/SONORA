@@ -22,7 +22,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
     ["Cleaner Sub-Bass", "Ein reiner, sehr tiefer Basston, den man eher in der Brust spürt als hört. Weich und sauber, ohne Verzerrung."]),
   "b-saturated-sub": op(
     ["Saturated sub, mono low end", "A deep sub-bass with a little added grit so you can hear it even on small speakers, kept in the centre of the stereo picture. Solid and focused."],
-    ["Saturovaný sub, spodek v mono", "Hluboký sub-bas s trochou přidaného zkreslení, aby byl slyšet i na malých reproduktorech, a držený uprostřed sterea. Pevný a soustředěný."],
+    ["Saturovaný sub, basa ve středu (mono)", "Hluboký sub-bas s trochou přidaného zkreslení, aby byl slyšet i na malých reproduktorech, a držený uprostřed sterea. Pevný a soustředěný."],
     ["Saturierter Sub, Bass in Mono", "Ein tiefer Sub-Bass mit etwas zusätzlichem Biss, damit er auch auf kleinen Lautsprechern hörbar ist, mittig im Stereobild gehalten. Solide und fokussiert."]),
   "b-bass-guitar": op(
     ["Live bass guitar", "A real electric bass played with the fingers, giving a warm, human bassline. Groovy and organic."],
@@ -37,9 +37,9 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
     ["Reese basa", "Temná, vrčivá basa ze dvou lehce rozladěných vrstev, které se o sebe třou. Hrozivá a běžná v drum & bassu."],
     ["Reese-Bass", "Ein dunkler, knurrender Bass aus zwei leicht verstimmten Schichten, die sich aneinander reiben. Bedrohlich und typisch für Drum & Bass."]),
   "b-log-drum": op(
-    ["Log-drum bass", "The bouncy, tuned log-drum hits of amapiano doing the job of the bass. Percussive and catchy."],
-    ["Basa z log drumu", "Pružné, laděné údery log drumu z amapiana, které přebírají roli basy. Perkusivní a chytlavé."],
-    ["Log-Drum-Bass", "Die federnden, gestimmten Log-Drum-Schläge aus dem Amapiano übernehmen die Rolle des Basses. Perkussiv und eingängig."]),
+    ["Log-drum bass", "The bouncy, tuned log-drum notes of amapiano doing the job of the bass. Percussive and catchy."],
+    ["Basa z log drumu", "Pružné, laděné tóny log drumu z amapiana, které přebírají roli basy. Perkusivní a chytlavé."],
+    ["Log-Drum-Bass", "Die federnden, gestimmten Log-Drum-Töne aus dem Amapiano übernehmen die Rolle des Basses. Perkussiv und eingängig."]),
   "b-upright": op(
     ["Upright bass", "A large acoustic double bass with a woody, warm tone. Jazzy, classy and natural."],
     ["Kontrabas", "Velký akustický kontrabas s dřevitým, teplým tónem. Jazzový, elegantní a přirozený."],
@@ -50,7 +50,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
     ["Plucky House-Bass", "Kurze, federnde Basstöne, die zwischen die Kicks fallen. Rhythmisch und tanzbar, typisch für House."]),
   "b-minimal": op(
     ["Minimal low end", "The bass stays quietly in the background instead of leading. Good for gentle, airy or ambient tracks."],
-    ["Minimální spodek", "Basa zůstává tiše v pozadí, místo aby vedla. Hodí se pro jemné, vzdušné nebo ambientní skladby."],
+    ["Potichu držená basa", "Basa zůstává tiše v pozadí, místo aby vedla. Hodí se pro jemné, vzdušné nebo ambientní skladby."],
     ["Minimaler Bass", "Der Bass bleibt leise im Hintergrund, statt zu führen. Passt zu sanften, luftigen oder Ambient-Tracks."]),
   "b-orchestral-low": op(
     ["Orchestral low brass and cellos", "Deep cellos, double basses and low brass take the place of an electronic bass. Grand, cinematic and dramatic."],
@@ -108,7 +108,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
     ["Melodie pausiert in der Hook", "Die Hauptmelodie tritt in der Hook (dem Refrain) zurück und lässt Platz für Gesang oder Rap, der später dazukommen kann."]),
   "ma-bass-melody": op(
     ["Bass carries a melody", "The bassline plays a tune of its own, copying or answering the main melody. It makes the low end more musical."],
-    ["Basa nese melodii", "Basová linka hraje vlastní melodii, která hlavní melodii kopíruje nebo jí odpovídá. Spodek tak zní hudebněji."],
+    ["Basa nese melodii", "Basová linka hraje vlastní melodii, která hlavní melodii kopíruje nebo jí odpovídá. Basa tak zní hudebněji."],
     ["Bass trägt eine Melodie", "Die Bassline spielt eine eigene Melodie, die die Hauptmelodie aufgreift oder beantwortet. So wird der Bassbereich musikalischer."]),
   "ma-texture-swap": op(
     ["Instrument swap per section", "The same melody moves to a different instrument in each section – say piano, then strings, then synth – to keep it fresh."],
@@ -143,7 +143,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
   "t-122-house": op(
     ["120–124 BPM four-on-the-floor", "The standard club tempo for house music, with a kick drum on every beat. Steady and danceable."],
     ["120–124 BPM, four-on-the-floor", "Standardní klubové tempo house hudby s kopákem na každou dobu. Stabilní a taneční."],
-    ["120–124 BPM, Four-on-the-Floor", "Das Standard-Clubtempo für House, mit einer Kick auf jedem Schlag. Gleichmäßig und tanzbar."]),
+    ["120–124 BPM, Four-on-the-Floor", "Das Standard-Clubtempo für House, mit einem Kick auf jedem Schlag. Gleichmäßig und tanzbar."]),
   "t-140-halftime": op(
     ["140 BPM half-time", "The classic trap speed. The hi-hats run fast, but the main drums feel half as fast, so it sounds heavy and spacious."],
     ["140 BPM, half-time", "Klasická trapová rychlost. Hi-haty běží rychle, ale hlavní bicí působí polovičním tempem, takže to zní těžce a vzdušně."],
@@ -290,8 +290,8 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
     ["Organischer Raumklang", "Die Instrumente klingen, als spiele man in einem echten Raum mit natürlicher Akustik. Warm und lebendig."]),
   "p-club-punch": op(
     ["Club punch", "A big kick, a tight low end and plenty of loudness, built to hit hard on a club sound system."],
-    ["Klubový punch", "Mohutný kopák, sevřený spodek a spousta hlasitosti – postavené tak, aby to na klubové aparatuře pořádně udeřilo."],
-    ["Club-Punch", "Eine große Kick, ein straffer Bass und reichlich Lautheit – gemacht, um auf einer Club-Anlage richtig zu drücken."]),
+    ["Klubový punch", "Mohutný kopák, sevřené basy a spousta hlasitosti – postavené tak, aby to na klubové aparatuře pořádně udeřilo."],
+    ["Club-Punch", "Ein großer Kick, ein straffer Bass und reichlich Lautheit – gemacht, um auf einer Club-Anlage richtig zu drücken."]),
   "p-glitch-digital": op(
     ["Digital and glitchy", "Deliberately digital, with stuttering glitches and computer-like artefacts. Futuristic and edgy."],
     ["Digitální a glitchový", "Záměrně digitální, se zadrhávajícími glitchi a počítačovými artefakty. Futuristický a odvážný."],
@@ -371,7 +371,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
   "ar-beat-switch": op(
     ["Beat switch", "Halfway through, the groove changes completely – new drums, new feel – like two beats in one track."],
     ["Změna beatu (beat switch)", "V polovině se groove úplně změní – nové bicí, nový pocit –, jako by skladba měla dva beaty v jednom."],
-    ["Beat-Switch", "Zur Hälfte ändert sich der Groove komplett – neue Drums, neues Feeling –, wie zwei Beats in einem Track."]),
+    ["Beat-Switch", "Zur Hälfte ändert sich der Groove komplett – neue Drums, neues Gefühl –, wie zwei Beats in einem Track."]),
   "ar-final-hook": op(
     ["Final hook with extra layers", "The last hook is the biggest, with extra instruments added, so the track ends on its high point."],
     ["Závěrečný hook s vrstvami navíc", "Poslední hook je největší, s přidanými nástroji, takže skladba končí na svém vrcholu."],
@@ -482,7 +482,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
     ["Breite Stereo-Höhen", "Hohe Klänge wie Hi-Hats und Pads sind weit nach links und rechts verteilt – der Track wirkt groß und offen, besonders mit Kopfhörern."]),
   "x-centred-low": op(
     ["Focused centred low end", "The kick and bass are kept right in the middle, so the low end hits solidly on any speaker."],
-    ["Soustředěný spodek uprostřed", "Kopák a basa jsou přesně uprostřed, takže spodek pevně drží na jakémkoli reproduktoru."],
+    ["Basy držené uprostřed", "Kopák a basa jsou přesně uprostřed, takže basy pevně drží na jakémkoli reproduktoru."],
     ["Fokussierter Bass in der Mitte", "Kick und Bass sitzen genau in der Mitte, damit der Bassbereich auf jedem Lautsprecher solide drückt."]),
   "x-plate-reverb": op(
     ["Deep plate reverb on melodies", "The melodies are set back in a lush, smooth echo, which makes them sound distant and dreamy behind the drums."],
@@ -537,7 +537,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
   "f-producer-rest": op(
     ["Producer decides the rest", "Any questions you have not answered are filled with the producer's recommendations. You can still accept or reject each one."],
     ["Zbytek rozhodne producent", "Neodpovězené otázky doplní producent svými doporučeními. Každé z nich můžete stále přijmout, nebo odmítnout."],
-    ["Den Rest entscheidet der Producer", "Alle unbeantworteten Fragen werden mit Empfehlungen des Producers gefüllt. Sie können jede davon weiterhin annehmen oder ablehnen."]),
+    ["Den Rest entscheidet der Produzent", "Alle unbeantworteten Fragen werden mit Empfehlungen des Produzenten gefüllt. Sie können jede davon weiterhin annehmen oder ablehnen."]),
   "f-keep-tight": op(
     ["Keep it tight and focused", "Fewer elements and a stronger identity: the prompt stays simple, so SUNO focuses on what matters most."],
     ["Sevřeně a soustředěně", "Méně prvků a silnější identita: prompt zůstane jednoduchý, aby se SUNO soustředilo na to podstatné."],
@@ -565,7 +565,7 @@ export const OPTIONS_B: Record<string, OptionCopy> = {
   "f-live-feel": op(
     ["Human, live feel", "Slight timing imperfections, as if real musicians were playing. Warmer and less robotic."],
     ["Lidský, živý pocit", "Drobné rytmické nepřesnosti, jako by hráli skuteční muzikanti. Teplejší a méně robotické."],
-    ["Menschliches Live-Feeling", "Leichte Timing-Ungenauigkeiten, als spielten echte Musiker. Wärmer und weniger roboterhaft."]),
+    ["Menschliches Live-Gefühl", "Leichte Timing-Ungenauigkeiten, als spielten echte Musiker. Wärmer und weniger roboterhaft."]),
   "f-hard-quantised": op(
     ["Tight quantised grid", "Every note lands exactly on the beat with machine precision (“quantised”). Clean, tight and electronic."],
     ["Přesně kvantizovaná mřížka", "Každý tón dopadne přesně na dobu se strojovou přesností („kvantizace“). Čisté, sevřené a elektronické."],

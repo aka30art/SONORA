@@ -20,11 +20,11 @@ export const SYMPTOM_COPY: Readonly<Record<string, { label: Tri; explanation: Tr
   },
   "weak-drums": {
     label: { en: "Weak drum impact or wrong groove", cs: "Slabé bicí nebo špatný groove", de: "Schwache Drums oder falscher Groove" },
-    explanation: { en: "Name the kick and snare character explicitly and confirm the tempo feel.", cs: "Výslovně určete charakter kopáku a virblu a potvrďte pocit tempa.", de: "Benennen Sie den Charakter von Kick und Snare ausdrücklich und bestätigen Sie das Tempo-Feeling." },
+    explanation: { en: "Name the kick and snare character explicitly and confirm the tempo feel.", cs: "Výslovně určete charakter kopáku a virblu a potvrďte pocit tempa.", de: "Benennen Sie den Charakter von Kick und Snare ausdrücklich und bestätigen Sie das Tempogefühl." },
   },
   "too-much-bass": {
     label: { en: "Excessive bass", cs: "Příliš mnoho basů", de: "Zu viel Bass" },
-    explanation: { en: "Specify a controlled low end and clear separation from the kick.", cs: "Určete kontrolované basy a jasné oddělení od kopáku.", de: "Legen Sie einen kontrollierten Bassbereich und eine klare Trennung von der Kick fest." },
+    explanation: { en: "Specify a controlled low end and clear separation from the kick.", cs: "Určete kontrolované basy a jasné oddělení od kopáku.", de: "Legen Sie einen kontrollierten Bassbereich und eine klare Trennung vom Kick fest." },
   },
   "too-little-bass": {
     label: { en: "Insufficient bass", cs: "Málo basů", de: "Zu wenig Bass" },
@@ -40,10 +40,10 @@ export const SYMPTOM_COPY: Readonly<Record<string, { label: Tri; explanation: Tr
   },
   "wrong-emotion": {
     label: { en: "Wrong emotional character", cs: "Nesprávný emocionální charakter", de: "Falscher emotionaler Charakter" },
-    explanation: { en: "Reopen atmosphere and harmony together: emotion lives in both.", cs: "Znovu otevřete náladu i harmonii najednou: emoce sídlí v obou.", de: "Öffnen Sie Stimmung und Harmonik gemeinsam: Die Emotion steckt in beidem." },
+    explanation: { en: "Reopen atmosphere and harmony together: emotion lives in both.", cs: "Znovu otevřete náladu i harmonii najednou: emoce sídlí v obou.", de: "Öffnen Sie Stimmung und Harmonie gemeinsam: Die Emotion steckt in beidem." },
   },
   crowded: {
-    label: { en: "Poor melodic balance or crowded instrumentation", cs: "Nevyvážené melodie nebo přeplněné nástroje", de: "Unausgewogene Melodik oder überladene Instrumentierung" },
+    label: { en: "Poor melodic balance or crowded instrumentation", cs: "Nevyvážené melodie nebo přeplněné nástroje", de: "Unausgewogene Melodie oder überladene Instrumentierung" },
     explanation: { en: "Fewer simultaneous parts, one clear lead and explicit separation.", cs: "Méně současně hrajících partů, jedna jasná hlavní melodie a zřetelné oddělení.", de: "Weniger gleichzeitige Parts, eine klare Leitmelodie und deutliche Trennung." },
   },
 };

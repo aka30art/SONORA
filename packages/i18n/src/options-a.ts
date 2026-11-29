@@ -18,7 +18,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
   "g-dark-trap": op(
     ["Dark melodic trap", "Moody minor-key melodies over hard trap drums: fast, ticking hi-hats and long, booming 808 bass (a deep electronic bass note). Late-night, serious and atmospheric rather than happy."],
     ["Temný melodický trap", "Ponuré melodie v moll nad tvrdými trapovými bicími: rychle cvakající hi-haty a dlouhá dunivá 808 (hluboký elektronický basový tón). Spíš noční, vážná a atmosférická nálada než veselá."],
-    ["Dunkler Melodic Trap", "Düstere Moll-Melodien über harten Trap-Drums: schnell tickende Hi-Hats und lange, dröhnende 808-Bässe (ein tiefer elektronischer Basston). Eher nächtlich, ernst und atmosphärisch als fröhlich."]),
+    ["Dunkler melodischer Trap", "Düstere Moll-Melodien über harten Trap-Drums: schnell tickende Hi-Hats und lange, dröhnende 808-Bässe (ein tiefer elektronischer Basston). Eher nächtlich, ernst und atmosphärisch als fröhlich."]),
   "g-rage-trap": op(
     ["Rage / hyper trap", "Loud, distorted synth melodies and aggressive 808 bass at a fast, bouncing pace. It sounds wild and high-energy, made for jumping around rather than relaxing."],
     ["Rage / hyper trap", "Hlasité, zkreslené syntezátorové melodie a agresivní basa 808 v rychlém, poskakujícím tempu. Zní divoce a nabitě – spíš k řádění než k odpočinku."],
@@ -30,7 +30,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
   "g-boombap": op(
     ["Boom-bap hip-hop", "Classic 90s-style hip-hop built from looped samples and dusty, slightly swinging drums. The steady “boom” of the kick and “bap” of the snare make you nod your head."],
     ["Boom-bap hip-hop", "Klasický hip-hop ve stylu 90. let, postavený na smyčkách ze samplů a zaprášených, lehce houpavých bicích. Pravidelné „bum“ kopáku a „bap“ virblu vás přiměje pokyvovat hlavou."],
-    ["Boom-Bap Hip-Hop", "Klassischer Hip-Hop im Stil der 90er aus geloopten Samples und staubigen, leicht swingenden Drums. Das gleichmäßige „Boom“ der Kick und „Bap“ der Snare lädt zum Kopfnicken ein."]),
+    ["Boom-Bap Hip-Hop", "Klassischer Hip-Hop im Stil der 90er aus geloopten Samples und staubigen, leicht swingenden Drums. Das gleichmäßige „Boom“ des Kicks und „Bap“ der Snare lädt zum Kopfnicken ein."]),
   "g-lofi": op(
     ["Lo-fi hip-hop", "Relaxed, jazzy chords over soft, gentle drums, with a warm, slightly worn sound like an old cassette or vinyl record. Perfect background music for studying or unwinding."],
     ["Lo-fi hip-hop", "Uvolněné jazzové akordy nad měkkými, jemnými bicími a teplý, trochu opotřebovaný zvuk jako ze staré kazety nebo vinylu. Ideální hudba do pozadí k učení nebo odpočinku."],
@@ -48,9 +48,9 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
     ["Afro-fusion", "Teplé, taneční rytmy inspirované Afrikou, se spoustou ručních perkusí, propojené s hladkými R&B melodiemi. Slunečné, uvolněné a stvořené k pohybu."],
     ["Afro-Fusion", "Warme, tanzbare, afrikanisch inspirierte Rhythmen mit viel Handpercussion, verbunden mit weichen R&B-Melodien. Sonnig, entspannt und zum Bewegen gemacht."]),
   "g-amapiano": op(
-    ["Amapiano", "South African dance music with a deep, bouncy “log drum” bass (a woody, tuned drum hit), shuffling percussion and jazzy piano chords. Laid-back, but full of groove."],
-    ["Amapiano", "Jihoafrická taneční hudba s hlubokou, pružnou basou „log drum“ (dřevitý, laděný úder bubnu), šoupavými perkusemi a jazzovými klavírními akordy. Pohodová, ale s výrazným groovem."],
-    ["Amapiano", "Südafrikanische Tanzmusik mit tiefem, federndem „Log Drum“-Bass (ein holziger, gestimmter Trommelschlag), schlurfender Percussion und jazzigen Pianoakkorden. Entspannt, aber mit viel Groove."]),
+    ["Amapiano", "South African dance music with a deep, bouncy “log drum” bass (a deep, bouncy, slightly woody bass sound), shuffling percussion and jazzy piano chords. Laid-back, but full of groove."],
+    ["Amapiano", "Jihoafrická taneční hudba s hlubokou, pružnou basou „log drum“ (hluboký, pružný basový zvuk s dřevitým nádechem), šoupavými perkusemi a jazzovými klavírními akordy. Pohodová, ale s výrazným groovem."],
+    ["Amapiano", "Südafrikanische Tanzmusik mit tiefem, federndem „Log Drum“-Bass (ein tiefer, federnder Bassklang mit holziger Färbung), schlurfender Percussion und jazzigen Pianoakkorden. Entspannt, aber mit viel Groove."]),
   "g-deep-house": op(
     ["Deep house", "Club music with a steady kick drum on every beat, warm chords and a round, smooth bassline. Hypnotic and danceable without being aggressive."],
     ["Deep house", "Klubová hudba s pravidelným kopákem na každou dobu, teplými akordy a kulatou, hladkou basovou linkou. Hypnotická a taneční, ale ne agresivní."],
@@ -74,7 +74,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
   "g-organic-melodic": op(
     ["Organic melodic hip-hop", "Real guitar and piano played over soft, modern hip-hop drums. Warm and human, as if a small band were playing a rap beat."],
     ["Organický melodický hip-hop", "Skutečná kytara a klavír nad měkkými moderními hip-hopovými bicími. Teplé a lidské, jako by rapový beat hrála malá kapela."],
-    ["Organischer Melodic Hip-Hop", "Echte Gitarre und echtes Klavier über weichen, modernen Hip-Hop-Drums. Warm und menschlich, als würde eine kleine Band einen Rap-Beat spielen."],
+    ["Organischer melodischer Hip-Hop", "Echte Gitarre und echtes Klavier über weichen, modernen Hip-Hop-Drums. Warm und menschlich, als würde eine kleine Band einen Rap-Beat spielen."],
     ex("live-band warmth in a melodic rap context", "teplo živé kapely v melodickém rapu", "die Wärme einer Liveband im melodischen Rap")),
   "g-experimental": op(
     ["Experimental electronic", "Unusual electronic music that breaks the rules: stuttering, glitchy sounds and surprising structures. Best if you want something strange and original rather than familiar."],
@@ -123,7 +123,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
     ["Warm und nostalgisch", "Eine liebevolle, sanfte Wärme, wie beim Durchblättern alter Fotos oder bei Erinnerungen an Kindheitssommer. Tröstlich und ein wenig wehmütig."]),
   "a-tense": op(
     ["Tense and suspenseful", "On edge and unresolved, like the moment before the big twist in a thriller. It keeps the listener waiting for what comes next."],
-    ["Napjatá a plná očekávání", "Nervózní a nevyřešená, jako chvíle před velkým zvratem v thrilleru. Posluchač pořád čeká, co přijde."],
+    ["Napjatá a plná očekávání", "Napjatá a bez rozuzlení, jako chvíle před velkým zvratem v thrilleru. Posluchač pořád čeká, co přijde."],
     ["Spannungsgeladen", "Nervös und ungelöst, wie der Moment kurz vor der großen Wendung in einem Thriller. Die Hörer warten gebannt darauf, was als Nächstes kommt."]),
   "a-hypnotic": op(
     ["Hypnotic", "Repeating patterns that pull you in and put you in a trance-like state. The music changes slowly, so you sink into it."],
@@ -186,14 +186,14 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
     ["Rhodes chord melody", "A melody woven into warm electric-piano chords (the Rhodes has a soft, bell-like tone). Reflective and soulful."],
     ["Melodie v akordech Rhodes", "Melodie vpletená do teplých akordů elektrického piana (Rhodes má měkký tón podobný zvonkům). Zamyšlené a soulové."],
     ["Rhodes-Akkordmelodie", "Eine Melodie, eingewoben in warme E-Piano-Akkorde (das Rhodes hat einen weichen, glockenähnlichen Ton). Nachdenklich und soulig."],
-    ex("a reflective, keys-led melodic identity", "zamyšlená melodika nesená klávesami", "eine nachdenkliche, von Keys getragene Melodik")),
+    ex("a reflective, keys-led melodic identity", "zamyšlená melodie nesená klávesami", "eine nachdenkliche, von den Keys getragene Melodie")),
   "m-arp": op(
     ["Arpeggiated sequence", "A synthesiser plays the notes of a chord one after another in a fast, repeating pattern. It creates constant motion and drives the beat forward."],
     ["Arpeggiovaná sekvence", "Syntezátor hraje tóny akordu jeden po druhém v rychlém, opakujícím se vzoru. Vytváří neustálý pohyb a žene beat dopředu."],
     ["Arpeggio-Sequenz", "Ein Synthesizer spielt die Töne eines Akkords nacheinander in einem schnellen, wiederkehrenden Muster. Das erzeugt ständige Bewegung und treibt den Beat voran."]),
   "m-pluck": op(
     ["Marimba / pluck motif", "Short, bouncy notes that sound plucked or tapped, like a marimba (a wooden xylophone). Light, rhythmic and playful."],
-    ["Motiv marimby / plucku", "Krátké, pružné tóny, které znějí jako drnknutí nebo ťuknutí – třeba marimba (dřevěný xylofon). Lehké, rytmické a hravé."],
+    ["Motiv marimby / drnkaných tónů", "Krátké, pružné tóny, které znějí jako drnknutí nebo ťuknutí – třeba marimba (dřevěný xylofon). Lehké, rytmické a hravé."],
     ["Marimba-/Pluck-Motiv", "Kurze, federnde Töne, die gezupft oder angeschlagen klingen, etwa wie eine Marimba (ein Holzxylofon). Leicht, rhythmisch und verspielt."]),
   "m-pad-melody": op(
     ["Slow pad melody", "A slow melody of long, held notes that grows out of soft background synth layers (pads). Calm and atmospheric rather than catchy."],
@@ -252,7 +252,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
     ["FM-Glocken", "Gläserne, funkelnde digitale Glockenklänge. Klar und etwas kühl – sie setzen sich im Mix durch und eignen sich für eingängige Melodien."]),
   "i-choir": op(
     ["Choir", "A group of voices singing long notes or short accents, without lyrics. Epic, moving or eerie, depending on the beat."],
-    ["Sbor", "Skupina hlasů, která zpívá dlouhé tóny nebo krátké akcenty, beze slov. Podle beatu epický, dojemný nebo tajemný."],
+    ["Sbor", "Skupina hlasů, která zpívá dlouhé tóny nebo krátké akcenty, beze slov. Podle beatu epická, dojemná nebo tajemná."],
     ["Chor", "Eine Gruppe von Stimmen, die lange Töne oder kurze Akzente singt, ohne Text. Je nach Beat episch, berührend oder unheimlich."]),
   "i-electric-guitar": op(
     ["Electric guitar", "An electric guitar, either clean and shimmering or crunchy and distorted. Adds a rock edge or the feel of a band."],
@@ -275,9 +275,9 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
     ["Harfa", "Třpytivé tóny harfy, které se přelévají nahoru a dolů. Elegantní, snová a trochu pohádková."],
     ["Harfe", "Glitzernde Harfentöne, die auf- und abperlen. Elegant, verträumt und ein bisschen märchenhaft."]),
   "i-log-drum": op(
-    ["Log drum", "A deep, woody drum that plays notes like a bass – the signature sound of amapiano. Bouncy and percussive."],
-    ["Log drum (dřevěný buben)", "Hluboký, dřevitý buben, který hraje tóny jako basa – typický zvuk amapiana. Pružný a perkusivní."],
-    ["Log Drum", "Eine tiefe, holzige Trommel, die Töne wie ein Bass spielt – der typische Amapiano-Sound. Federnd und perkussiv."]),
+    ["Log drum", "A deep, bouncy, slightly woody bass sound that plays pitched notes – the signature low end of amapiano. Percussive rather than a long 808."],
+    ["Log drum (basový zvuk amapiana)", "Hluboký, pružný basový zvuk s dřevitým nádechem, který hraje tóny – typická basa amapiana. Spíš perkusivní než dlouhá 808."],
+    ["Log Drum", "Ein tiefer, federnder Bassklang mit holziger Färbung, der Töne spielt – der typische Amapiano-Bass. Eher perkussiv als eine lange 808."]),
 
   /* ---------- 05 Drum character ---------- */
   "d-rolling-hats": op(
@@ -288,7 +288,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
   "d-punchy-kick-clap": op(
     ["Punchy kick and layered clap", "A tight, dry kick drum and a thick clap layered with the snare on the third beat. Simple, punchy and clear."],
     ["Úderný kopák a vrstvený clap", "Pevný, suchý kopák a plný clap vrstvený s virblem na třetí dobu. Jednoduché, úderné a zřetelné."],
-    ["Knackige Kick und gelayerter Clap", "Eine straffe, trockene Kick und ein voller Clap, auf Zählzeit drei mit der Snare geschichtet. Einfach, druckvoll und klar."]),
+    ["Knackiger Kick und gelayerter Clap", "Ein straffer, trockener Kick und ein voller Clap, auf Zählzeit drei mit der Snare geschichtet. Einfach, druckvoll und klar."]),
   "d-drill-slides": op(
     ["Drill bounce", "Snares that land in unexpected places and hi-hats in groups of three, giving a choppy, bouncing rhythm. The signature groove of drill."],
     ["Drillový bounce", "Virbly dopadají na nečekaná místa a hi-haty hrají ve trojicích, takže vzniká trhaný, poskakující rytmus. Charakteristický groove drillu."],
@@ -304,7 +304,7 @@ export const OPTIONS_A: Record<string, OptionCopy> = {
   "d-four-floor": op(
     ["Four-on-the-floor", "A steady kick drum on every single beat – the heartbeat of house and dance music. Easy to dance to."],
     ["Four-on-the-floor (kopák na každou dobu)", "Pravidelný kopák na každou dobu – tep house a taneční hudby. Snadno se na to tančí."],
-    ["Four-on-the-Floor", "Eine gleichmäßige Kick auf jedem einzelnen Schlag – der Herzschlag von House und Dance. Perfekt zum Tanzen."]),
+    ["Four-on-the-Floor", "Ein gleichmäßiger Kick auf jedem einzelnen Schlag – der Herzschlag von House und Dance. Perfekt zum Tanzen."]),
   "d-breakbeat": op(
     ["Chopped breakbeats", "Fast drum loops taken from old funk records, cut up and rearranged. Busy, energetic and full of movement, typical of drum & bass and jungle."],
     ["Rozsekané breakbeaty", "Rychlé smyčky bicích ze starých funkových desek, rozstříhané a znovu poskládané. Hutné, energické a plné pohybu – typické pro drum & bass a jungle."],
