@@ -22,8 +22,51 @@ export function optionDemonstrates(id: string, fallback: string, l: Locale): str
 
 /** Czech writes list items after the first in lower case ("noční, melancholická"); acronyms such as FM or UK stay. */
 const lowerItem = (x: string) => (/^\p{Lu}\p{Ll}/u.test(x) ? x[0]!.toLowerCase() + x.slice(1) : x);
+
+/**
+ * German keeps nouns, note names, genres and instrument names capitalised. Only a label whose first word is
+ * an adjective, participle, article or similar is lowercased inside running text ("Nächtlich, melancholisch").
+ * First words are matched exactly as written in the DE label (a trailing comma is ignored).
+ */
+export const DE_KEEP_CAPITALISED: ReadonlySet<string> = new Set([
+  "Melodie", "Lo-Fi", "Rage", "UK", "Boom-Bap", "Alternative", "Afro-Fusion", "Amapiano", "Deep", "Drum", "Synthwave",
+  "Cinematic", "Ambient", "Drums", "Klavier-Ostinato", "Vocal-Chop-Hook", "Streicherthema", "Rhodes-Akkordmelodie",
+  "Arpeggio-Sequenz", "Marimba-/Pluck-Motiv", "Felt", "Nylongitarre", "Streicherensemble", "Rhodes-E-Piano",
+  "Supersaw-Synths", "Bläsersektion", "Gospel-Orgel", "FM-Glocken", "Chor", "E-Gitarre", "Kalimba", "Modularsynth-Texturen",
+  "Flöte", "Harfe", "Log", "Drill-Bounce", "Four-on-the-Floor", "Afro-Percussion", "Live-Schlagzeug", "Gated", "Rimshot-",
+  "Glitch-Mikroschnitte", "Live-E-Bass", "Reese-Bass", "Log-Drum-Bass", "Kontrabass", "Plucky", "Wobble-/LFO-Bass",
+  "Terzen-Harmonisierung", "Arpeggio", "Streicher-Swells", "Bass", "Instrumentwechsel", "Unisono-Riff", "c-Moll",
+  "E-Phrygisch", "D-Dorisch", "a-Moll", "F-Dur", "G-Lydisch", "Zwei-Akkord-Vamp", "Orgelpunkt", "Gospel-Harmonien",
+  "A-Mixolydisch", "f-Moll-Nonakkorde", "80er-Vintage-Glanz", "Club-Punch", "Rückwärts-Becken-Riser", "Tape-Stop-Übergänge",
+  "Sub-Drops", "Filter-Sweeps", "Glitch-Stotterer", "Band-Leiern", "Ping-Pong-Delays", "Beat-Switch", "Build-up",
+  "Strophe/Hook-Struktur", "Kaltstart", "Höhepunkt", "Terrassendynamik", "Sidechain-Pumpen", "Tiefenstaffelung",
+  "Radiolänge", "Platz", "Kurzformat", "Frage", "Regen-", "Sonstiges",
+]);
+export const DE_LOWERCASE_FIRST: ReadonlySet<string> = new Set([
+  "Dunkler", "Organischer", "Intim", "Analoger", "Filmische", "Filmischer", "Lange", "Warme", "Klare", "Tiefer",
+  "Melodischer", "Experimentelle", "Nächtlich", "Melancholisch", "Bedrohlich", "Euphorisch", "Verträumt", "Triumphal",
+  "Kühl", "Warm", "Spannungsgeladen", "Hypnotisch", "Sinnlich", "Aggressiv", "Verspielt", "Spirituell", "Verstimmtes",
+  "Cleanes", "Luftige", "Gechopptes", "Langsame", "Rauchiges", "Synkopierte", "Analoge", "Rollende", "Knackiger",
+  "Staubiger", "Sparsam", "Gechoppte", "Wuchtig", "Swingender", "Gleitende", "Kurze", "Cleaner", "Saturierter",
+  "Minimaler", "Orchestrale", "Sanfte", "Gelayerte", "Eine", "Rhythmische", "Sich", "Jazzige", "Modale", "Chromatisch",
+  "Dunkel", "Luftig", "Rau", "Poliert", "Dunstig", "Digital", "Gefilterte", "Granulare", "Gepitchte", "Organische",
+  "Atmosphärisches", "Reduzierter", "Finale", "Gefiltertes", "Loop-basiert", "Melodische", "Ausgedehntes",
+  "DJ-freundliches", "Langsamer", "Konstanter", "Explosiv", "Minimal", "Ein", "Zwei", "Groß", "Gleichmäßiger", "Von",
+  "Unberechenbar", "Durchgehend", "Saubere", "Sub-betont", "Breite", "Fokussierter", "Schmal", "Laut", "Dynamisch",
+  "Nur", "Den", "Straff", "Experimenteller", "Loopbar", "DJ-tauglich", "Sync-/medientauglich", "Menschliches", "Exakt",
+  "Keine",
+]);
+const firstWord = (x: string) => (x.split(" ")[0] ?? "").replace(/,$/, "");
+function lowerItemDe(x: string): string {
+  const w = firstWord(x);
+  if (DE_KEEP_CAPITALISED.has(w) || !DE_LOWERCASE_FIRST.has(w)) return x;
+  // "DJ-freundliches" starts with an acronym and stays as written.
+  return /^\p{Lu}\p{Ll}/u.test(x) ? x[0]!.toLowerCase() + x.slice(1) : x;
+}
+const lowerFor = (x: string, l: Locale) => (l === "cs" ? lowerItem(x) : l === "de" ? lowerItemDe(x) : x);
+
 function joinList(parts: string[], l: Locale): string {
-  return (l === "cs" ? parts.map((x, i) => (i === 0 ? x : lowerItem(x))) : parts).join(", ");
+  return parts.map((x, i) => (i === 0 ? x : lowerFor(x, l))).join(", ");
 }
 
 /** Localised version of blueprint's describeField(): labels by option id, the user's own words untouched. */
@@ -58,7 +101,8 @@ function names(fields: Record<CategoryId, BlueprintField>, c: CategoryId, max: n
   if (!parts.length && v.manual) parts.push(v.manual.text);
   return joinList(parts, l);
 }
-const lower = (s: string, l: Locale) => (l === "cs" && s ? lowerItem(s) : s);
+/** A value after a colon in running text ("Stimmung: nächtlich, melancholisch"). */
+const lower = (s: string, l: Locale) => (s ? lowerFor(s, l) : s);
 
 /**
  * Section A (Production Identity) rebuilt for CS/DE from the version's blueprint snapshot.
@@ -80,14 +124,14 @@ export function productionIdentity(
   const bass = names(fields, "bass", 1, l);
   const core = l === "cs"
     ? [lead && `hlavní melodie: ${lower(lead, l)}`, drums && `bicí: ${lower(drums, l)}`, bass && `basy: ${lower(bass, l)}`]
-    : [lead && `Leitmelodie: ${lead}`, drums && `Drums: ${drums}`, bass && `Bass: ${bass}`];
+    : [lead && `Leitmelodie: ${lower(lead, l)}`, drums && `Drums: ${lower(drums, l)}`, bass && `Bass: ${lower(bass, l)}`];
   const coreParts = core.filter(Boolean) as string[];
   if (coreParts.length) out.push(`${l === "cs" ? "Základ" : "Kern"} – ${coreParts.join("; ")}.`);
   const atmos = names(fields, "atmosphere", 3, l);
   const prod = names(fields, "productionAesthetic", 1, l);
   const mood = l === "cs"
     ? [atmos && `nálada: ${lower(atmos, l)}`, prod && `zvuk: ${lower(prod, l)}`]
-    : [atmos && `Stimmung: ${atmos}`, prod && `Klang: ${prod}`];
+    : [atmos && `Stimmung: ${lower(atmos, l)}`, prod && `Klang: ${lower(prod, l)}`];
   const moodParts = mood.filter(Boolean) as string[];
   if (moodParts.length) out.push(`${l === "cs" ? "Charakter" : "Charakter"} – ${moodParts.join("; ")}.`);
   if (opts.references) {
