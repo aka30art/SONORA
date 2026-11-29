@@ -7,6 +7,8 @@
  *   SONORA_URL=https://aka30art.github.io/SONORA/ pnpm e2e:ui   # live GitHub Pages
  * Uses playwright-core with a locally installed Chrome/Chromium (CHROME_PATH, default /usr/bin/google-chrome).
  * Screenshots are written to tests/e2e/output/.
+ * Q1 lists every main genre, Q2 the sub-genres of the locked main; "Show different options" gives a
+ * fresh set without using a question; after Confirm the next question's heading is in the viewport.
  * The last part switches the UI to Czech and German and checks that the SUNO prompt stays English.
  * On the static build it first loads data left by the old browser-accounts build and checks that every
  * project is shown with no sign-in and can be deleted. At the end it deletes a project through the UI (EN/CS/DE confirm).
@@ -50,19 +52,49 @@ await page.waitForURL(/\/studio\/?\?id=/);
 await page.getByTestId("options").waitFor();
 ok(`legacy /studio/${sid} link redirected and loaded`);
 await page.screenshot({ path: `${out}02-question-1.png`, fullPage: true });
-const enSummary = (await page.getByTestId("option-g-dark-trap").getByTestId("option-summary").textContent()) ?? "";
+const mainCards = await page.locator('[data-testid^="option-mg-"]').count();
+mainCards === 30 ? ok("Q1 lists all 30 main genres") : fail(`Q1 lists ${mainCards} main genres`);
+const enSummary = (await page.getByTestId("option-mg-trap").getByTestId("option-summary").textContent()) ?? "";
 const enWords = enSummary.trim().split(/\s+/).length;
 enWords >= 25 && enWords <= 45 ? ok(`EN card explanation is ${enWords} words`) : fail(`EN card explanation has ${enWords} words`);
 
-const PICK = { genre: ["g-dark-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"], drums: ["d-punchy-kick-clap", "d-rolling-hats", "d-rimshot-shaker"], melodicIdentity: ["m-bell-motif"], bass: ["b-long-808", "b-saturated-sub"], atmosphere: ["a-nocturnal", "a-melancholic"], arrangement: ["ar-atmos-intro", "ar-drums-hook", "ar-mid-breakdown"], soundDesign: ["s-vinyl", "s-risers", "s-tape-stop"], harmony: ["h-aeolian"], productionAesthetic: ["p-warm-tape"], melodicArrangement: ["ma-counter-piano"], mixing: ["x-clean-transients", "x-wide-top"], energy: ["e-peak-release"], finalDirection: ["f-instrumental-only"] };
+const headingInView = async () => {
+  const box = await page.getByTestId("question-section").locator("h2").boundingBox();
+  return box && box.y >= 0 && box.y < 160 ? box.y : null;
+};
+const tail2 = () => page.getByTestId("options").evaluate((el) => [...el.children].slice(-2).map((c) => c.getAttribute("data-testid")));
+const optionIds = () => page.getByTestId("options").evaluate((el) => [...el.querySelectorAll(":scope > button[data-testid^='option-']")].map((c) => c.getAttribute("data-testid")).filter((t) => t !== "option-refresh"));
+const PICK = { genre: ["mg-trap"], subgenre: ["g-dark-trap", "sg-cinematic-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"], drums: ["d-punchy-kick-clap", "d-rolling-hats", "d-rimshot-shaker"], melodicIdentity: ["m-bell-motif"], bass: ["b-long-808", "b-saturated-sub"], atmosphere: ["a-nocturnal", "a-melancholic"], arrangement: ["ar-atmos-intro", "ar-drums-hook", "ar-mid-breakdown"], soundDesign: ["s-vinyl", "s-risers", "s-tape-stop"], harmony: ["h-aeolian"], productionAesthetic: ["p-warm-tape"], melodicArrangement: ["ma-counter-piano"], mixing: ["x-clean-transients", "x-wide-top"], energy: ["e-peak-release"], finalDirection: ["f-instrumental-only"] };
 const ORDER = Object.keys(PICK);
 for (let i = 0; i < 15; i++) {
   if (!(await page.getByTestId("options").isVisible().catch(() => false))) break;
   const number = await page.getByTestId("question-number").textContent();
   const cards = await page.locator('[data-testid^="option-"]').count();
   if (cards < 13) fail(`${number}: only ${cards} cards`);
-  const lastId = await page.locator('[data-testid^="option-"]').last().getAttribute("data-testid");
+  const [beforeLast, lastId] = await tail2();
   if (lastId !== "option-manual") fail(`${number}: manual option not last`);
+  if (beforeLast !== "option-refresh") fail(`${number}: refresh card is not just before Other (${beforeLast})`);
+  if (i === 3) {
+    // "Show different options" on a later question: same question, same count, a fresh set.
+    const counter = await page.getByTestId("question-counter").textContent();
+    const before = await optionIds();
+    await page.getByTestId("option-refresh").scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${out}refresh-before.png` });
+    await page.getByTestId("option-refresh").click();
+    await page.getByTestId("refresh-note").waitFor();
+    const after = await optionIds();
+    const fresh = after.filter((x) => !before.includes(x)).length;
+    const same = (await page.getByTestId("question-number").textContent()) === number && (await page.getByTestId("question-counter").textContent()) === counter;
+    same && fresh > 0 && (await tail2())[1] === "option-manual" ? ok(`${number}: refresh showed ${fresh} new options; same question, counter still ${counter}, Other last`) : fail(`${number}: refresh wrong (fresh ${fresh}, same ${same})`);
+    (await headingInView()) !== null ? ok(`${number}: after refresh the question heading is at the top`) : fail(`${number}: refresh left the heading off screen`);
+    await page.screenshot({ path: `${out}refresh-after.png` });
+    // Keep the scripted path: refresh until this category's picks are back on the page.
+    const cat = ORDER.find((c) => PICK[c].some((id) => before.includes(`option-${id}`)));
+    for (let r = 0; cat && r < 8 && !(await page.getByTestId(`option-${PICK[cat][0]}`).count()); r++) {
+      await page.getByTestId("option-refresh").click();
+      await page.waitForTimeout(250);
+    }
+  }
   let picked = false;
   for (const cat of ORDER) {
     for (const id of PICK[cat]) {
@@ -75,8 +107,22 @@ for (let i = 0; i < 15; i++) {
   await page.waitForTimeout(150);
   if (await page.getByTestId("confirm").isDisabled()) fail(`${number}: confirm disabled after selection`);
   if (i === 0) await page.screenshot({ path: `${out}03-pending.png`, fullPage: true });
+  await page.getByTestId("confirm").scrollIntoViewIfNeeded();
   await page.getByTestId("confirm").click();
   await page.waitForTimeout(300);
+  if (await page.getByTestId("question-section").count()) {
+    const y = await headingInView();
+    y !== null ? (i < 2 || i === 14 ? ok(`after Confirm on ${number}: next heading at y=${Math.round(y)} in the viewport`) : null) : fail(`after Confirm on ${number}: next heading not at the top of the viewport`);
+    if (i === 0) {
+      await page.screenshot({ path: `${out}viewport-after-confirm.png` });
+      const subs = await page.locator('[data-testid^="option-g-"], [data-testid^="option-sg-"]').count();
+      (await page.getByTestId("option-g-dark-trap").count()) && subs >= 12 ? ok(`Q2 after Trap shows ${subs} Trap sub-genres`) : fail(`Q2 after Trap shows ${subs} sub-genres`);
+      await page.screenshot({ path: `${out}q2-trap-subgenres.png`, fullPage: true });
+    }
+  } else {
+    const box = await page.getByTestId("studio-main").boundingBox();
+    box && box.y >= -20 && box.y < 160 ? ok("questioning finished: the review is scrolled to the top") : fail(`review not at the top (y=${box?.y})`);
+  }
 }
 await page.screenshot({ path: `${out}04-blueprint-review.png`, fullPage: true });
 await page.getByTestId("build-prompt").click();
@@ -111,7 +157,7 @@ await page.screenshot({ path: `${out}07-reference-analysis.png`, fullPage: true 
 await page.getByTestId("keep-traits").click();
 await page.getByTestId("options").waitFor();
 await page.screenshot({ path: `${out}08-reference-question.png`, fullPage: true });
-(await page.getByTestId("option-g-dark-trap").count()) ? fail("Reference-Led asked genre first") : ok("Reference-Led did not ask genre first");
+(await page.locator('[data-testid^="option-mg-"]').count()) ? fail("Reference-Led asked main genre after the analysis was kept") : ok("Reference-Led did not ask genre first (analysis first, kept traits)");
 for (let i = 0; i < 15; i++) {
   if (!(await page.getByTestId("options").isVisible().catch(() => false))) break;
   await page.locator('[data-testid^="option-"]').first().click();
@@ -146,7 +192,7 @@ const LANGS = {
   cs: { html: "cs", nav: "Nový beat", confirm: "Potvrdit a zamknout", commands: "Příkazy", qc: "KONTROLA KVALITY", copy: "Kopírovat prompt" },
   de: { html: "de", nav: "Neuer Beat", confirm: "Bestätigen und sperren", commands: "Befehle", qc: "QUALITÄTSKONTROLLE", copy: "Prompt kopieren" },
 };
-const ENGLISH_CHROME = ["Confirm and lock", "Skip question", "Blueprint review", "Single choice", "Recommended", "Commands", "Prompt Desk", "Copy prompt", "Production Identity", "Producer's Final Notes", "recommended.", "Previously locked"];
+const ENGLISH_CHROME = ["Confirm and lock", "Skip question", "Blueprint review", "Single choice", "Recommended", "Commands", "Prompt Desk", "Copy prompt", "Production Identity", "Producer's Final Notes", "recommended.", "Previously locked", "Show different options"];
 const leftovers = async () => { const body = (await page.locator("main").innerText()).replace(/Characters: [\d,]+ \/ 1,000/g, ""); return ENGLISH_CHROME.filter((w) => body.includes(w)); };
 await page.goto(BASE);
 await page.screenshot({ path: `${out}lang-en-start.png`, fullPage: true });
@@ -163,12 +209,16 @@ for (const [l, x] of Object.entries(LANGS)) {
   const rail = (await page.getByRole("navigation").filter({ has: page.getByTestId("cmd-reset") }).innerText());
   const qcLabel = await page.getByTestId("cmd-quality-control").textContent();
   rail.toLowerCase().includes(x.commands.toLowerCase()) && qcLabel === x.qc ? ok(`${l}: command rail translated (test ids unchanged)`) : fail(`${l}: command rail not translated`);
-  const summary = (await page.getByTestId("option-g-dark-trap").getByTestId("option-summary").textContent()) ?? "";
+  const lMains = await page.locator('[data-testid^="option-mg-"]').count();
+  lMains === 30 ? ok(`${l}: Q1 lists all 30 main genres`) : fail(`${l}: Q1 lists ${lMains}`);
+  const refreshText = await page.getByTestId("option-refresh").innerText();
+  !/Show different options/.test(refreshText) ? ok(`${l}: refresh card “${refreshText.split("\n")[0]}”`) : fail(`${l}: refresh card in English`);
+  const summary = (await page.getByTestId("option-mg-trap").getByTestId("option-summary").textContent()) ?? "";
   summary && summary !== enSummary && summary.split(/\s+/).length >= 20 ? ok(`${l}: plain-language card copy (${summary.split(/\s+/).length} words): “${summary.slice(0, 70)}…”`) : fail(`${l}: card copy missing or English`);
   const confirmText = await page.getByTestId("confirm").textContent();
   confirmText === x.confirm ? ok(`${l}: “${confirmText}” button`) : fail(`${l}: confirm button reads “${confirmText}”`);
   await page.screenshot({ path: `${out}lang-${l}-q1.png`, fullPage: true });
-  await page.getByTestId("option-g-dark-trap").click();
+  await page.getByTestId("option-mg-trap").click();
   await page.waitForTimeout(200);
   await page.getByTestId("confirm").click();
   await page.locator('[data-testid="bp-genre"][data-status="confirmed"]').waitFor().then(() => ok(`${l}: Confirm still locks the field`), () => fail(`${l}: Confirm did not lock`));

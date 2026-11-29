@@ -3,7 +3,9 @@
  * Scripted end-to-end sessions against a running SONORA server (default http://localhost:3000).
  *   pnpm dev   (in another terminal)
  *   pnpm e2e
- * 1. Blank Canvas → delivery A–E with a verified prompt in the 850–950 band.
+ * 1. Blank Canvas → Q1 lists every main genre, Q2 the sub-genres of the locked main,
+ *    "Show different options" refreshes without using a question → delivery A–E with a
+ *    verified prompt in the 850–950 band.
  * 2. Reference-Led (song reference) → prompt contains no artist or song name.
  * 3. Prompt Refinement and Prompt Variations on the delivered prompt.
  */
@@ -34,12 +36,18 @@ function checkQuestion(q, seen) {
 }
 
 async function walk(view, pick) {
-  const seen = new Set();
+  const seen = new Set(view.session.openQuestion?.number > 1 ? ["genre"] : []);
   while (view.session.openQuestion) {
     const q = view.session.openQuestion;
     checkQuestion(q, seen);
     const max = q.selection.kind === "single" ? 1 : q.selection.max;
-    const wanted = (pick[q.category] ?? []).filter((id) => q.options.some((o) => o.id === id));
+    let wanted = (pick[q.category] ?? []).filter((id) => view.session.openQuestion.options.some((o) => o.id === id));
+    // A wanted option not on this page: ask for fresh options (does not use up a question).
+    for (let r = 0; r < 4 && (pick[q.category] ?? []).length && wanted.length < pick[q.category].length; r++) {
+      view = await cmd(view.session.id, { type: "REFRESH_OPTIONS", questionId: q.id });
+      check(view.session.questionsAsked === q.number && view.session.openQuestion.id === q.id, `Q${q.number}: refresh keeps the same question and count`);
+      wanted = pick[q.category].filter((id) => view.session.openQuestion.options.some((o) => o.id === id));
+    }
     // Auto-pick the first two options, avoiding the known instrumental/topline contradiction.
     const ids = wanted.length ? wanted : q.options.filter((o) => o.kind === "option" && o.id !== "f-topline-space").slice(0, Math.min(2, max)).map((o) => o.id);
     view = await cmd(view.session.id, { type: "SELECT", questionId: q.id, optionIds: ids });
@@ -53,7 +61,7 @@ async function walk(view, pick) {
 }
 
 const TRAP = {
-  genre: ["g-dark-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"],
+  genre: ["mg-trap"], subgenre: ["g-dark-trap", "sg-cinematic-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"],
   drums: ["d-punchy-kick-clap", "d-rolling-hats", "d-rimshot-shaker"], melodicIdentity: ["m-bell-motif"], bass: ["b-long-808", "b-saturated-sub"],
   atmosphere: ["a-nocturnal", "a-melancholic"], arrangement: ["ar-atmos-intro", "ar-drums-hook", "ar-mid-breakdown"], soundDesign: ["s-vinyl", "s-risers", "s-tape-stop"],
   harmony: ["h-aeolian"], productionAesthetic: ["p-warm-tape"], melodicArrangement: ["ma-counter-piano"], mixing: ["x-clean-transients", "x-wide-top"],
@@ -77,8 +85,29 @@ console.log(`SONORA e2e against ${BASE}`);
 console.log("\n1. Blank Canvas session");
 let blank = await api("/api/sessions", { text: "", mode: "blank_canvas", projectName: "E2E — Blank Canvas trap" });
 check(blank.session.startingMode === "blank_canvas", "mode: Blank Canvas");
-check(blank.session.openQuestion?.category === "genre", "first question is the broad genre question");
+check(blank.session.openQuestion?.category === "genre", "first question is the main genre question");
 check(blank.blueprint.length === 0, "nothing assumed: blueprint empty");
+const mains = blank.session.openQuestion.options.filter((o) => o.kind === "option");
+check(mains.length === 30 && mains.every((o) => o.id.startsWith("mg-")), `Q1 lists all ${mains.length} main genres`);
+{
+  const q1 = blank.session.openQuestion;
+  const r = await cmd(blank.session.id, { type: "REFRESH_OPTIONS", questionId: q1.id });
+  const q = r.session.openQuestion;
+  check(q.id === q1.id && r.session.questionsAsked === 1, "Q1 refresh: same question, question count unchanged");
+  check(q.options.map((o) => o.id).join() !== q1.options.map((o) => o.id).join() && q.options.at(-1).kind === "manual", "Q1 refresh: new order, Other still last");
+  blank = await cmd(blank.session.id, { type: "SELECT", questionId: q.id, optionIds: ["mg-trap"] });
+  blank = await cmd(blank.session.id, { type: "CONFIRM" });
+  const q2 = blank.session.openQuestion;
+  check(q2?.category === "subgenre", "Q2 is the sub-genre question");
+  const subs = q2.options.filter((o) => o.kind === "option");
+  console.log(`  Trap sub page: ${subs.map((o) => o.id).join(", ")}`);
+  check(subs.length >= 12, `Q2 shows ${subs.length} Trap sub-genres`);
+  const r2 = await cmd(blank.session.id, { type: "REFRESH_OPTIONS", questionId: q2.id });
+  const fresh = r2.session.openQuestion.options.filter((o) => o.kind === "option").map((o) => o.id);
+  check(fresh.some((id) => !subs.some((o) => o.id === id)), `Q2 refresh shows sub-genres not seen before (${fresh.filter((id) => !subs.some((o) => o.id === id)).length} new)`);
+  check(r2.session.questionsAsked === 2, "Q2 refresh did not use a question");
+  blank = r2;
+}
 blank = await walk(blank, TRAP);
 blank = await cmd(blank.session.id, { type: "SUNO_PROMPT" });
 const n1 = checkDelivery(blank, "Blank");
@@ -92,7 +121,8 @@ console.log("3. Refinement and variations on the blank-canvas prompt");
 const v1 = blank.lastDelivery.versionId;
 let ref1 = await cmd(blank.session.id, { type: "PROMPT_REFINEMENT", parentVersionId: v1, symptoms: ["weak-drums"] });
 const lockedOthers = Object.values(ref1.session.fields).filter((f) => f.state === "locked").length;
-check(lockedOthers === 13, `refinement reopened drums + tempo only; ${lockedOthers} other locks preserved`);
+const lockedBefore = Object.values(blank.session.fields).filter((f) => f.state === "locked").length;
+check(lockedOthers === lockedBefore - 2, `refinement reopened drums + tempo only; ${lockedOthers} other locks preserved`);
 ref1 = await cmd(blank.session.id, { type: "ACCEPT_RECOMMENDATIONS", categories: ["drums", "tempo"] });
 ref1 = await cmd(blank.session.id, { type: "SUNO_PROMPT" });
 const v2 = ref1.versions.find((v) => v.id === ref1.lastDelivery.versionId);
@@ -107,7 +137,7 @@ check(ref.session.openQuestion === null, "reference analysed before any question
 check(Object.values(ref.session.fields).every((f) => f.state !== "locked"), "initial direction is recommendations only");
 check(ref.session.fields.arrangement.recommendation?.value.selections[0].optionId === "ar-beat-switch", "song-level trait (beat switch) used");
 ref = await cmd(ref.session.id, { type: "ACCEPT_RECOMMENDATIONS", categories: "all" });
-check(ref.session.openQuestion && ref.session.openQuestion.category !== "genre", `first question refines (${ref.session.openQuestion?.category}), not genre`);
+check(ref.session.openQuestion && !["genre", "subgenre"].includes(ref.session.openQuestion.category), `first question refines (${ref.session.openQuestion?.category}), not genre`);
 ref = await walk(ref, { __manual: { melodicIdentity: "like Travis Scott on MY EYES", instrumentation: "La Flame style keys" } });
 ref = await cmd(ref.session.id, { type: "SUNO_PROMPT" });
 checkDelivery(ref, "Reference");

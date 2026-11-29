@@ -1,0 +1,246 @@
+## subgenre
+@sg-indie-rock mains=mg-rock tags=organic
+Indie rock | Jangly or fuzzy guitars, live drums and a raw, independent feel. | indie rock | indie rock
+en: Guitar band music with jangly or fuzzy guitars, punchy live drums and a slightly raw, independent feel rather than a glossy studio sheen. || Pick it for honest, energetic, guitar-led tracks.
+cs: Indie rock | Kytarová kapelová hudba s cinkavými nebo fuzzovými kytarami, údernými živými bicími a lehce syrovým, nezávislým pocitem místo lesklého studiového lesku. || Vyberte pro upřímné, energické kytarové skladby.
+de: Indie-Rock | Gitarrenbandmusik mit klingelnden oder fuzzigen Gitarren, knackigen Live-Drums und leicht rohem, unabhängigem Gefühl statt glänzendem Studio-Schliff. || Wählen Sie dies für ehrliche, energiegeladene, gitarrengeführte Tracks.
+
+@sg-alt-rock mains=mg-rock tags=organic
+Alternative rock | 90s-style alt-rock with quiet verses and loud, crunchy choruses. | alternative rock | alt-rock
+en: 1990s-style alternative rock with moody, quieter verses that explode into loud, crunchy guitar choruses, driven by big live drums. || Pick it for dynamic, emotional, guitar-heavy tracks.
+cs: Alternativní rock | Alternativní rock ve stylu 90. let s náladovými, tiššími slokami, které explodují do hlasitých, chrupavých kytarových refrénů, hnaný velkými živými bicími. || Vyberte pro dynamické, emotivní skladby plné kytar.
+de: Alternative Rock | Alternative Rock im Stil der 1990er mit stimmungsvollen, leiseren Strophen, die in laute, knusprige Gitarrenrefrains explodieren, angetrieben von großen Live-Drums. || Wählen Sie dies für dynamische, emotionale, gitarrenlastige Tracks.
+
+@sg-post-punk mains=mg-rock,mg-electronic tags=dark
+Post-punk | Dark, angular guitars, driving bass and cold, tight drums. | post-punk | post-punk
+en: Dark, angular music with sharp, chorus-drenched guitars, a driving, melodic bass, tight, cold drums and a moody, nervous energy. || Pick it for brooding, edgy, rhythmic band tracks.
+cs: Post-punk | Temná, hranatá hudba s ostrými kytarami zalitými chorusem, hnací melodickou basou, těsnými, chladnými bicími a náladovou, nervózní energií. || Vyberte pro zádumčivé, ostré, rytmické kapelové skladby.
+de: Post-Punk | Dunkle, kantige Musik mit scharfen, chorusgetränkten Gitarren, treibendem, melodischem Bass, engen, kalten Drums und stimmungsvoller, nervöser Energie. || Wählen Sie dies für grüblerische, kantige, rhythmische Band-Tracks.
+
+@sg-shoegaze mains=mg-rock tags=soft,wide
+Shoegaze | Walls of blurry, distorted guitars and buried, dreamy vocals. | shoegaze | shoegaze
+en: Huge walls of blurry, effects-soaked guitars with dreamy vocals buried deep in the mix. Loud and soft at the same time, like a warm wave of noise. || Pick it for overwhelming, dreamy, textured tracks.
+cs: Shoegaze | Obrovské stěny rozmazaných kytar nasáklých efekty se snovým zpěvem pohřbeným hluboko v mixu. Hlasité a měkké zároveň, jako hřejivá vlna hluku. || Vyberte pro pohlcující, snové skladby plné textur.
+de: Shoegaze | Riesige Wände aus verschwommenen, effektgetränkten Gitarren mit verträumten Vocals tief im Mix. Laut und weich zugleich, wie eine warme Welle aus Lärm. || Wählen Sie dies für überwältigende, verträumte, texturreiche Tracks.
+
+@sg-grunge mains=mg-rock tags=aggressive,organic
+Grunge | Sludgy, distorted guitars and heavy, brooding 90s Seattle drums. | grunge | grunge
+en: The heavy early-1990s Seattle sound: sludgy, distorted guitars, pounding drums, brooding verses and explosive, angst-filled choruses that hit hard. || Pick it for raw, heavy, emotional rock.
+cs: Grunge | Těžký zvuk Seattlu počátku 90. let: kalné, zkreslené kytary, dunící bicí, zádumčivé sloky a výbušné refrény plné úzkosti. || Vyberte pro syrový, těžký a emotivní rock.
+de: Grunge | Der schwere Seattle-Sound der frühen 1990er: schlammige, verzerrte Gitarren, stampfende Drums, grüblerische Strophen und explosive, angstgeladene Refrains. || Wählen Sie dies für rohen, schweren, emotionalen Rock.
+
+@sg-punk mains=mg-rock tags=fast,aggressive
+Punk rock | Fast, short, loud three-chord songs with raw energy. | punk rock | punk
+en: Fast, short and loud rock built on simple power chords, fast, driving drums and raw, rebellious energy, with no polish at all. || Pick it for energetic, rebellious, no-frills tracks.
+cs: Punk rock | Rychlý, krátký a hlasitý rock postavený na jednoduchých power akordech, rychlých, hnacích bicích a syrové, rebelské energii, úplně bez uhlazení. || Vyberte pro energické, rebelské skladby bez přikrášlení.
+de: Punkrock | Schneller, kurzer und lauter Rock aus einfachen Powerchords, schnellen, treibenden Drums und roher, rebellischer Energie, ganz ohne Politur. || Wählen Sie dies für energiegeladene, rebellische Tracks ohne Schnörkel.
+
+@sg-post-rock mains=mg-rock,mg-ambient tags=wide,calm
+Post-rock | Instrumental band music that slowly swells into huge climaxes. | instrumental post-rock | post-rock
+en: Instrumental band music that builds slowly from quiet, shimmering guitar patterns into huge, emotional, wall-of-sound climaxes over several minutes. || Pick it for cinematic, emotional, slow-building tracks.
+cs: Post-rock | Instrumentální kapelová hudba, která pomalu graduje z tichých, třpytivých kytarových vzorců do obrovských, emotivních vrcholů se stěnou zvuku. || Vyberte pro filmové, emotivní, pomalu gradující skladby.
+de: Post-Rock | Instrumentale Bandmusik, die sich langsam aus leisen, schimmernden Gitarrenmustern zu riesigen, emotionalen Klangwand-Höhepunkten aufbaut. || Wählen Sie dies für filmische, emotionale, langsam aufbauende Tracks.
+
+@sg-psych-rock mains=mg-rock tags=retro,experimental
+Psychedelic rock | Trippy, fuzzed-out guitars, swirling organs and long jams. | psychedelic rock | psych rock
+en: Trippy rock with fuzzed-out, effects-heavy guitars, swirling organs, phased drums and long, wandering jams. Colourful and mind-bending. || Pick it for hazy, retro, hypnotic band tracks.
+cs: Psychedelický rock | Trippy rock s fuzzovými kytarami plnými efektů, vířícími varhanami, fázovanými bicími a dlouhými, toulavými jamy. Barevný a otevírající mysl. || Vyberte pro zamlžené, retro, hypnotické kapelové skladby.
+de: ~Psychedelischer Rock | Trippiger Rock mit fuzzigen, effektlastigen Gitarren, wirbelnden Orgeln, gephasten Drums und langen, schweifenden Jams. Bunt und bewusstseinserweiternd. || Wählen Sie dies für dunstige, retro, hypnotische Band-Tracks.
+
+@sg-classic-rock mains=mg-rock tags=organic,retro
+Classic rock | 70s guitar riffs, big drums and anthemic choruses. | classic 70s rock | classic rock
+en: The 1970s stadium sound: big, bluesy guitar riffs, powerful live drums, a solid bass groove and anthemic, sing-along choruses. || Pick it for timeless, riff-driven rock.
+cs: Klasický rock | Stadionový zvuk 70. let: velké, bluesové kytarové riffy, silné živé bicí, pevný basový groove a hymnické refrény ke zpívání. || Vyberte pro nadčasový rock hnaný riffy.
+de: ~Klassischer Rock | Der Stadion-Sound der 1970er: große, bluesige Gitarrenriffs, kraftvolle Live-Drums, ein solider Bass-Groove und hymnische Mitsing-Refrains. || Wählen Sie dies für zeitlosen, riffgetriebenen Rock.
+
+@sg-heavy-metal mains=mg-rock tags=aggressive
+Heavy metal | Crushing distorted riffs, double-kick drums and power. | heavy metal | metal
+en: Crushing, heavily distorted guitar riffs, fast double-kick drums and soaring, powerful energy. Loud, dark, dramatic and built on pure power. || Pick it for intense, powerful, headbanging tracks.
+cs: Heavy metal | Drtivé, silně zkreslené kytarové riffy, rychlé bicí se dvěma kopáky a stoupající, silná energie. Hlasitý, temný a dramatický. || Vyberte pro intenzivní, silné skladby na headbanging.
+de: Heavy Metal | Zermalmende, stark verzerrte Gitarrenriffs, schnelle Doublebass-Drums und aufsteigende, kraftvolle Energie. Laut, dunkel und dramatisch. || Wählen Sie dies für intensive, kraftvolle Headbang-Tracks.
+
+@sg-nu-metal mains=mg-rock,mg-hiphop tags=aggressive
+Nu-metal | Downtuned, bouncy riffs with hip-hop grooves and scratching. | nu-metal | nu-metal
+en: Late-1990s metal with downtuned, bouncing guitar riffs, hip-hop drum grooves, DJ scratches and an angry, emotional release in every chorus. || Pick it for heavy, bouncy, rap-rock beats.
+cs: Nu-metal | Metal konce 90. let s podladěnými, poskakujícími kytarovými riffy, hip-hopovými groovy bicích, DJ scratchi a naštvaným, emotivním uvolněním. || Vyberte pro těžké, pružné rap-rockové beaty.
+de: Nu Metal | Metal der späten 1990er mit tiefergestimmten, federnden Gitarrenriffs, Hip-Hop-Drum-Grooves, DJ-Scratches und wütender, emotionaler Entladung. || Wählen Sie dies für schwere, federnde Rap-Rock-Beats.
+
+@sg-emo mains=mg-rock tags=sad
+Emo | Emotional, twinkly or crunchy guitars with heart-on-sleeve energy. | emo rock | emo
+en: Emotional guitar rock with twinkly, clean or crunchy guitars, dynamic drums and heart-on-sleeve energy that swings between fragile and cathartic. || Pick it for raw, emotional, vulnerable band tracks.
+cs: Emo | Emotivní kytarový rock s cinkavými, čistými nebo chrupavými kytarami, dynamickými bicími a energií se srdcem na dlani, která kolísá mezi křehkostí a očistou. || Vyberte pro syrové, emotivní a zranitelné kapelové skladby.
+de: Emo | Emotionaler Gitarrenrock mit klingelnden, cleanen oder knusprigen Gitarren, dynamischen Drums und Herz-auf-der-Zunge-Energie zwischen zerbrechlich und kathartisch. || Wählen Sie dies für rohe, emotionale, verletzliche Band-Tracks.
+
+@sg-pop-punk mains=mg-rock,mg-hyperpop tags=fast,bright
+Pop-punk | Fast punk drums and power chords with big, catchy choruses. | pop-punk | pop-punk
+en: Fast punk drums and bright power-chord guitars carrying big, catchy, sing-along choruses. Youthful, energetic and bittersweet all at once. || Pick it for upbeat, catchy, guitar-driven songs.
+cs: Pop-punk | Rychlé punkové bicí a jasné kytary s power akordy nesoucí velké, chytlavé refrény ke zpívání. Mladistvý, energický a hořkosladký. || Vyberte pro svižné, chytlavé kytarové písně.
+de: Pop-Punk | Schnelle Punk-Drums und helle Powerchord-Gitarren mit großen, eingängigen Mitsing-Refrains. Jugendlich, energiegeladen und bittersüß. || Wählen Sie dies für flotte, eingängige, gitarrengetriebene Songs.
+
+@sg-garage-rock mains=mg-rock tags=organic,retro
+Garage rock | Raw, lo-fi guitar band sound with fuzzy riffs and loose drums. | raw garage rock | garage rock
+en: Raw, lo-fi band music that sounds recorded in a garage, with fuzzy, simple guitar riffs, loose, bashing drums and a scrappy, fun attitude. || Pick it for rough, energetic, retro rock.
+cs: Garage rock | Syrová lo-fi kapelová hudba, která zní jako nahraná v garáži, s fuzzovými, jednoduchými kytarovými riffy, volnými, bušícími bicími a nedbalým, zábavným postojem. || Vyberte pro drsný, energický retro rock.
+de: Garage Rock | Rohe Lo-Fi-Bandmusik, die wie in einer Garage aufgenommen klingt, mit fuzzigen, einfachen Gitarrenriffs, lockeren, polternden Drums und frecher, spaßiger Haltung. || Wählen Sie dies für rauen, energiegeladenen Retro-Rock.
+
+@sg-math-rock mains=mg-rock tags=experimental
+Math rock | Intricate tapped guitars and odd, shifting time signatures. | math rock | math rock
+en: Intricate rock with tapped, interlocking guitar lines, odd and shifting time signatures and precise, busy drums. Clever, bright and complex. || Pick it for technical, unusual, rhythmic tracks.
+cs: Math rock | Spletitý rock s tappingovými, proplétajícími se kytarovými linkami, lichými a měnícími se takty a přesnými, rušnými bicími. Chytrý, jasný a složitý. || Vyberte pro technické, neobvyklé, rytmické skladby.
+de: Math Rock | Kunstvoller Rock mit getappten, ineinandergreifenden Gitarrenlinien, ungeraden und wechselnden Taktarten und präzisen, bewegten Drums. Klug, hell und komplex. || Wählen Sie dies für technische, ungewöhnliche, rhythmische Tracks.
+
+@sg-blues-rock mains=mg-rock,mg-blues tags=organic
+Blues rock | Loud, bluesy guitar riffs and solos over a heavy rock beat. | blues rock | blues rock
+en: Blues scales and bent-note guitar solos turned up loud over a heavy rock beat, with gritty, overdriven tone and swaggering riffs. || Pick it for gritty, soulful, riff-heavy rock.
+cs: Blues rock | Bluesové stupnice a kytarová sóla s ohýbanými tóny nahlas nad těžkým rockovým rytmem, s drsným, přebuzeným tónem a sebevědomými riffy. || Vyberte pro drsný, procítěný rock plný riffů.
+de: Bluesrock | Blues-Tonleitern und Gitarrensoli mit gezogenen Tönen, laut über einem schweren Rock-Beat, mit rauem, übersteuertem Ton und lässigen Riffs. || Wählen Sie dies für rauen, gefühlvollen, riffstarken Rock.
+
+@sg-southern-rock mains=mg-rock,mg-country tags=organic,warm
+Southern rock | Twin guitars, boogie grooves and warm, rootsy swagger. | Southern rock | Southern rock
+en: Rock from the American South with twin lead guitars, boogie-woogie grooves, slide guitar and a warm, rootsy, barroom swagger. || Pick it for warm, raw, road-trip rock.
+cs: Jižanský rock | Rock z amerického Jihu se dvěma sólovými kytarami, boogie-woogie groovy, slide kytarou a hřejivým, kořenovým stylem z hospody. || Vyberte pro hřejivý, syrový rock na cesty.
+de: Southern Rock | Rock aus dem amerikanischen Süden mit doppelten Leadgitarren, Boogie-Woogie-Grooves, Slide-Gitarre und warmem, wurzelechtem Kneipen-Swagger. || Wählen Sie dies für warmen, rohen Roadtrip-Rock.
+
+@sg-idm mains=mg-electronic tags=experimental
+IDM | Intricate, cerebral electronica with detailed, glitchy rhythms. | intricate IDM electronica | IDM
+en: Intricate, thoughtful electronic music with detailed, glitchy and constantly changing rhythms, unusual sounds and melodies made for listening, not dancing. || Pick it for clever, detailed, headphone tracks.
+cs: IDM | Spletitá, přemýšlivá elektronika s detailními, glitchovými a stále se měnícími rytmy, neobvyklými zvuky a melodiemi pro poslech, ne pro tanec. || Vyberte pro chytré, detailní skladby do sluchátek.
+de: IDM | Kunstvolle, durchdachte elektronische Musik mit detailreichen, glitchigen und ständig wechselnden Rhythmen, ungewöhnlichen Klängen und Melodien zum Zuhören statt Tanzen. || Wählen Sie dies für kluge, detailreiche Kopfhörer-Tracks.
+
+@sg-big-beat mains=mg-electronic tags=aggressive,retro
+Big beat | Fat breakbeats, distorted riffs and rock-sized 90s energy. | 90s big beat | big beat
+en: Late-1990s electronic music with fat, chunky breakbeats, distorted synth riffs, sampled guitars and a loud, rock-sized party energy. || Pick it for punchy, swaggering, retro electronic beats.
+cs: Big beat | Elektronika konce 90. let s tlustými, masivními breakbeaty, zkreslenými syntezátorovými riffy, samplovanými kytarami a hlasitou párty energií velikosti rocku. || Vyberte pro úderné, sebevědomé retro elektronické beaty.
+de: Big Beat | Elektronik der späten 1990er mit fetten, wuchtigen Breakbeats, verzerrten Synth-Riffs, gesampelten Gitarren und lauter Party-Energie in Rock-Größe. || Wählen Sie dies für knackige, lässige Retro-Elektronik-Beats.
+
+@sg-chiptune mains=mg-electronic,mg-hyperpop tags=bright,retro
+Chiptune | 8-bit video-game console sounds as the whole instrument kit. | 8-bit chiptune | chiptune
+en: Music made from the bleeps and square waves of old video-game consoles, with fast arpeggios, simple drum noises and bright, playful melodies. || Pick it for retro-gaming, cheerful, pixel-art tracks.
+cs: Chiptune | Hudba ze zvuků pípání a pravoúhlých vln starých herních konzolí, s rychlými arpeggii, jednoduchými zvuky bicích a jasnými, hravými melodiemi. || Vyberte pro veselé skladby jako ze starých her.
+de: Chiptune | Musik aus den Pieptönen und Rechteckwellen alter Videospielkonsolen, mit schnellen Arpeggios, einfachen Drum-Geräuschen und hellen, verspielten Melodien. || Wählen Sie dies für fröhliche Retro-Gaming-Tracks im Pixel-Look.
+
+@sg-darkwave mains=mg-electronic,mg-rock tags=dark,retro
+Darkwave | Cold, gothic 80s synths, drum machines and brooding mood. | gothic darkwave | darkwave
+en: Cold, gothic 1980s-style electronic music with brooding synths, stark drum machines, driving bass and a dark, romantic melancholy. || Pick it for gloomy, stylish, retro night tracks.
+cs: Darkwave | Chladná, gotická elektronika ve stylu 80. let se zádumčivými syntezátory, strohými bicími automaty, hnací basou a temnou, romantickou melancholií. || Vyberte pro ponuré, stylové retro noční skladby.
+de: Darkwave | Kalte, gotische Elektronik im Stil der 1980er mit grüblerischen Synths, kargen Drumcomputern, treibendem Bass und dunkler, romantischer Melancholie. || Wählen Sie dies für düstere, stilvolle Retro-Nacht-Tracks.
+
+@sg-witch-house mains=mg-electronic tags=dark,slow
+Witch house | Slow, occult, reverb-drenched synths with screwed vocals. | witch house | witch house
+en: Slow, occult-sounding electronic music with reverb-drenched synths, heavy, dragging beats and pitched-down, ghostly vocals. Eerie, haunted and hypnotic throughout. || Pick it for spooky, slow, atmospheric tracks.
+cs: Witch house | Pomalá elektronika s okultním nádechem, syntezátory zalitými dozvukem, těžkými, vlekoucími se beaty a podladěnými, přízračnými vokály. Strašidelná a hypnotická. || Vyberte pro strašidelné, pomalé, atmosférické skladby.
+de: Witch House | Langsame, okkult klingende Elektronik mit hallgetränkten Synths, schweren, schleppenden Beats und tiefergestimmten, geisterhaften Vocals. Unheimlich und hypnotisch. || Wählen Sie dies für gruselige, langsame, atmosphärische Tracks.
+
+@sg-deconstructed-club mains=mg-electronic,mg-club tags=experimental,aggressive
+Deconstructed club | Shattered club rhythms, harsh textures and sudden silences. | deconstructed club | deconstructed club
+en: Club music taken apart: shattered rhythms, harsh metallic textures, sudden silences and dramatic, unpredictable shifts instead of a steady beat. || Pick it for avant-garde, intense, challenging tracks.
+cs: Deconstructed club | Rozložená klubová hudba: roztříštěné rytmy, drsné kovové textury, náhlá ticha a dramatické, nepředvídatelné zvraty místo stálého rytmu. || Vyberte pro avantgardní, intenzivní a náročné skladby.
+de: Deconstructed Club | Zerlegte Clubmusik: zersplitterte Rhythmen, harte metallische Texturen, plötzliche Stille und dramatische, unberechenbare Wechsel statt eines gleichmäßigen Beats. || Wählen Sie dies für avantgardistische, intensive, fordernde Tracks.
+
+@sg-trip-hop mains=mg-electronic,mg-ambient,mg-hiphop tags=dark,slow
+Trip-hop | Slow, smoky breakbeats with dark, cinematic samples. | trip-hop | trip-hop
+en: Slow, smoky breakbeats with deep bass, dark, cinematic string or jazz samples and a moody, nocturnal atmosphere, born in 1990s Bristol. || Pick it for brooding, atmospheric, late-night tracks.
+cs: Trip-hop | Pomalé, zakouřené breakbeaty s hlubokou basou, temnými filmovými samply smyčců nebo jazzu a náladovou noční atmosférou, zrozené v Bristolu 90. let. || Vyberte pro zádumčivé, atmosférické noční skladby.
+de: Trip-Hop | Langsame, verrauchte Breakbeats mit tiefem Bass, dunklen, filmischen Streicher- oder Jazz-Samples und stimmungsvoller, nächtlicher Atmosphäre, geboren im Bristol der 1990er. || Wählen Sie dies für grüblerische, atmosphärische Late-Night-Tracks.
+
+@sg-chillout mains=mg-ambient tags=calm,warm
+Chill-out / lounge | Relaxed, warm downtempo grooves with soft keys and pads. | chill-out lounge downtempo | chill-out
+en: Relaxed, warm downtempo music with soft keys, gentle beats, smooth bass and lush pads. Easy, stylish background for unwinding. || Pick it for calm, sophisticated, relaxing tracks.
+cs: Chill-out / lounge | Uvolněná, hřejivá downtempo hudba s měkkými klávesami, jemnými beaty, hladkou basou a bohatými pady. Lehké, stylové pozadí k odpočinku. || Vyberte pro klidné, vytříbené, odpočinkové skladby.
+de: Chill-out / Lounge | Entspannte, warme Downtempo-Musik mit weichen Keys, sanften Beats, glattem Bass und üppigen Pads. Ein leichter, stilvoller Hintergrund zum Abschalten. || Wählen Sie dies für ruhige, raffinierte, entspannende Tracks.
+
+@sg-dark-ambient mains=mg-ambient,mg-cinematic tags=dark,calm
+Dark ambient | Deep, ominous drones and unsettling, cavernous textures. | dark ambient | dark ambient
+en: Deep, ominous ambient music made of low drones, distant rumbles and unsettling, cavernous textures, with no beat at all. || Pick it for eerie, suspenseful, horror-like moods.
+cs: Temný ambient | Hluboká, zlověstná ambientní hudba z nízkých dronů, vzdáleného dunění a znepokojivých, jeskynních textur, úplně bez rytmu. || Vyberte pro strašidelné, napínavé, hororové nálady.
+de: Dark Ambient | Tiefe, unheilvolle Ambient-Musik aus tiefen Drones, fernem Grollen und verstörenden, höhlenartigen Texturen, ganz ohne Beat. || Wählen Sie dies für unheimliche, spannungsvolle, horrorartige Stimmungen.
+
+@sg-drone mains=mg-ambient tags=calm,experimental
+Drone | Long, sustained tones that slowly shift and swell. | sustained drone | drone
+en: Music built from long, sustained tones that slowly shift, swell and overlap, with almost no rhythm or melody. Deep, immersive and meditative. || Pick it for intense, hypnotic soundscapes.
+cs: Drone | Hudba z dlouhých, držených tónů, které se pomalu posouvají, nabývají a překrývají, téměř bez rytmu a melodie. Hluboká, pohlcující a meditativní. || Vyberte pro intenzivní, hypnotické zvukové krajiny.
+de: Drone | Musik aus langen, gehaltenen Tönen, die sich langsam verschieben, anschwellen und überlagern, fast ohne Rhythmus oder Melodie. Tief, immersiv und meditativ. || Wählen Sie dies für intensive, hypnotische Klanglandschaften.
+
+@sg-new-age mains=mg-ambient tags=calm,bright
+New age | Gentle, healing synth pads, chimes and flowing melodies. | gentle new age | new age
+en: Gentle, soothing music with soft synth pads, chimes, flowing piano or flute melodies and nature sounds, made to calm and heal. || Pick it for relaxation, meditation or yoga.
+cs: New age | Jemná, konejšivá hudba s měkkými syntezátorovými pady, zvonkohrami, plynoucími melodiemi piana nebo flétny a zvuky přírody, stvořená ke zklidnění a léčení. || Vyberte k relaxaci, meditaci nebo józe.
+de: New Age | Sanfte, beruhigende Musik mit weichen Synth-Pads, Klangspielen, fließenden Klavier- oder Flötenmelodien und Naturklängen, gemacht zum Beruhigen und Heilen. || Wählen Sie dies zur Entspannung, Meditation oder für Yoga.
+
+@sg-neo-classical mains=mg-ambient,mg-cinematic tags=soft,orchestral
+Neo-classical | Intimate piano and strings with modern, minimal emotion. | modern neo-classical | neo-classical
+en: Intimate, modern classical music with soft felt piano, gentle strings and subtle electronics, simple, quiet and deeply emotional. || Pick it for reflective, tender, cinematic pieces.
+cs: Neoklasika | Intimní moderní klasická hudba s měkkým tlumeným pianem, jemnými smyčci a decentní elektronikou, jednoduchá a hluboce emotivní. || Vyberte pro zamyšlené, něžné, filmové skladby.
+de: Neoklassik | Intime, moderne klassische Musik mit weichem Felt-Piano, sanften Streichern und dezenter Elektronik, schlicht und zutiefst emotional. || Wählen Sie dies für nachdenkliche, zarte, filmische Stücke.
+
+@sg-organic-downtempo mains=mg-ambient,mg-house tags=organic,warm
+Organic downtempo | Slow, earthy grooves with hand drums, plucked strings and warm pads. | organic downtempo | organic downtempo
+en: Slow, earthy electronic grooves with hand drums, plucked world instruments, warm pads and a gentle, sunset-coloured flow. || Pick it for warm, grounded, meditative dance tracks.
+cs: Organické downtempo | Pomalé, zemité elektronické groovy s ručními bubny, drnkacími nástroji z celého světa, hřejivými pady a jemným proudem v barvách západu slunce. || Vyberte pro hřejivé, uzemněné, meditativní taneční skladby.
+de: ~Organisches Downtempo | Langsame, erdige elektronische Grooves mit Handtrommeln, gezupften Weltmusik-Instrumenten, warmen Pads und sanftem, sonnenuntergangsfarbenem Fluss. || Wählen Sie dies für warme, geerdete, meditative Tanztracks.
+
+@sg-space-ambient mains=mg-ambient,mg-electronic tags=calm,wide
+Space ambient | Vast, cosmic synth textures and slow-moving starfield pads. | cosmic space ambient | space ambient
+en: Vast, cosmic ambient music with slowly moving synth pads, shimmering textures and deep, distant tones that feel like floating through space. || Pick it for awe-filled, sci-fi, calm soundscapes.
+cs: Vesmírný ambient | Rozlehlá kosmická ambientní hudba s pomalu se pohybujícími syntezátorovými pady, třpytivými texturami a hlubokými, vzdálenými tóny, jako byste pluli vesmírem. || Vyberte pro úžasné, sci-fi a klidné zvukové krajiny.
+de: Space Ambient | Weite, kosmische Ambient-Musik mit langsam ziehenden Synth-Pads, schimmernden Texturen und tiefen, fernen Tönen, als schwebe man durchs All. || Wählen Sie dies für ehrfürchtige, Sci-Fi-artige, ruhige Klanglandschaften.
+
+@sg-epic-trailer mains=mg-cinematic tags=big,orchestral
+Epic trailer music | Massive drums, braams, choirs and rising string ostinatos. | epic trailer music | epic trailer
+en: Movie-trailer music at maximum size: massive drums, huge brass blasts, choirs and rising string patterns that build towards an explosive finale. || Pick it for heroic, dramatic, larger-than-life pieces.
+cs: Epická trailerová hudba | Hudba z filmových trailerů v maximální velikosti: masivní bicí, obrovské žesťové údery, sbory a stoupající smyčcové vzorce, které vedou k výbušnému finále. || Vyberte pro hrdinské, dramatické skladby větší než život.
+de: ~Epische Trailermusik | Filmtrailer-Musik in Maximalgröße: massive Drums, riesige Blechbläser-Stöße, Chöre und steigende Streichermuster, die sich zu einem explosiven Finale steigern. || Wählen Sie dies für heldenhafte, dramatische, überlebensgroße Stücke.
+
+@sg-film-score mains=mg-cinematic tags=orchestral,wide
+Classic orchestral film score | Full orchestra with sweeping themes and rich harmony. | classic orchestral film score | orchestral score
+en: A traditional full-orchestra film score with sweeping, memorable themes, rich harmonies and expressive strings, woodwinds and brass that follow the story. || Pick it for timeless, emotional, story-driven music.
+cs: Klasická orchestrální filmová hudba | Tradiční filmová hudba pro plný orchestr s rozmáchlými, zapamatovatelnými tématy, bohatými harmoniemi a výrazovými smyčci, dřevy a žesti. || Vyberte pro nadčasovou, emotivní hudbu, která vypráví příběh.
+de: ~Klassische orchestrale Filmmusik | Eine traditionelle Filmmusik für volles Orchester mit schwungvollen, einprägsamen Themen, reichen Harmonien und ausdrucksstarken Streichern, Holz- und Blechbläsern. || Wählen Sie dies für zeitlose, emotionale, erzählende Musik.
+
+@sg-game-soundtrack mains=mg-cinematic,mg-electronic tags=orchestral,bright
+Game soundtrack | Looping, adventurous orchestral or hybrid themes for play. | video-game soundtrack | game soundtrack
+en: Adventurous music made to loop behind gameplay, mixing orchestra, synths and catchy, memorable themes that build energy without tiring the listener. || Pick it for quests, menus or battle scenes.
+cs: Herní soundtrack | Dobrodružná hudba stvořená k opakování za hraním, míchající orchestr, syntezátory a chytlavá, zapamatovatelná témata, která budují energii, aniž by posluchače unavila. || Vyberte pro výpravy, menu nebo bitevní scény.
+de: Game-Soundtrack | Abenteuerliche Musik, die hinter dem Spielgeschehen loopt, mit Orchester, Synths und eingängigen, einprägsamen Themen, die Energie aufbauen, ohne zu ermüden. || Wählen Sie dies für Quests, Menüs oder Kampfszenen.
+
+@sg-minimalist-classical mains=mg-cinematic tags=calm,orchestral
+Minimalist / modern classical | Repeating, slowly shifting patterns for piano and strings. | minimalist modern classical | minimalist classical
+en: Modern classical music built on repeating, slowly shifting patterns for piano, strings or mallets, hypnotic and quietly emotional. || Pick it for focused, flowing, contemplative pieces.
+cs: Minimalismus / moderní klasika | Moderní klasická hudba postavená na opakujících se, pomalu se posouvajících vzorcích pro piano, smyčce nebo paličkové nástroje, hypnotická a tiše emotivní. || Vyberte pro soustředěné, plynoucí, rozjímavé skladby.
+de: ~Minimalistische Musik / moderne Klassik | Moderne klassische Musik aus sich wiederholenden, langsam verschiebenden Mustern für Klavier, Streicher oder Mallets, hypnotisch und leise emotional. || Wählen Sie dies für fokussierte, fließende, kontemplative Stücke.
+
+@sg-horror-score mains=mg-cinematic tags=dark
+Horror score | Screeching strings, creepy textures and sudden jump-scare hits. | horror film score | horror score
+en: Unsettling film music with screeching, scraping strings, creepy music-box or choir textures, low rumbles and sudden, startling hits. || Pick it for scary, tense, nerve-shredding moods.
+cs: Hororová hudba | Znepokojivá filmová hudba se skřípavými, drásavými smyčci, děsivými texturami hrací skříňky nebo sboru, nízkým duněním a náhlými, lekavými údery. || Vyberte pro děsivé, napjaté nálady, které drásají nervy.
+de: Horror-Score | Verstörende Filmmusik mit kreischenden, kratzenden Streichern, schaurigen Spieluhr- oder Chortexturen, tiefem Grollen und plötzlichen, erschreckenden Schlägen. || Wählen Sie dies für gruselige, angespannte, nervenzerreißende Stimmungen.
+
+@sg-western-score mains=mg-cinematic,mg-country tags=organic,wide
+Spaghetti-western score | Twangy guitar, whistling, trumpet and dusty drama. | spaghetti-western score | western score
+en: Dusty, dramatic film music in the style of classic westerns, with twangy electric guitar, whistling, lonely trumpet, choirs and galloping rhythms. || Pick it for showdowns, deserts and lone-hero moods.
+cs: Hudba ze spaghetti westernu | Zaprášená, dramatická filmová hudba ve stylu klasických westernů, s nosovou elektrickou kytarou, pískáním, osamělou trubkou, sbory a cválajícími rytmy. || Vyberte pro souboje, pouště a nálady osamělého hrdiny.
+de: Italowestern-Score | Staubige, dramatische Filmmusik im Stil klassischer Western, mit näselnder E-Gitarre, Pfeifen, einsamer Trompete, Chören und galoppierenden Rhythmen. || Wählen Sie dies für Showdowns, Wüsten und Einzelgänger-Stimmungen.
+
+@sg-synth-score mains=mg-cinematic,mg-electronic tags=retro,dark
+80s synth score | Pulsing analogue synths and drum machines for night-time thrillers. | 80s synth film score | synth score
+en: The 1980s thriller and sci-fi soundtrack sound: pulsing analogue synth basslines, cold pads and drum machines that build tension in neon-lit night scenes. || Pick it for retro, suspenseful, cinematic tracks.
+cs: Syntezátorová filmová hudba 80. let | Zvuk thrillerů a sci-fi soundtracků 80. let: pulzující analogové syntezátorové basy, chladné pady a bicí automaty, které budují napětí v nočních scénách s neony. || Vyberte pro retro, napínavé, filmové skladby.
+de: Synth-Score der 80er | Der Thriller- und Sci-Fi-Soundtrack-Sound der 1980er: pulsierende analoge Synth-Basslines, kalte Pads und Drumcomputer, die in neonbeleuchteten Nachtszenen Spannung aufbauen. || Wählen Sie dies für retro, spannungsvolle, filmische Tracks.
+
+@sg-chamber-orchestral mains=mg-cinematic tags=soft,orchestral
+Chamber orchestral | Small, intimate ensemble of strings, piano and woodwinds. | intimate chamber orchestral | chamber orchestral
+en: Music for a small, intimate ensemble of strings, piano and woodwinds, detailed and warm rather than huge, like a quiet scene in a period drama. || Pick it for elegant, tender, refined pieces.
+cs: Komorní orchestr | Hudba pro malý, intimní soubor smyčců, piana a dřevěných dechů, detailní a hřejivá spíš než obří, jako tichá scéna z dobového dramatu. || Vyberte pro elegantní, něžné a vytříbené skladby.
+de: Kammerorchester | Musik für ein kleines, intimes Ensemble aus Streichern, Klavier und Holzbläsern, detailreich und warm statt riesig, wie eine stille Szene in einem Historiendrama. || Wählen Sie dies für elegante, zarte, feine Stücke.
+
+@sg-fantasy-score mains=mg-cinematic tags=bright,orchestral
+Fantasy / adventure score | Soaring heroic themes with horns, harp and choir. | fantasy adventure score | fantasy score
+en: Magical adventure music with soaring heroic horn themes, sparkling harp and celesta, folk-like flutes and a big, wonder-filled choir. || Pick it for quests, magic and wide-eyed wonder.
+cs: Fantasy / dobrodružná hudba | Kouzelná dobrodružná hudba se stoupajícími hrdinskými tématy lesních rohů, jiskřivou harfou a celestou, lidovými flétnami a velkým, úžasem naplněným sborem. || Vyberte pro výpravy, kouzla a dětský úžas.
+de: Fantasy-Abenteuermusik | Magische Abenteuermusik mit aufsteigenden, heldenhaften Hornthemen, funkelnder Harfe und Celesta, folkartigen Flöten und großem, staunendem Chor. || Wählen Sie dies für Quests, Magie und großes Staunen.
+
+@sg-noir-score mains=mg-cinematic,mg-jazz tags=dark,smoky
+Film-noir jazz score | Smoky muted trumpet, brushed drums and shadowy strings. | film-noir jazz score | noir jazz
+en: Shadowy detective-film music with a smoky muted trumpet, brushed drums, walking bass and tense, low strings. Rain-soaked and mysterious. || Pick it for moody, mysterious, late-night scenes.
+cs: Jazzová hudba ve stylu film noir | Stínová hudba detektivek se zakouřenou trubkou s dusítkem, bicími hranými metličkami, kráčející basou a napjatými, nízkými smyčci. Deštivá a tajemná. || Vyberte pro náladové, tajemné noční scény.
+de: Film-Noir-Jazz-Score | Schattenhafte Krimimusik mit verrauchter, gedämpfter Trompete, Besen-Drums, laufendem Bass und angespannten, tiefen Streichern. Regennass und geheimnisvoll. || Wählen Sie dies für stimmungsvolle, geheimnisvolle Nachtszenen.

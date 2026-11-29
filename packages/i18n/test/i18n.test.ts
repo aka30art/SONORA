@@ -8,12 +8,15 @@ import {
   KEEP_ENGLISH, DE_KEEP_CAPITALISED, DE_LOWERCASE_FIRST, detectLocale, fieldText, isTranslatable, localiseLabelList, optionSummary, plural, productionIdentity,
   settingLabel, translateMessage, ui, type Tri,
 } from "../src";
+import { SAME_LABELS_C } from "../src/options-c";
 
 /** Strings allowed to read the same in another language: genuine internationalisms only. */
 const SAME_OK = new Set([
   // Genre and instrument names used unchanged in Czech/German music writing.
   "Rage / hyper trap", "UK / NY drill", "Boom-bap hip-hop", "Lo-fi hip-hop", "Alternative R&B", "Afro-fusion",
   "Amapiano", "Deep house", "Drum & bass / jungle", "Synthwave", "Ambient / downtempo", "Kalimba",
+  // Main genres, sub-genres and instruments from the extended catalogue whose names are used as-is.
+  ...SAME_LABELS_C,
 ]);
 const differs = (t: Tri, where: string) => {
   for (const l of ["cs", "de"] as const) {
@@ -183,6 +186,8 @@ describe("engine text is translated at display time, never in the engine", () =>
       s = run(s, { type: "ACCEPT_RECOMMENDATIONS", categories: "all" }, e)?.session ?? s;
       const opened = run(s, { type: "NEXT_QUESTION" }, e); if (opened) s = opened.session;
       run(s, { type: "NEXT_QUESTION" }, e);
+      run(s, { type: "REFRESH_OPTIONS", questionId: "nope" }, e);
+      for (let k = 0, rs = s; k < 4; k++) { const rr = run(rs, { type: "REFRESH_OPTIONS" }, e); if (!rr) break; rs = rr.session; }
       run(s, { type: "SUNO_PROMPT" }, e);
       run(s, { type: "DIRECT", text: "144 bpm, sliding 808s, no vocals, purple elephants" }, e);
       const d = run(s, { type: "DIRECT", text: "144 bpm, sliding 808s" }, e); if (d) { run(d.session, { type: "CONFIRM_MAPPING" }, e); run(d.session, { type: "REJECT_MAPPING" }, e); }
@@ -212,7 +217,7 @@ describe("engine text is translated at display time, never in the engine", () =>
     // Rule violations that are hard to reach by normal play.
     seen.add("Question has 11 meaningful options; at least 12 are required.");
     seen.add("This question allows up to 3 selections.");
-    seen.add("Genre & Musical Identity is locked; a new selection requires an explicit unlock first.");
+    seen.add("Main Genre is locked; a new selection requires an explicit unlock first.");
     seen.add("Characters: 1,034 / 1,000 — over the limit. Trim before delivery.");
     seen.add("“Other — manual input” must be present exactly once, as the last option.");
     for (const x of ["Something went wrong.", "Rejected.", "Request failed (500).", "Project not found.", "Session not found.", "Prompt version not found.",

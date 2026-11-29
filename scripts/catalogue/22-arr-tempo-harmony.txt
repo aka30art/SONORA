@@ -1,0 +1,260 @@
+## melodicArrangement
+@ma-solo-break fam=rock,jazz,funk,folk
+Instrumental solo break | A featured solo between sections. | featured instrumental solo between sections | solo break
+en: The groove opens up for a featured solo, such as guitar, sax or keys, that shows off and builds excitement before the main theme returns. || Pick it for rock, jazz, funk and live-band beats.
+cs: Instrumentální sólo | Groove se otevře pro sólo, třeba kytary, saxofonu nebo kláves, které se předvede a vybuduje napětí, než se vrátí hlavní téma. || Vyberte pro rock, jazz, funk a beaty živé kapely.
+de: ~Instrumentales Solo | Der Groove öffnet sich für ein Solo, etwa Gitarre, Saxofon oder Keys, das glänzt und Spannung aufbaut, bevor das Hauptthema zurückkehrt. || Wählen Sie dies für Rock, Jazz, Funk und Live-Band-Beats.
+
+@ma-riff-led fam=rock,funk,drill,trap
+Riff-led arrangement | One catchy repeating riff drives everything. | built around one catchy repeating riff | riff-led
+en: The whole track is built around one catchy, repeating riff that everything else locks to, simple, memorable and instantly recognisable from the first bar. || Pick it for rock, funk and hard-hitting loop beats.
+cs: Aranžmá postavené na riffu | Celá skladba stojí na jednom chytlavém, opakovaném riffu, ke kterému se vše ostatní přimkne, jednoduchém, zapamatovatelném a poznatelném od prvního taktu. || Vyberte pro rock, funk a tvrdé smyčkové beaty.
+de: ~Riff-getragenes Arrangement | Der ganze Track ist um ein eingängiges, wiederholtes Riff gebaut, an dem sich alles andere ausrichtet, einfach, einprägsam und vom ersten Takt an erkennbar. || Wählen Sie dies für Rock, Funk und harte Loop-Beats.
+
+@ma-counterpoint fam=cinematic,jazz,experimental
+Interweaving counterpoint | Two independent melodies weave together. | two interweaving independent melodies | counterpoint
+en: Two independent melodies weave around each other at the same time, each beautiful on its own, creating a rich, classical, intricate texture. || Pick it for cinematic, neo-classical or sophisticated jazz beats.
+cs: Prolínající se kontrapunkt | Dvě nezávislé melodie se proplétají současně, každá krásná sama o sobě, a vytvářejí bohatou, klasickou, propracovanou texturu. || Vyberte pro filmové, neoklasické nebo sofistikované jazzové beaty.
+de: ~Verwobener Kontrapunkt | Zwei unabhängige Melodien verweben sich gleichzeitig, jede für sich schön, und erzeugen eine reiche, klassische, kunstvolle Textur. || Wählen Sie dies für filmische, neoklassische oder anspruchsvolle Jazz-Beats.
+
+@ma-drone-under fam=ambient,experimental,cinematic
+Melody over a drone | The lead floats over one held note. | lead melody floating over a sustained drone | melody over drone
+en: The lead melody floats over one long, unchanging drone note, ancient and meditative, letting each melodic turn feel spacious and hypnotic. || Pick it for ambient, meditative, folk or exotic-sounding beats.
+cs: Melodie nad bordunem | Hlavní melodie se vznáší nad jedním dlouhým, neměnným bordunovým tónem, prastará a meditativní, takže každý melodický obrat působí prostorně a hypnoticky. || Vyberte pro ambient, meditativní, folkové nebo exoticky znějící beaty.
+de: Melodie über Bordun | Die Leadmelodie schwebt über einem langen, unveränderten Bordunton, uralt und meditativ, sodass jede melodische Wendung weit und hypnotisch wirkt. || Wählen Sie dies für Ambient, meditative, folkige oder exotisch klingende Beats.
+
+@ma-chords-only fam=house,lofi,rnb,ambient
+Chords only, no lead | Harmony and groove carry the track. | chord-led with no lead melody | chords only
+en: There is no lead melody at all; rich chords and the groove carry the whole track, leaving plenty of space for a singer or rapper. || Pick it for type beats, deep house and chilled loops.
+cs: Jen akordy, bez melodie | Žádná hlavní melodie; celou skladbu nesou bohaté akordy a groove, takže zbývá dost místa pro zpěváka nebo rappera. || Vyberte pro type beaty, deep house a pohodové smyčky.
+de: ~Nur Akkorde, keine Melodie | Es gibt keine Leadmelodie; reiche Akkorde und der Groove tragen den ganzen Track und lassen viel Platz für Sänger oder Rapper. || Wählen Sie dies für Type-Beats, Deep House und entspannte Loops.
+
+@ma-sample-flip fam=boombap,lofi,trap,house
+Chopped sample flip | A melody built from chopped sample slices. | melody flipped from chopped sample slices | sample flip
+en: The main melody is built from short slices of an original-sounding sample, chopped, re-pitched and rearranged into a fresh pattern, crate-digger style. || Pick it for boom-bap, soul-sample and lo-fi beats.
+cs: Rozsekaný sampl | Hlavní melodie je složená z krátkých výřezů původně znějícího samplu, rozsekaných, přeladěných a přeskládaných do nového vzorce ve stylu sběratelů desek. || Vyberte pro boom-bap, soulové samply a lo-fi beaty.
+de: ~Gechoppter Sample-Flip | Die Hauptmelodie besteht aus kurzen Stücken eines originell klingenden Samples, zerschnitten, umgestimmt und neu angeordnet, ganz im Stil der Plattensammler. || Wählen Sie dies für Boom-Bap, Soul-Sample- und Lo-Fi-Beats.
+
+@ma-horn-section fam=funk,jazz,latin,afro,gospel tags=bright
+Horn section hits | Punchy brass stabs and lines answer the groove. | punchy horn-section stabs and lines | horn section
+en: A tight horn section of trumpets, saxes and trombones fires punchy stabs and short lines between phrases, adding swagger, energy and celebration. || Pick it for funk, Afrobeat, Latin, gospel and big-band beats.
+cs: Dechová sekce | Sevřená dechová sekce trubek, saxofonů a pozounů pálí úderné akcenty a krátké linky mezi frázemi a přidává šmrnc, energii i oslavu. || Vyberte pro funk, afrobeat, latinské, gospelové a bigbandové beaty.
+de: Bläsersatz | Ein enger Bläsersatz aus Trompeten, Saxofonen und Posaunen feuert knackige Stabs und kurze Linien zwischen den Phrasen und bringt Swagger, Energie und Feierlaune. || Wählen Sie dies für Funk, Afrobeat, Latin, Gospel und Bigband-Beats.
+
+@ma-key-change fam=pop,gospel,cinematic tags=bright
+Key change lift | The melody jumps up a key for the final section. | key change up for the final section | key change
+en: Near the end, the whole song shifts up a key, lifting the melody higher for a dramatic, emotional, goosebump-raising finale. || Pick it for ballads, gospel, pop anthems and cinematic climaxes.
+cs: Zvýšení tóniny | Ke konci se celá skladba posune o tóninu výš a vyzvedne melodii pro dramatické, emotivní finále, ze kterého běhá mráz po zádech. || Vyberte pro balady, gospel, popové hymny a filmová vyvrcholení.
+de: Tonartwechsel | Gegen Ende rückt der ganze Song eine Tonart höher und hebt die Melodie für ein dramatisches, emotionales Finale mit Gänsehaut. || Wählen Sie dies für Balladen, Gospel, Pop-Hymnen und filmische Höhepunkte.
+
+@ma-piano-interlude fam=rnb,cinematic,jazz,lofi tags=acoustic
+Piano interlude | The beat drops away for a short solo piano moment. | short solo piano interlude | piano interlude
+en: The beat drops away for a short, solo piano moment, intimate and reflective, before the drums return and the track carries on. || Pick it for emotional rap, R&B, jazzy or cinematic beats.
+cs: Klavírní mezihra | Beat ustoupí pro krátkou chvíli sólového klavíru, intimní a přemítavou, než se vrátí bicí a skladba pokračuje. || Vyberte pro emotivní rap, R&B, jazzové nebo filmové beaty.
+de: Klavier-Zwischenspiel | Der Beat tritt für einen kurzen Solo-Klaviermoment zurück, intim und nachdenklich, bevor die Drums zurückkehren und der Track weitergeht. || Wählen Sie dies für emotionalen Rap, R&B, jazzige oder filmische Beats.
+
+@ma-stutter-chops fam=house,pop,experimental,trap tags=electronic
+Stuttered vocal-style chops | Glitchy, chopped melodic stutters. | glitchy stuttered melodic chops | stutter chops
+en: The lead is chopped into tiny glitchy fragments that stutter and repeat, playful and rhythmic, like a melody being remixed live. || Pick it for future bass, hyperpop, house and modern pop beats.
+cs: Zadrhávané útržky | Hlavní melodie je rozsekaná na drobné glitchové fragmenty, které zadrhávají a opakují se, hravé a rytmické, jako melodie remixovaná naživo. || Vyberte pro future bass, hyperpop, house a moderní popové beaty.
+de: ~Stotternde Chops | Die Leadmelodie wird in winzige, glitchige Fragmente zerhackt, die stottern und sich wiederholen, verspielt und rhythmisch, wie eine live geremixte Melodie. || Wählen Sie dies für Future Bass, Hyperpop, House und modernen Pop.
+
+@ma-twin-guitars fam=rock tags=big
+Twin guitar harmony | Two guitars play the melody in harmony. | twin lead guitars in harmony | twin guitars
+en: Two lead guitars play the same melody a harmony apart, soaring and heroic, the classic sound of hard rock and heavy metal anthems. || Pick it for rock, metal and epic guitar-driven tracks.
+cs: Dvojité kytarové harmonie | Dvě sólové kytary hrají stejnou melodii v harmonii, vznosné a hrdinské, klasický zvuk hardrockových a metalových hymen. || Vyberte pro rock, metal a epické kytarové skladby.
+de: ~Doppelte Gitarrenharmonie | Zwei Leadgitarren spielen dieselbe Melodie im Harmonieabstand, aufsteigend und heroisch, der klassische Sound von Hard-Rock- und Metal-Hymnen. || Wählen Sie dies für Rock, Metal und epische, gitarrengetriebene Tracks.
+
+@ma-one-bar-loop fam=trap,drill,boombap,techno
+One-bar hypnotic loop | A single short pattern repeats throughout. | hypnotic one-bar melodic loop | one-bar loop
+en: A single short melodic pattern, one bar long, repeats for the whole track, hypnotic and minimal, letting the drums and small changes do the talking. || Pick it for trap, drill, techno and loop-based beats.
+cs: Hypnotická jednotaktová smyčka | Jediný krátký melodický vzorec dlouhý jeden takt se opakuje celou skladbou, hypnotický a minimální, takže mluví hlavně bicí a drobné změny. || Vyberte pro trap, drill, techno a beaty postavené na smyčce.
+de: ~Hypnotischer Ein-Takt-Loop | Ein einziges kurzes melodisches Muster von einem Takt wiederholt sich den ganzen Track lang, hypnotisch und minimal, sodass Drums und kleine Änderungen sprechen. || Wählen Sie dies für Trap, Drill, Techno und Loop-Beats.
+
+@ma-choir-answers fam=gospel,cinematic tags=big
+Choir answers the lead | A wordless choir echoes each phrase. | wordless choir answering each lead phrase | choir answers
+en: A wordless choir echoes and answers each phrase of the lead, rising like a congregation behind it, powerful, uplifting and spiritual. || Pick it for gospel, epic cinematic and anthemic rap beats.
+cs: Sbor odpovídá melodii | Sbor beze slov opakuje a odpovídá na každou frázi hlavní melodie, stoupá za ní jako shromáždění věřících, mocný, povznášející a duchovní. || Vyberte pro gospel, epické filmové a hymnické rapové beaty.
+de: Chor antwortet der Melodie | Ein wortloser Chor wiederholt und beantwortet jede Phrase der Leadmelodie und erhebt sich dahinter wie eine Gemeinde, kraftvoll, erhebend und spirituell. || Wählen Sie dies für Gospel, epische filmische und hymnische Rap-Beats.
+
+@ma-orchestral-double fam=cinematic,drill,trap tags=orchestral,big
+Orchestral doubling | Strings and brass double the lead for size. | lead doubled by strings and brass | orchestral doubling
+en: Strings and brass play the lead melody along with the main instrument, making it sound huge, dramatic and cinematic, like a film trailer. || Pick it for epic drill, cinematic trap and trailer-style beats.
+cs: Orchestrální zdvojení | Smyčce a žestě hrají hlavní melodii spolu s hlavním nástrojem, takže zní obrovsky, dramaticky a filmově, jako filmový trailer. || Vyberte pro epický drill, filmový trap a beaty ve stylu traileru.
+de: ~Orchestrale Verdopplung | Streicher und Blechbläser spielen die Leadmelodie mit dem Hauptinstrument, sodass sie riesig, dramatisch und filmisch klingt wie ein Filmtrailer. || Wählen Sie dies für epischen Drill, filmischen Trap und Trailer-Beats.
+
+## tempo
+@t-60-ballad fam=rnb,gospel,cinematic,folk tags=slow
+60–65 BPM ballad | Very slow, tender pace. | 62 BPM slow ballad feel in 4/4 | 62 BPM
+en: A very slow, tender pace of about one beat per second, leaving lots of space for emotion, long notes and slow-burning drama. || Pick it for ballads, slow jams, gospel and soulful cinematic pieces.
+cs: Balada 60–65 BPM | Velmi pomalé, něžné tempo zhruba jedna doba za vteřinu, které nechává dost místa pro emoce, dlouhé tóny a pozvolna hořící drama. || Vyberte pro balady, pomalé ploužáky, gospel a procítěné filmové skladby.
+de: Ballade mit 60–65 BPM | Ein sehr langsames, zärtliches Tempo von etwa einem Schlag pro Sekunde, das viel Raum für Gefühl, lange Töne und langsam brennendes Drama lässt. || Wählen Sie dies für Balladen, Slow Jams, Gospel und gefühlvolle filmische Stücke.
+
+@t-75-reggae fam=reggae tags=slow
+75 BPM one-drop | Relaxed reggae sway. | 75 BPM relaxed reggae one-drop feel | 75 BPM reggae
+en: A relaxed tempo around 75 BPM with the off-beat skank of reggae, swaying and unhurried, so the bass and the space between notes can breathe. || Pick it for roots reggae, dub and lovers rock.
+cs: One-drop 75 BPM | Uvolněné tempo kolem 75 BPM s reggae akcenty mezi dobami, houpavé a nespěchající, aby basa i prostor mezi tóny mohly dýchat. || Vyberte pro roots reggae, dub a lovers rock.
+de: One-Drop mit 75 BPM | Ein entspanntes Tempo um 75 BPM mit dem Offbeat-Skank des Reggae, wiegend und ohne Eile, damit Bass und Pausen zwischen den Tönen atmen können. || Wählen Sie dies für Roots Reggae, Dub und Lovers Rock.
+
+@t-92-dembow fam=latin,reggae,pop
+90–96 BPM dembow | Reggaeton's dancing mid-tempo. | 94 BPM dembow groove | 94 BPM dembow
+en: The classic reggaeton tempo around 94 BPM, slow enough to sway the hips and fast enough to dance all night to the dembow rhythm. || Pick it for reggaeton, Latin pop and moombahton-style beats.
+cs: Dembow 90–96 BPM | Klasické reggaetonové tempo kolem 94 BPM, dost pomalé na houpání boky a dost rychlé na celonoční tanec v rytmu dembow. || Vyberte pro reggaeton, latinský pop a beaty ve stylu moombahtonu.
+de: Dembow mit 90–96 BPM | Das klassische Reggaeton-Tempo um 94 BPM, langsam genug zum Hüftschwung und schnell genug, um die ganze Nacht zum Dembow-Rhythmus zu tanzen. || Wählen Sie dies für Reggaeton, Latin-Pop und Moombahton-Beats.
+
+@t-112-disco fam=funk,house,pop
+110–118 BPM disco | Groovy, joyful dance tempo. | 115 BPM disco groove | 115 BPM disco
+en: A groovy, joyful dance tempo around 115 BPM, the sweet spot of disco and funk, made for strutting rather than racing. || Pick it for disco, nu-disco, funk, French house and feel-good pop.
+cs: Disco 110–118 BPM | Groovy, radostné taneční tempo kolem 115 BPM, ideální bod disca a funku, stvořené pro nonšalantní chůzi spíš než pro závod. || Vyberte pro disco, nu-disco, funk, francouzský house a pohodový pop.
+de: Disco mit 110–118 BPM | Ein grooviges, fröhliches Tanztempo um 115 BPM, der Sweet Spot von Disco und Funk, eher zum Stolzieren als zum Rasen gemacht. || Wählen Sie dies für Disco, Nu-Disco, Funk, French House und Gute-Laune-Pop.
+
+@t-125-techno fam=techno,house tags=electronic
+124–130 BPM techno | Steady, driving club pulse. | 128 BPM driving techno pulse | 128 BPM techno
+en: A steady, driving club pulse around 128 BPM with a kick on every beat, hypnotic and relentless, built for long DJ mixes. || Pick it for techno, tech house, progressive and minimal club tracks.
+cs: Techno 124–130 BPM | Stálý, hnací klubový puls kolem 128 BPM s kopákem na každou dobu, hypnotický a neúnavný, stvořený pro dlouhé DJské mixy. || Vyberte pro techno, tech house, progressive a minimalistické klubové skladby.
+de: Techno mit 124–130 BPM | Ein gleichmäßiger, treibender Club-Puls um 128 BPM mit Kick auf jedem Schlag, hypnotisch und unerbittlich, gebaut für lange DJ-Mixe. || Wählen Sie dies für Techno, Tech House, Progressive und minimale Club-Tracks.
+
+@t-132-2step fam=garage,house
+130–134 BPM 2-step | Skippy UK garage swing. | 132 BPM swung 2-step garage | 132 BPM 2-step
+en: The bouncy UK garage tempo around 132 BPM with plenty of swing, quick enough to skip and shuffle, smooth enough for singers. || Pick it for UK garage, 2-step, UK R&B and speed garage.
+cs: 2-step 130–134 BPM | Pružné tempo britského garage kolem 132 BPM s výrazným swingem, dost rychlé na poskakování a šoupání, dost hladké pro zpěváky. || Vyberte pro britský garage, 2-step, britské R&B a speed garage.
+de: 2-Step mit 130–134 BPM | Das federnde UK-Garage-Tempo um 132 BPM mit viel Swing, schnell genug zum Hüpfen und Schlurfen, weich genug für Sänger. || Wählen Sie dies für UK Garage, 2-Step, UK R&B und Speed Garage.
+
+@t-138-trance fam=house,synthwave tags=fast
+136–140 BPM trance | Fast, euphoric, rolling pulse. | 138 BPM euphoric trance pulse | 138 BPM trance
+en: A fast, euphoric pulse around 138 BPM with a rolling off-beat bass, built for long build-ups, hands in the air and big emotional breakdowns. || Pick it for trance, uplifting and hard trance.
+cs: Trance 136–140 BPM | Rychlý, euforický puls kolem 138 BPM s valivou basou mezi dobami, stvořený pro dlouhé nástupy, ruce nad hlavou a velké emotivní breakdowny. || Vyberte pro trance, uplifting a hard trance.
+de: Trance mit 136–140 BPM | Ein schneller, euphorischer Puls um 138 BPM mit rollendem Offbeat-Bass, gebaut für lange Aufbauten, Hände in der Luft und große emotionale Breakdowns. || Wählen Sie dies für Trance, Uplifting und Hard Trance.
+
+@t-140-jersey fam=house,drill,garage tags=fast
+140 BPM club bounce | Fast, bouncing club tempo with triplet kicks. | 140 BPM bouncing club tempo | 140 BPM club
+en: A fast, bouncing club tempo around 140 BPM that suits triplet kick patterns, playful energy and quick dance moves, as in Jersey club and grime. || Pick it for Jersey club, grime and UK funky.
+cs: Klubové tempo 140 BPM | Rychlé, poskakující klubové tempo kolem 140 BPM, které sedí trojdobým vzorcům kopáků, hravé energii a rychlým tanečním pohybům, jako v Jersey clubu a grime. || Vyberte pro Jersey club, grime a UK funky.
+de: Club-Bounce mit 140 BPM | Ein schnelles, federndes Club-Tempo um 140 BPM, passend zu Kick-Triolen, verspielter Energie und schnellen Tanzschritten wie in Jersey Club und Grime. || Wählen Sie dies für Jersey Club, Grime und UK Funky.
+
+@t-150-hard-dance fam=techno,experimental tags=fast,aggressive
+150–160 BPM hard dance | Pounding, hard and fast. | 155 BPM pounding hard-dance tempo | 155 BPM hard
+en: A pounding, hard and fast tempo of 150 to 160 BPM for hard techno, hardstyle and gabber-adjacent energy, built to exhaust a crowd. || Pick it for the most intense rave and club tracks.
+cs: Hard dance 150–160 BPM | Dunivé, tvrdé a rychlé tempo 150 až 160 BPM pro hard techno, hardstyle a energii blízkou gabberu, stvořené k vyčerpání davu. || Vyberte pro nejintenzivnější rave a klubové skladby.
+de: Hard Dance mit 150–160 BPM | Ein stampfendes, hartes und schnelles Tempo von 150 bis 160 BPM für Hard Techno, Hardstyle und gabbernahe Energie, gemacht, um eine Menge zu erschöpfen. || Wählen Sie dies für die intensivsten Rave- und Club-Tracks.
+
+@t-160-footwork fam=house,experimental,dnb tags=fast
+160 BPM footwork | Frantic, syncopated half-time-and-double-time. | 160 BPM syncopated footwork tempo | 160 BPM footwork
+en: A frantic 160 BPM tempo that flips between half-time and double-time feels, full of syncopated kicks and chopped stabs for fast footwork dancing. || Pick it for footwork, juke and experimental club beats.
+cs: Footwork 160 BPM | Zběsilé tempo 160 BPM, které přepíná mezi polovičním a dvojnásobným pocitem, plné synkopovaných kopáků a rozsekaných akcentů pro rychlý footwork tanec. || Vyberte pro footwork, juke a experimentální klubové beaty.
+de: Footwork mit 160 BPM | Ein hektisches Tempo von 160 BPM, das zwischen Halftime- und Doubletime-Gefühl wechselt, voller synkopierter Kicks und zerhackter Stabs für schnellen Footwork-Tanz. || Wählen Sie dies für Footwork, Juke und experimentelle Club-Beats.
+
+@t-180-punk fam=rock tags=fast,aggressive
+170–190 BPM punk | Breakneck, straight-ahead rock energy. | 180 BPM breakneck punk tempo | 180 BPM punk
+en: A breakneck, straight-ahead tempo of 170 to 190 BPM with driving eighth notes, raw, urgent and rebellious, the speed of punk and hardcore. || Pick it for punk, pop-punk, thrash and rowdy rock.
+cs: Punk 170–190 BPM | Bláznivě rychlé, přímočaré tempo 170 až 190 BPM s hnacími osminami, syrové, naléhavé a rebelské, rychlost punku a hardcoru. || Vyberte pro punk, pop-punk, thrash a divoký rock.
+de: Punk mit 170–190 BPM | Ein halsbrecherisches, geradliniges Tempo von 170 bis 190 BPM mit treibenden Achteln, roh, drängend und rebellisch, das Tempo von Punk und Hardcore. || Wählen Sie dies für Punk, Pop-Punk, Thrash und wilden Rock.
+
+@t-128-shuffle fam=rock,jazz,folk,gospel
+12/8 slow shuffle | A rolling triplet feel at a slow pace. | 12/8 slow rolling shuffle at 66 BPM | 12/8 shuffle
+en: A slow, rolling 12/8 feel where every beat is divided into three, swaying like a slow blues, soul ballad or gospel hymn. || Pick it for blues, soul, doo-wop and gospel-flavoured slow songs.
+cs: Pomalý shuffle 12/8 | Pomalý, valivý pocit 12/8, kde se každá doba dělí na tři, houpavý jako pomalé blues, soulová balada nebo gospelový chorál. || Vyberte pro blues, soul, doo-wop a pomalé písně s nádechem gospelu.
+de: ~Langsamer 12/8-Shuffle | Ein langsames, rollendes 12/8-Gefühl, bei dem jeder Schlag in drei geteilt wird, wiegend wie ein langsamer Blues, eine Soul-Ballade oder ein Gospel-Hymnus. || Wählen Sie dies für Blues, Soul, Doo-Wop und gospelgefärbte langsame Songs.
+
+@t-34-waltz fam=folk,cinematic,jazz
+3/4 waltz | Swaying one-two-three time. | 90 BPM waltz in 3/4 | 3/4 waltz
+en: A swaying one-two-three waltz feel instead of the usual four beats, graceful and old-fashioned, sometimes dreamy and sometimes melancholic. || Pick it for folk, film music, jazz waltzes and unusual beats.
+cs: Valčík 3/4 | Houpavý pocit valčíku raz-dva-tři místo obvyklých čtyř dob, elegantní a staromódní, někdy snový, někdy melancholický. || Vyberte pro folk, filmovou hudbu, jazzové valčíky a neobvyklé beaty.
+de: 3/4-Walzer | Ein wiegendes Eins-zwei-drei-Walzergefühl statt der üblichen vier Schläge, anmutig und altmodisch, mal verträumt, mal melancholisch. || Wählen Sie dies für Folk, Filmmusik, Jazzwalzer und ungewöhnliche Beats.
+
+@t-120-swing fam=jazz,funk
+Medium swing, 120 BPM | A bouncy, swinging jazz walk. | 120 BPM medium swing | 120 BPM swing
+en: A bouncy medium swing around 120 BPM, where the eighth notes lilt long-short, relaxed yet driving, the classic pace of jazz clubs. || Pick it for jazz, electro swing and big-band-inspired beats.
+cs: Střední swing 120 BPM | Pružný střední swing kolem 120 BPM, kde osminy pohupují dlouhá-krátká, uvolněný, a přesto hnací, klasické tempo jazzových klubů. || Vyberte pro jazz, electro swing a beaty inspirované bigbandem.
+de: Medium Swing mit 120 BPM | Ein federnder Medium Swing um 120 BPM, bei dem die Achtel lang-kurz wiegen, entspannt und doch treibend, das klassische Tempo der Jazzclubs. || Wählen Sie dies für Jazz, Electro Swing und bigbandinspirierte Beats.
+
+@t-130-baile fam=latin,trap tags=fast
+128–135 BPM baile | Fast, stuttering Brazilian funk tempo. | 130 BPM baile funk tempo | 130 BPM baile
+en: The fast, stuttering tempo of modern Brazilian funk around 130 BPM, perfect for the tamborzão loop, chopped vocals and wild party energy. || Pick it for baile funk, funk mandelão and Brazilian phonk.
+cs: Baile 128–135 BPM | Rychlé, zadrhávající tempo moderního brazilského funku kolem 130 BPM, ideální pro smyčku tamborzão, rozsekané vokály a divokou párty energii. || Vyberte pro baile funk, funk mandelão a brazilský phonk.
+de: Baile mit 128–135 BPM | Das schnelle, stotternde Tempo des modernen brasilianischen Funk um 130 BPM, perfekt für den Tamborzão-Loop, gechoppte Vocals und wilde Partyenergie. || Wählen Sie dies für Baile Funk, Funk Mandelão und brasilianischen Phonk.
+
+## harmony
+@h-12-bar fam=rock,jazz,folk,funk
+12-bar blues | The classic I–IV–V blues cycle. | 12-bar blues in A with dominant sevenths | 12-bar blues
+en: The classic twelve-bar blues cycle of three chords with bluesy sevenths, the foundation of blues, rock and roll, boogie and early jazz. || Pick it for blues, roots rock, swing and soulful grooves.
+cs: Dvanáctitaktové blues | Klasický dvanáctitaktový bluesový cyklus tří akordů s bluesovými septimami, základ blues, rock and rollu, boogie a raného jazzu. || Vyberte pro blues, kořenový rock, swing a procítěné groovy.
+de: Zwölftakt-Blues | Der klassische Zwölftakt-Blues-Zyklus aus drei Akkorden mit bluesigen Septimen, das Fundament von Blues, Rock ’n’ Roll, Boogie und frühem Jazz. || Wählen Sie dies für Blues, Roots Rock, Swing und gefühlvolle Grooves.
+
+@h-major-penta fam=folk,afro,pop,gospel tags=bright
+Major pentatonic | A sunny five-note scale with no clashes. | G major pentatonic melodies over simple major chords | G major pentatonic
+en: A sunny five-note scale that never clashes, used in folk songs, Afropop and country across the world. Simple, open, singable and joyful. || Pick it for happy, easy-going or uplifting beats.
+cs: Durová pentatonika | Slunečná pětitónová stupnice, ve které nic neskřípe, používaná v lidových písních, afropopu i country po celém světě. Jednoduchá, otevřená, zpěvná a radostná. || Vyberte pro veselé, pohodové nebo povznášející beaty.
+de: Dur-Pentatonik | Eine sonnige Fünftonleiter ohne Reibungen, genutzt in Volksliedern, Afropop und Country weltweit. Einfach, offen, singbar und fröhlich. || Wählen Sie dies für fröhliche, lockere oder erhebende Beats.
+
+@h-minor-penta fam=rock,trap,boombap,funk
+Minor pentatonic | A bluesy, gritty five-note minor scale. | E minor pentatonic riffs with bluesy bends | E minor pentatonic
+en: A bluesy, gritty five-note minor scale behind countless rock riffs, guitar solos and rap melodies. Moody yet strong, never too sweet. || Pick it for rock, blues, funk and hard rap beats.
+cs: Mollová pentatonika | Bluesová, drsná pětitónová mollová stupnice, která stojí za nespočtem rockových riffů, kytarových sól a rapových melodií. Náladová, a přesto silná, nikdy přehnaně sladká. || Vyberte pro rock, blues, funk a tvrdé rapové beaty.
+de: Moll-Pentatonik | Eine bluesige, raue Fünfton-Molltonleiter hinter unzähligen Rockriffs, Gitarrensoli und Rap-Melodien. Launisch und doch stark, nie zu süß. || Wählen Sie dies für Rock, Blues, Funk und harte Rap-Beats.
+
+@h-andalusian fam=latin,cinematic,drill tags=dark
+Andalusian cadence | A falling four-chord flamenco line. | A minor Andalusian cadence, i-VII-VI-V | Andalusian cadence
+en: A dramatic falling sequence of four chords from flamenco and Spanish guitar music, passionate, fiery and full of longing. || Pick it for Latin, flamenco-tinged, cinematic or dramatic drill beats.
+cs: Andaluská kadence | Dramatická klesající řada čtyř akordů z flamenca a španělské kytarové hudby, vášnivá, ohnivá a plná touhy. || Vyberte pro latinské, flamencem zabarvené, filmové nebo dramatické drillové beaty.
+de: ~Andalusische Kadenz | Eine dramatisch fallende Folge von vier Akkorden aus Flamenco und spanischer Gitarrenmusik, leidenschaftlich, feurig und voller Sehnsucht. || Wählen Sie dies für Latin-, flamencogefärbte, filmische oder dramatische Drill-Beats.
+
+@h-diminished fam=cinematic,trap,drill,experimental tags=dark
+Diminished tension | Unsettling diminished chords and runs. | unsettling diminished chords and runs | diminished tension
+en: Tense, unsettling diminished chords that feel like something is about to go wrong, the sound of horror films and suspense scenes. || Pick it for menacing trap, horror-style and suspenseful cinematic beats.
+cs: Napětí zmenšených akordů | Napjaté, znepokojivé zmenšené akordy, při kterých se zdá, že se něco pokazí, zvuk hororů a napínavých scén. || Vyberte pro hrozivý trap, hororové a napínavé filmové beaty.
+de: Spannung verminderter Akkorde | Angespannte, beunruhigende verminderte Akkorde, die klingen, als ginge gleich etwas schief, der Klang von Horrorfilmen und Spannungsszenen. || Wählen Sie dies für bedrohlichen Trap, Horror- und spannende filmische Beats.
+
+@h-whole-tone fam=experimental,ambient,jazz
+Whole-tone dream | A floating scale with no home note. | floating whole-tone harmony | whole-tone harmony
+en: A floating, dreamlike scale made only of whole steps, with no clear home note, so the music drifts like a dream sequence or magic spell. || Pick it for experimental, ambient and surreal beats.
+cs: Celotónový sen | Vznášivá, snová stupnice složená jen z celých tónů bez jasného základního tónu, takže hudba plyne jako snová sekvence nebo kouzlo. || Vyberte pro experimentální, ambientní a surreálné beaty.
+de: Ganzton-Traum | Eine schwebende, traumartige Tonleiter nur aus Ganztonschritten ohne klaren Grundton, sodass die Musik wie eine Traumsequenz oder ein Zauber treibt. || Wählen Sie dies für experimentelle, ambiente und surreale Beats.
+
+@h-major-7 fam=rnb,house,jazz,lofi,pop tags=bright,warm
+Major 7th chords | Warm, dreamy, sunlit chords. | D major 7th and 9th chords | D major 7ths
+en: Warm, dreamy major chords with an added seventh that sound sunlit and relaxed, a little nostalgic, as heard in city pop and neo-soul. || Pick it for chill, romantic, summery or jazzy beats.
+cs: Velké septakordy | Hřejivé, snové durové akordy s přidanou velkou septimou, které znějí slunečně a uvolněně, trochu nostalgicky, jak je známe z city popu a neo-soulu. || Vyberte pro pohodové, romantické, letní nebo jazzové beaty.
+de: Major-7-Akkorde | Warme, verträumte Dur-Akkorde mit hinzugefügter großer Septime, die sonnig und entspannt klingen, etwas nostalgisch, wie in City Pop und Neo-Soul. || Wählen Sie dies für chillige, romantische, sommerliche oder jazzige Beats.
+
+@h-suspended fam=ambient,house,pop,gospel
+Suspended chords | Open, unresolved, hanging chords. | open suspended sus2 and sus4 chords | suspended chords
+en: Open, unresolved chords that hang in the air without feeling happy or sad, spacious and hopeful, as if the music is holding its breath. || Pick it for ambient, worship, progressive house and modern pop.
+cs: Zadržené akordy | Otevřené, nevyřešené akordy, které visí ve vzduchu a nepůsobí ani vesele, ani smutně, prostorné a nadějné, jako by hudba zadržela dech. || Vyberte pro ambient, chvály, progressive house a moderní pop.
+de: Vorhaltsakkorde | Offene, ungelöste Akkorde, die in der Luft hängen, weder fröhlich noch traurig, weit und hoffnungsvoll, als hielte die Musik den Atem an. || Wählen Sie dies für Ambient, Worship, Progressive House und modernen Pop.
+
+@h-power-chords fam=rock tags=aggressive
+Power chords | Big, simple distorted two-note chords. | distorted power-chord progression | power chords
+en: Big, simple two-note chords played loudly on distorted guitar, neither major nor minor, all about raw weight, drive and attitude. || Pick it for rock, punk, metal and trap metal.
+cs: Kvintové akordy | Velké, jednoduché dvoutónové akordy hrané nahlas na zkreslenou kytaru, ani durové, ani mollové, celé jen o syrové váze, tahu a postoji. || Vyberte pro rock, punk, metal a trap metal.
+de: Powerchords | Große, einfache Zweiton-Akkorde laut auf verzerrter Gitarre gespielt, weder Dur noch Moll, ganz auf rohes Gewicht, Drive und Haltung ausgelegt. || Wählen Sie dies für Rock, Punk, Metal und Trap Metal.
+
+@h-minor-to-major fam=pop,rnb,cinematic
+Minor verse, major chorus | Darkness opens into light at the hook. | minor-key verses opening into a major-key chorus | minor to major
+en: The verses sit in a moody minor key, then the chorus bursts into a bright major key, like the sun breaking through clouds. || Pick it for emotional pop, uplifting rap and cinematic builds.
+cs: Mollová sloka, durový refrén | Sloky jsou v náladové mollové tónině, pak refrén vybuchne do jasné durové, jako když slunce prorazí mraky. || Vyberte pro emotivní pop, povznášející rap a filmové gradace.
+de: Strophe in Moll, Refrain in Dur | Die Strophen stehen in launischem Moll, dann bricht der Refrain in helles Dur aus, wie Sonne, die durch Wolken bricht. || Wählen Sie dies für emotionalen Pop, erhebenden Rap und filmische Steigerungen.
+
+@h-double-harmonic fam=drill,trap,cinematic,experimental tags=dark
+Double harmonic scale | An exotic, snake-charmer Middle Eastern colour. | double harmonic scale with exotic augmented seconds | double harmonic
+en: An exotic scale with wide, augmented steps that sounds Middle Eastern and snake-charmer-like, mysterious, intense and dramatic. || Pick it for dark drill, desert trap and mysterious cinematic beats.
+cs: Dvojitá harmonická stupnice | Exotická stupnice se širokými, zvětšenými kroky, která zní blízkovýchodně jako zaklínač hadů, tajemná, intenzivní a dramatická. || Vyberte pro temný drill, pouštní trap a tajemné filmové beaty.
+de: ~Doppelt-harmonische Tonleiter | Eine exotische Tonleiter mit weiten, übermäßigen Schritten, die nahöstlich und schlangenbeschwörerhaft klingt, geheimnisvoll, intensiv und dramatisch. || Wählen Sie dies für dunklen Drill, Wüsten-Trap und geheimnisvolle filmische Beats.
+
+@h-one-chord fam=funk,techno,afro
+One-chord groove | One chord, all the interest in the rhythm. | one-chord vamp where rhythm carries the interest | one-chord groove
+en: The harmony stays on a single chord the whole time, so all the interest comes from rhythm and groove, as in classic funk, Afrobeat and techno. || Pick it for hypnotic, groove-first tracks.
+cs: Groove na jednom akordu | Harmonie zůstává celou dobu na jediném akordu, takže všechen zájem nese rytmus a groove, jako v klasickém funku, afrobeatu a technu. || Vyberte pro hypnotické skladby, kde je groove na prvním místě.
+de: Ein-Akkord-Groove | Die Harmonie bleibt die ganze Zeit auf einem Akkord, sodass alles Interesse aus Rhythmus und Groove kommt, wie im klassischen Funk, Afrobeat und Techno. || Wählen Sie dies für hypnotische Tracks, bei denen der Groove zählt.
+
+@h-one-four-five fam=rock,folk,pop,gospel,reggae tags=bright
+I–IV–V major | The three-chord heart of rock, country and reggae. | D major, I-IV-V three-chord progression | D major, I-IV-V
+en: The simple three-chord pattern behind countless rock and roll, country, reggae and folk songs, bright, sturdy and instantly singable. || Pick it for feel-good, classic and sing-along beats.
+cs: Durové I–IV–V | Jednoduchý tříakordový vzorec, který stojí za nespočtem rock and rollových, country, reggae a folkových písní, jasný, pevný a okamžitě zpěvný. || Vyberte pro pohodové, klasické beaty ke zpívání.
+de: Dur-Folge I–IV–V | Das einfache Drei-Akkord-Muster hinter unzähligen Rock-’n’-Roll-, Country-, Reggae- und Folksongs, hell, robust und sofort singbar. || Wählen Sie dies für gut gelaunte, klassische Mitsing-Beats.
+
+@h-royal-road fam=pop,synthwave,rnb tags=bright
+Royal road IV–V–iii–vi | The yearning, upbeat progression of J-pop and city pop. | E major, IV-V-iii-vi royal road progression | royal road IV-V-iii-vi
+en: A yearning yet upbeat chord sequence that is everywhere in J-pop, anime themes and city pop, hopeful and bittersweet, always pulling forward. || Pick it for anime-style, city pop, K-pop and emotional pop beats.
+cs: Královská cesta IV–V–iii–vi | Toužebná, a přesto svižná řada akordů, která je všude v J-popu, anime znělkách a city popu, nadějná a hořkosladká, stále táhnoucí vpřed. || Vyberte pro beaty ve stylu anime, city pop, K-pop a emotivní pop.
+de: Königsweg IV–V–iii–vi | Eine sehnsüchtige und doch beschwingte Akkordfolge, die in J-Pop, Anime-Titelsongs und City Pop allgegenwärtig ist, hoffnungsvoll und bittersüß, immer nach vorn ziehend. || Wählen Sie dies für Anime-, City-Pop-, K-Pop- und emotionale Pop-Beats.

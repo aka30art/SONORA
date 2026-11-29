@@ -21,8 +21,9 @@ describe("analysis", () => {
   it("prioritises the song's traits over the artist's", () => {
     const a = analyseReferences("Travis Scott — FE!N");
     expect(a.references[0]).toMatchObject({ level: "song", artist: "Travis Scott", song: "FE!N" });
-    const genre = a.direction.find((d) => d.category === "genre")!;
+    const genre = a.direction.find((d) => d.category === "subgenre")!;
     expect(genre.value.selections[0]!.optionId).toBe("g-rage-trap"); // song-level, not the artist's dark trap
+    expect(a.direction.find((d) => d.category === "genre")!.value.selections[0]!.optionId).toBe("mg-trap"); // its main genre
     // Artist traits still fill categories the song does not specify.
     expect(a.direction.find((d) => d.category === "soundDesign")).toBeTruthy();
   });

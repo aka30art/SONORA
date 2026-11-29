@@ -1,0 +1,181 @@
+## atmosphere
+@a-mysterious tags=dark
+Mysterious | Secretive, curious and slightly shadowy. | mysterious | mysterious
+en: A secretive, curious mood, like walking into a dim room where something is hidden. Not scary, just intriguing and slightly shadowy. || Pick it for puzzles, night scenes and suspenseful intros.
+cs: Tajemná | Tajnůstkářská, zvídavá nálada, jako když vejdete do šera, kde je něco ukryté. Ne děsivá, jen zajímavá a lehce stinná. || Vyberte pro hádanky, noční scény a napínavé úvody.
+de: ~Geheimnisvoll | Eine verschwiegene, neugierige Stimmung, als beträte man einen dämmrigen Raum, in dem etwas verborgen ist. Nicht unheimlich, nur fesselnd und leicht schattig. || Wählen Sie dies für Rätsel, Nachtszenen und spannende Intros.
+
+@a-hopeful tags=bright
+Hopeful | Looking ahead with quiet optimism. | hopeful | hopeful
+en: A gentle, optimistic mood that looks forward to something better, warm and encouraging without being loud or over-excited. || Pick it for comeback stories, new beginnings and uplifting moments.
+cs: Nadějná | Jemná, optimistická nálada, která se těší na něco lepšího, hřejivá a povzbudivá, aniž by byla hlasitá nebo přehnaně nadšená. || Vyberte pro příběhy návratu, nové začátky a povznášející chvíle.
+de: ~Hoffnungsvoll | Eine sanfte, optimistische Stimmung, die sich auf etwas Besseres freut, warm und ermutigend, ohne laut oder überdreht zu sein. || Wählen Sie dies für Comeback-Geschichten, Neuanfänge und erhebende Momente.
+
+@a-rebellious fam=rock,trap,drill tags=aggressive
+Rebellious | Defiant, rule-breaking attitude. | rebellious, defiant | rebellious
+en: A defiant, rule-breaking attitude that pushes back against everything, loud and proud with a bit of a sneer. || Pick it for protest energy, anthems of independence or punk spirit.
+cs: Rebelská | Vzdorný postoj, který porušuje pravidla a odráží všechno zpátky, hlasitý a hrdý s trochou úšklebku. || Vyberte pro protestní energii, hymny nezávislosti nebo punkového ducha.
+de: ~Rebellisch | Eine trotzige, regelbrechende Haltung, die sich gegen alles stemmt, laut und stolz mit einem leichten Grinsen. || Wählen Sie dies für Protestenergie, Unabhängigkeitshymnen oder Punk-Geist.
+
+@a-romantic fam=rnb,latin,jazz,pop tags=soft
+Romantic | Tender, loving and close. | romantic | romantic
+en: A tender, loving mood full of warmth and closeness, like a slow dance or a quiet moment with someone special. || Pick it for love songs, first dates and wedding-style moments.
+cs: Romantická | Něžná, láskyplná nálada plná hřejivosti a blízkosti, jako pomalý tanec nebo tichá chvíle s někým výjimečným. || Vyberte pro milostné písně, první rande a svatební chvíle.
+de: ~Romantisch | Eine zärtliche, liebevolle Stimmung voller Wärme und Nähe, wie ein langsamer Tanz oder ein stiller Moment mit jemand Besonderem. || Wählen Sie dies für Liebeslieder, erste Dates und Hochzeitsmomente.
+
+@a-lonely tags=sad,soft
+Lonely | Isolated, empty-room feeling. | lonely, isolated | lonely
+en: An isolated, empty-room feeling, as if the music is playing to itself in a quiet apartment late at night. Sparse and aching. || Pick it for heartbreak, solitude and reflective night drives.
+cs: Osamělá | Pocit izolace a prázdného pokoje, jako by hudba hrála sama sobě v tichém bytě pozdě v noci. Řídká a bolavá. || Vyberte pro zlomené srdce, samotu a zamyšlené noční jízdy.
+de: ~Einsam | Ein Gefühl von Isolation und leerem Raum, als spiele die Musik spät nachts in einer stillen Wohnung für sich selbst. Karg und schmerzlich. || Wählen Sie dies für Herzschmerz, Alleinsein und nachdenkliche Nachtfahrten.
+
+@a-summery fam=afro,latin,reggae,pop,house tags=bright,warm
+Carefree and summery | Sun, beach and no worries. | carefree, summery | summery
+en: A light, carefree mood that feels like sunshine, the beach and a long holiday with nothing to worry about. Easy and relaxed. || Pick it for summer songs, travel videos and feel-good playlists.
+cs: Bezstarostná a letní | Lehká, bezstarostná nálada, která připomíná sluníčko, pláž a dlouhou dovolenou bez starostí. Snadná a uvolněná. || Vyberte pro letní písně, cestovní videa a playlisty s dobrou náladou.
+de: ~Unbeschwert und sommerlich | Eine leichte, sorglose Stimmung wie Sonnenschein, Strand und ein langer Urlaub ohne Sorgen. Locker und entspannt. || Wählen Sie dies für Sommersongs, Reisevideos und Gute-Laune-Playlists.
+
+@a-swagger fam=trap,drill,boombap,latin tags=bright
+Confident swagger | Cool, self-assured and showing off. | confident swagger | swagger
+en: A cool, self-assured attitude that walks into the room like it owns it. Relaxed, stylish and a little bit flashy. || Pick it for flex moments, entrances and boss-energy rap beats.
+cs: Sebevědomá a frajerská | Cool, sebejistý postoj, který vchází do místnosti, jako by mu patřila. Uvolněný, stylový a trochu okázalý. || Vyberte pro chvíle předvádění, nástupy a rapové beaty s energií šéfa.
+de: ~Selbstbewusster Swagger | Eine coole, selbstsichere Haltung, die den Raum betritt, als gehöre er ihr. Entspannt, stilvoll und ein wenig protzig. || Wählen Sie dies für Flex-Momente, Auftritte und Rap-Beats mit Boss-Energie.
+
+@a-ethereal fam=ambient,cinematic,rnb tags=soft
+Ethereal | Weightless, heavenly and glowing. | ethereal | ethereal
+en: A weightless, heavenly mood, soft and glowing, as if the music is floating just above the ground in bright light. || Pick it for angelic, delicate, otherworldly pieces.
+cs: Éterická | Beztížná, nebeská nálada, měkká a zářivá, jako by se hudba vznášela kousek nad zemí v jasném světle. || Vyberte pro andělské, křehké a nadpozemské skladby.
+de: ~Ätherisch | Eine schwerelose, himmlische Stimmung, weich und leuchtend, als schwebe die Musik knapp über dem Boden in hellem Licht. || Wählen Sie dies für engelhafte, zarte, überirdische Stücke.
+
+@a-anxious fam=drill,experimental,cinematic,dnb tags=dark
+Anxious and restless | Nervous energy that cannot sit still. | anxious, restless | restless
+en: A nervous, restless feeling that cannot sit still, with jittery details and a sense that something is about to go wrong. || Pick it for chase scenes, inner turmoil and edgy tracks.
+cs: Úzkostná a neklidná | Nervózní, neklidný pocit, který nevydrží sedět, s roztěkanými detaily a dojmem, že se něco pokazí. || Vyberte pro honičky, vnitřní zmatek a ostré skladby.
+de: ~Ängstlich und rastlos | Ein nervöses, rastloses Gefühl, das nicht stillsitzen kann, mit zappeligen Details und dem Eindruck, dass gleich etwas schiefgeht. || Wählen Sie dies für Verfolgungsjagden, innere Unruhe und kantige Tracks.
+
+@a-bittersweet tags=sad,warm
+Bittersweet | Happy and sad at the same time. | bittersweet | bittersweet
+en: Happy and sad at the same time, like smiling at an old photo of someone you miss. Warm memories with a little ache. || Pick it for goodbyes, nostalgia and coming-of-age moments.
+cs: Hořkosladká | Šťastná a smutná zároveň, jako úsměv nad starou fotkou někoho, kdo vám chybí. Hřejivé vzpomínky s trochou bolesti. || Vyberte pro loučení, nostalgii a chvíle dospívání.
+de: ~Bittersüß | Fröhlich und traurig zugleich, wie ein Lächeln über ein altes Foto von jemandem, den man vermisst. Warme Erinnerungen mit leichtem Schmerz. || Wählen Sie dies für Abschiede, Nostalgie und Momente des Erwachsenwerdens.
+
+@a-cosmic fam=ambient,synthwave,experimental tags=wide
+Cosmic | Vast, starry and awe-filled. | cosmic, vast | cosmic
+en: A vast, starry mood that makes you feel small in a good way, like looking out of a spaceship window. Full of wonder and space. || Pick it for sci-fi, space themes and awe-filled builds.
+cs: Kosmická | Rozlehlá, hvězdná nálada, při které se cítíte malí v dobrém smyslu, jako při pohledu z okna vesmírné lodi. Plná úžasu a prostoru. || Vyberte pro sci-fi, vesmírná témata a ohromující gradace.
+de: ~Kosmisch | Eine weite, sternenreiche Stimmung, in der man sich auf gute Weise klein fühlt, wie beim Blick aus einem Raumschifffenster. Voller Staunen und Raum. || Wählen Sie dies für Sci-Fi, Weltraumthemen und ehrfürchtige Steigerungen.
+
+@a-peaceful fam=ambient,lofi,folk,organic tags=soft conflicts=a-aggressive,a-chaotic
+Peaceful and serene | Still, calm and at rest. | peaceful, serene | serene
+en: A still, calm mood with nothing pushing or rushing, like a quiet morning by a lake. Soft, balanced and restful. || Pick it for meditation, sleep, nature videos and gentle background music.
+cs: Klidná a vyrovnaná | Tichá, klidná nálada, kde nic netlačí ani nespěchá, jako tiché ráno u jezera. Měkká, vyvážená a odpočinková. || Vyberte pro meditaci, spánek, videa z přírody a jemnou hudbu do pozadí.
+de: ~Friedlich und gelassen | Eine stille, ruhige Stimmung, in der nichts drängt oder eilt, wie ein stiller Morgen am See. Weich, ausgeglichen und erholsam. || Wählen Sie dies für Meditation, Schlaf, Naturvideos und sanfte Hintergrundmusik.
+
+@a-chaotic fam=experimental,trap,dnb,rock tags=aggressive conflicts=a-peaceful,a-intimate
+Chaotic | Wild, overloaded and out of control. | chaotic, unhinged | chaotic
+en: A wild, overloaded mood where everything happens at once and nothing stays still for long. Exciting, messy and a bit out of control. || Pick it for mosh pits, hyperpop and high-energy edits.
+cs: Chaotická | Divoká, přetížená nálada, kde se všechno děje najednou a nic dlouho nevydrží v klidu. Vzrušující, neuspořádaná a trochu mimo kontrolu. || Vyberte pro moshpity, hyperpop a energické střihy.
+de: ~Chaotisch | Eine wilde, überladene Stimmung, in der alles gleichzeitig passiert und nichts lange stillsteht. Aufregend, wirr und etwas außer Kontrolle. || Wählen Sie dies für Moshpits, Hyperpop und energiegeladene Edits.
+
+@a-eerie fam=cinematic,trap,drill,experimental tags=dark
+Eerie and haunted | Ghostly, unsettling stillness. | eerie, haunted | eerie
+en: A ghostly, unsettling stillness, like an empty house where something does not feel quite right. Quiet but creepy. || Pick it for horror themes, phonk, dark rap and Halloween-style tracks.
+cs: Strašidelná | Přízračné, znepokojivé ticho, jako prázdný dům, kde něco není úplně v pořádku. Tichá, ale děsivá. || Vyberte pro hororová témata, phonk, temný rap a skladby ve stylu Halloweenu.
+de: ~Unheimlich und gespenstisch | Eine geisterhafte, verstörende Stille, wie ein leeres Haus, in dem etwas nicht ganz stimmt. Leise, aber gruselig. || Wählen Sie dies für Horrorthemen, Phonk, dunklen Rap und Tracks im Halloween-Stil.
+
+@a-gritty fam=drill,trap,boombap,rock,garage tags=dark
+Gritty and streetwise | Raw, tough, real-life grime. | gritty, streetwise | gritty
+en: A raw, tough mood that sounds like real streets rather than a polished studio, with grime under the fingernails and nothing prettied up. || Pick it for hard rap, grime and honest, rough storytelling.
+cs: Drsná a pouliční | Syrová, tvrdá nálada, která zní jako skutečná ulice, ne jako uhlazené studio, se špínou za nehty a ničím přikrášleným. || Vyberte pro tvrdý rap, grime a upřímné, drsné vyprávění.
+de: ~Rau und straßennah | Eine rohe, harte Stimmung, die eher nach echten Straßen als nach poliertem Studio klingt, mit Dreck unter den Fingernägeln und nichts geschönt. || Wählen Sie dies für harten Rap, Grime und ehrliches, raues Erzählen.
+
+## melodicIdentity
+@m-whistle-lead fam=pop,afro,folk,cinematic
+Whistled melody | A catchy human-whistle hook. | catchy whistled melody hook | whistled hook
+en: A catchy melody whistled like a person would, light and instantly memorable. It feels friendly, carefree and a little nostalgic. || Pick it for sunny pop, western moods or quirky, playful beats.
+cs: Pískaná melodie | Chytlavá melodie pískaná, jak by to udělal člověk, lehká a okamžitě zapamatovatelná. Působí přátelsky, bezstarostně a trochu nostalgicky. || Vyberte pro slunečný pop, westernové nálady nebo svérázné, hravé beaty.
+de: ~Gepfiffene Melodie | Eine eingängige Melodie, gepfiffen wie von einem Menschen, leicht und sofort einprägsam. Wirkt freundlich, unbeschwert und etwas nostalgisch. || Wählen Sie dies für sonnigen Pop, Western-Stimmungen oder schrullige, verspielte Beats.
+
+@m-steel-drum fam=reggae,latin,afro,house tags=bright
+Steel-drum melody | Bright Caribbean steel-pan lead. | bright steel-pan melody | steel-pan lead
+en: A bright, ringing steel-pan melody from the Caribbean, sweet and bouncy, that instantly brings sunshine and holiday colour to a beat. || Pick it for tropical, summery, carnival-flavoured tracks.
+cs: Melodie ocelových bubnů | Jasná, zvonivá melodie karibských ocelových bubnů, sladká a pružná, která do beatu okamžitě přinese sluníčko a barvy dovolené. || Vyberte pro tropické, letní skladby s karnevalovou příchutí.
+de: Steeldrum-Melodie | Eine helle, klingende Steelpan-Melodie aus der Karibik, süß und federnd, die sofort Sonnenschein und Urlaubsfarbe in einen Beat bringt. || Wählen Sie dies für tropische, sommerliche Tracks mit Karnevalsflair.
+
+@m-accordion fam=latin,folk,cinematic,organic
+Accordion melody | A wheezing, folky accordion line. | folky accordion melody | accordion lead
+en: A wheezing, warm accordion line that brings a folky, old-world or Latin flavour, from Parisian cafés to cumbia and sea shanties. || Pick it for rustic, nostalgic or dance-hall melodies.
+cs: Melodie akordeonu | Sípavá, hřejivá linka akordeonu, která přináší lidovou, starosvětskou nebo latinskou příchuť, od pařížských kaváren po cumbii a námořnické písně. || Vyberte pro rustikální, nostalgické nebo taneční melodie.
+de: Akkordeon-Melodie | Eine schnaufende, warme Akkordeonlinie, die folkiges, altweltliches oder lateinamerikanisches Flair bringt, vom Pariser Café bis zu Cumbia und Seemannsliedern. || Wählen Sie dies für rustikale, nostalgische oder tanzbare Melodien.
+
+@m-organ-riff fam=gospel,funk,rnb,house,rock tags=warm
+Organ riff | A punchy, rhythmic Hammond hook. | punchy Hammond organ riff | organ riff
+en: A punchy, rhythmic Hammond organ hook that grooves and swells, bringing church warmth, funk grit or classic house energy. || Pick it for soulful, groovy, retro-flavoured beats.
+cs: Varhanní riff | Úderný, rytmický riff Hammondových varhan, který grooví a nabývá, přináší hřejivost kostela, drsnost funku nebo energii klasického house. || Vyberte pro procítěné, groovy beaty s retro příchutí.
+de: Orgel-Riff | Ein knackiger, rhythmischer Hammond-Orgel-Hook, der groovt und anschwillt und Kirchenwärme, Funk-Biss oder klassische House-Energie bringt. || Wählen Sie dies für gefühlvolle, groovige Beats mit Retro-Note.
+
+@m-brass-hook fam=funk,latin,boombap,afro,cinematic tags=bright,big
+Brass hook | A bold, short horn-section riff. | bold brass-section hook | brass hook
+en: A bold, short riff played by a horn section of trumpets, saxes and trombones that punches through the beat like a fanfare. || Pick it for triumphant, funky or Latin-flavoured hooks.
+cs: Dechový hook | Odvážný, krátký riff hraný dechovou sekcí trubek, saxofonů a pozounů, který prorazí beatem jako fanfára. || Vyberte pro vítězné, funkové nebo latinsky laděné hooky.
+de: Bläser-Hook | Ein kühnes, kurzes Riff einer Bläsersektion aus Trompeten, Saxofonen und Posaunen, das wie eine Fanfare durch den Beat schlägt. || Wählen Sie dies für triumphale, funkige oder lateinamerikanisch gefärbte Hooks.
+
+@m-music-box fam=trap,cinematic,lofi,ambient tags=soft
+Music-box melody | A tiny, tinkling clockwork tune. | tinkling music-box melody | music-box melody
+en: A tiny, tinkling melody like a wind-up music box, innocent and delicate, which can sound sweet or quietly creepy depending on the beat. || Pick it for lullabies, dark rap or haunting intros.
+cs: Melodie hrací skříňky | Drobná, cinkavá melodie jako z natahovací hrací skříňky, nevinná a křehká, která může znít sladce i tiše děsivě podle beatu. || Vyberte pro ukolébavky, temný rap nebo strašidelné úvody.
+de: Spieluhr-Melodie | Eine winzige, klimpernde Melodie wie aus einer Aufzieh-Spieluhr, unschuldig und zart, die je nach Beat süß oder leise unheimlich klingen kann. || Wählen Sie dies für Schlaflieder, dunklen Rap oder gespenstische Intros.
+
+@m-violin-lead fam=cinematic,folk,drill,trap
+Solo violin lead | One expressive, singing violin. | expressive solo violin lead | solo violin
+en: A single violin playing the lead, expressive and singing, able to sound tender, sorrowful or dramatic as the melody bends and swells. || Pick it for emotional, cinematic or folky hooks.
+cs: Sólové housle | Jediné housle hrající hlavní melodii, výrazné a zpěvné, schopné znít něžně, smutně nebo dramaticky, jak se melodie ohýbá a nabývá. || Vyberte pro emotivní, filmové nebo lidové hooky.
+de: Solo-Violine | Eine einzelne Violine als Leadstimme, ausdrucksstark und singend, die zart, traurig oder dramatisch klingen kann, wenn die Melodie sich biegt und anschwillt. || Wählen Sie dies für emotionale, filmische oder folkige Hooks.
+
+@m-chiptune-lead fam=pop,experimental,synthwave tags=bright,retro
+8-bit chiptune lead | A bleepy video-game square-wave melody. | 8-bit chiptune lead | chiptune lead
+en: A bleepy square-wave melody that sounds like an old video-game console, quick and bright with fast trills and arpeggios. Playful and nostalgic. || Pick it for gaming, cheerful or hyperpop tracks.
+cs: 8bitová chiptune melodie | Pípavá melodie z pravoúhlých vln, která zní jako stará herní konzole, rychlá a jasná s rychlými trylky a arpeggii. Hravá a nostalgická. || Vyberte pro herní, veselé nebo hyperpopové skladby.
+de: 8-Bit-Chiptune-Lead | Eine piepsige Rechteckwellen-Melodie wie von einer alten Spielkonsole, schnell und hell mit flinken Trillern und Arpeggios. Verspielt und nostalgisch. || Wählen Sie dies für Gaming-, fröhliche oder Hyperpop-Tracks.
+
+@m-acid-line fam=house,techno,experimental tags=electronic
+Acid 303 line | A squelchy, twisting synth riff as the hook. | squelchy acid 303 riff | acid line
+en: A squelchy, twisting synth riff in the style of the classic 303 bass machine, constantly changing tone as filters open and close. Hypnotic and trippy. || Pick it for raves, acid house and techno.
+cs: Acid linka 303 | Čvachtavý, kroutící se syntezátorový riff ve stylu klasického basového stroje 303, který neustále mění barvu, jak se filtry otevírají a zavírají. Hypnotický a trippy. || Vyberte pro rave, acid house a techno.
+de: Acid-303-Linie | Ein schmatzendes, sich windendes Synth-Riff im Stil der klassischen 303-Bassmaschine, das ständig die Klangfarbe ändert, während Filter auf- und zugehen. Hypnotisch und trippig. || Wählen Sie dies für Raves, Acid House und Techno.
+
+@m-supersaw-anthem fam=house,synthwave,pop,trap tags=big,bright
+Supersaw anthem lead | A huge, euphoric stacked-synth melody. | huge supersaw anthem lead | supersaw anthem
+en: A huge, euphoric melody played on stacked, detuned saw synths, wide and bright enough to fill a festival. Made for the big moment. || Pick it for trance, EDM and hands-up drops.
+cs: Hymnická supersaw melodie | Obrovská, euforická melodie hraná na vrstvených, rozladěných pilových syntezátorech, tak široká a jasná, že zaplní festival. Pro velký okamžik. || Vyberte pro trance, EDM a dropy s rukama nahoře.
+de: Supersaw-Hymnen-Lead | Eine riesige, euphorische Melodie aus geschichteten, verstimmten Saw-Synths, weit und hell genug, um ein Festival zu füllen. Gemacht für den großen Moment. || Wählen Sie dies für Trance, EDM und Hände-hoch-Drops.
+
+@m-talkbox fam=funk,boombap,rnb,house tags=retro
+Talk-box melody | A singing, robotic voice-shaped synth. | talk-box melody | talk-box lead
+en: A synth melody shaped by a talk box, so it sounds like a robot singing, smooth and funky with a playful, retro West Coast feel. || Pick it for funk, G-funk or nu-disco hooks.
+cs: Melodie z talkboxu | Syntezátorová melodie tvarovaná talkboxem, takže zní jako zpívající robot, hladká a funková s hravým retro pocitem západního pobřeží. || Vyberte pro funk, G-funk nebo nu-disco hooky.
+de: Talkbox-Melodie | Eine Synth-Melodie, geformt durch eine Talkbox, sodass sie wie ein singender Roboter klingt, weich und funkig mit verspieltem Retro-West-Coast-Gefühl. || Wählen Sie dies für Funk-, G-Funk- oder Nu-Disco-Hooks.
+
+@m-cowbell-melody fam=trap,lofi,latin tags=dark,aggressive
+Cowbell melody | A pitched, distorted cowbell riff, phonk-style. | pitched cowbell melody | cowbell riff
+en: A melody played on tuned, distorted cowbells, the signature sound of phonk: metallic, punchy and a little menacing, cutting straight through heavy 808s. || Pick it for drift phonk and dark trap.
+cs: Melodie kravských zvonců | Melodie hraná na laděné, zkreslené kravské zvonce, typický zvuk phonku: kovová, úderná a trochu výhružná, prořezávající se těžkými 808. || Vyberte pro drift phonk a temný trap.
+de: Cowbell-Melodie | Eine Melodie auf gestimmten, verzerrten Cowbells, der Markenklang des Phonk: metallisch, knackig und etwas bedrohlich, schneidet direkt durch schwere 808s. || Wählen Sie dies für Drift Phonk und dunklen Trap.
+
+@m-banjo-riff fam=folk,organic,trap
+Banjo / mandolin riff | A bright, rolling picked string hook. | rolling banjo and mandolin riff | banjo riff
+en: A bright, rolling riff picked on banjo or mandolin, rustic and quick, instantly bringing a country, bluegrass or folk flavour. || Pick it for rootsy hooks, country trap or folk-pop.
+cs: Riff bendža / mandolíny | Jasný, valivý riff drnkaný na bendžo nebo mandolínu, rustikální a rychlý, který okamžitě přinese příchuť country, bluegrassu nebo folku. || Vyberte pro kořenové hooky, country trap nebo folk-pop.
+de: Riff auf Banjo oder Mandoline | Ein helles, rollendes Riff, gezupft auf Banjo oder Mandoline, rustikal und flink, das sofort Country-, Bluegrass- oder Folk-Flair bringt. || Wählen Sie dies für wurzelechte Hooks, Country-Trap oder Folk-Pop.
+
+@m-vibraphone fam=jazz,lofi,house,funk tags=soft
+Vibraphone melody | Soft, shimmering mallet tones. | shimmering vibraphone melody | vibraphone lead
+en: A soft, shimmering vibraphone melody with gently ringing mallet tones and a slow wobble, cool and jazzy with a relaxed, retro shine. || Pick it for jazz, lo-fi and laid-back lounge beats.
+cs: Melodie vibrafonu | Měkká, třpytivá melodie vibrafonu s jemně znějícími tóny paliček a pomalým chvěním, cool a jazzová s uvolněným retro leskem. || Vyberte pro jazz, lo-fi a pohodové lounge beaty.
+de: Vibrafon-Melodie | Eine weiche, schimmernde Vibrafon-Melodie mit sanft klingenden Schlägeltönen und langsamem Vibrato, cool und jazzig mit entspanntem Retro-Glanz. || Wählen Sie dies für Jazz, Lo-Fi und entspannte Lounge-Beats.
+
+@m-distorted-riff fam=rock,trap,experimental tags=aggressive
+Distorted guitar riff | A heavy, crunchy power-chord hook. | heavy distorted guitar riff | distorted riff
+en: A heavy, crunchy electric guitar riff with lots of distortion, built from power chords that hit like a wall. Loud, raw and energetic. || Pick it for rock, metal, trap metal and rage beats.
+cs: Zkreslený kytarový riff | Těžký, chrupavý riff elektrické kytary se spoustou zkreslení, postavený z power akordů, které udeří jako zeď. Hlasitý, syrový a energický. || Vyberte pro rock, metal, trap metal a rage beaty.
+de: ~Verzerrtes Gitarrenriff | Ein schweres, knackiges E-Gitarren-Riff mit viel Verzerrung, gebaut aus Powerchords, die wie eine Wand treffen. Laut, roh und energiegeladen. || Wählen Sie dies für Rock, Metal, Trap Metal und Rage-Beats.

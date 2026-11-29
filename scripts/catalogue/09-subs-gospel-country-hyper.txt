@@ -1,0 +1,174 @@
+## subgenre
+@sg-traditional-gospel mains=mg-gospel tags=organic,bright
+Traditional gospel | Hammond organ, piano, handclaps and a call-and-response choir. | traditional church gospel | traditional gospel
+en: Classic church gospel with Hammond organ, rolling piano, handclaps, tambourine and a powerful call-and-response choir. Joyful, raw and spirit-filled. || Pick it for authentic, uplifting church energy.
+cs: Tradiční gospel | Klasický kostelní gospel s Hammondovými varhanami, valivým pianem, tlesky, tamburínou a silným sborem ve stylu výzva–odpověď. Radostný, syrový a plný ducha. || Vyberte pro autentickou, povznášející kostelní energii.
+de: ~Traditioneller Gospel | Klassischer Kirchen-Gospel mit Hammond-Orgel, rollendem Klavier, Handclaps, Tamburin und kraftvollem Call-and-Response-Chor. Freudig, roh und voller Geist. || Wählen Sie dies für authentische, erhebende Kirchenenergie.
+
+@sg-contemporary-gospel mains=mg-gospel,mg-rnb tags=smooth,bright
+Contemporary gospel | Modern gospel with R&B grooves, polished keys and big vocals. | contemporary gospel | modern gospel
+en: Modern gospel that borrows R&B and pop grooves, with polished keys, tight drums and soaring, stacked vocal harmonies. || Pick it for uplifting, radio-ready, faith-filled tracks.
+cs: Současný gospel | Moderní gospel, který si půjčuje groovy z R&B a popu, s uhlazenými klávesami, těsnými bicími a stoupajícími, vrstvenými vokálními harmoniemi. || Vyberte pro povznášející skladby plné víry připravené do rádia.
+de: ~Zeitgenössischer Gospel | Moderner Gospel, der R&B- und Pop-Grooves übernimmt, mit polierten Keys, engen Drums und aufsteigenden, geschichteten Gesangsharmonien. || Wählen Sie dies für erhebende, radiotaugliche, glaubensvolle Tracks.
+
+@sg-praise-worship mains=mg-gospel,mg-pop tags=wide,bright
+Praise & worship | Slow-building worship with piano, pads and big, open choruses. | praise and worship | worship
+en: Slow-building worship music with gentle piano, warm pads and guitars that grow into big, open, congregational choruses that everyone can sing. || Pick it for reverent, emotional, soaring pieces.
+cs: Chvály a uctívání | Pomalu gradující chvalozpěvy s jemným pianem, hřejivými pady a kytarami, které přerůstají ve velké, otevřené refrény pro celé shromáždění. || Vyberte pro uctivé, emotivní, stoupající skladby.
+de: Lobpreis & Anbetung | Langsam aufbauende Lobpreismusik mit sanftem Klavier, warmen Pads und Gitarren, die zu großen, offenen Gemeinde-Refrains anwachsen. || Wählen Sie dies für ehrfürchtige, emotionale, aufsteigende Stücke.
+
+@sg-mass-choir mains=mg-gospel tags=big,bright
+Mass-choir gospel | A huge choir with organ and band building to shouting climaxes. | mass-choir gospel | mass choir
+en: Gospel built around a huge choir, backed by organ, piano and a live band, building verse by verse to joyous, shouting climaxes. || Pick it for powerful, celebratory, overwhelming moments.
+cs: Gospel s velkým sborem | Gospel postavený kolem obrovského sboru za doprovodu varhan, piana a živé kapely, gradující sloku po sloce k radostným, jásavým vrcholům. || Vyberte pro silné, oslavné, ohromující chvíle.
+de: Massenchor-Gospel | Gospel rund um einen riesigen Chor mit Orgel, Klavier und Live-Band, der sich Strophe um Strophe zu jubelnden, rufenden Höhepunkten steigert. || Wählen Sie dies für kraftvolle, festliche, überwältigende Momente.
+
+@sg-southern-gospel mains=mg-gospel,mg-country tags=organic,acoustic
+Southern gospel | Country-flavoured gospel with close harmonies and piano. | Southern gospel | Southern gospel
+en: Country-flavoured gospel from the American South, with close four-part vocal harmonies, bouncy piano, acoustic guitar and a warm, homely feel. || Pick it for rootsy, heartfelt, harmony-rich tracks.
+cs: Jižanský gospel | Gospel s příchutí country z amerického Jihu, s těsnými čtyřhlasými vokálními harmoniemi, poskakujícím pianem, akustickou kytarou a hřejivým, domáckým pocitem. || Vyberte pro kořenové, procítěné skladby bohaté na harmonie.
+de: Southern Gospel | Country-gefärbter Gospel aus dem amerikanischen Süden, mit engen vierstimmigen Gesangsharmonien, federndem Klavier, Akustikgitarre und warmem, heimeligem Gefühl. || Wählen Sie dies für wurzelechte, gefühlvolle, harmoniereiche Tracks.
+
+@sg-gospel-trap mains=mg-gospel,mg-trap,mg-hiphop tags=bright
+Gospel trap | Trap drums and 808s under church organ, choir and praise. | gospel trap | gospel trap
+en: Trap drums, rolling hats and 808s under church organ, choir stabs and uplifting chords, so the beat hits hard while still sounding hopeful. || Pick it for faith-based, hard-hitting rap beats.
+cs: Gospel trap | Trapové bicí, valivé hi-haty a 808 pod kostelními varhanami, údery sboru a povznášejícími akordy, takže beat tvrdě udeří a přitom zní nadějně. || Vyberte pro tvrdé rapové beaty s vírou.
+de: Gospel Trap | Trap-Drums, rollende Hats und 808s unter Kirchenorgel, Chor-Stabs und erhebenden Akkorden, sodass der Beat hart trifft und trotzdem hoffnungsvoll klingt. || Wählen Sie dies für glaubensbasierte, harte Rap-Beats.
+
+@sg-gospel-drill mains=mg-gospel,mg-drill tags=dark
+Gospel drill | Drill slides and snares under sacred choir and organ samples. | gospel drill | gospel drill
+en: Drill's sliding 808s and skippy snares set under sacred choir and organ samples, turning a dark rhythm into something defiant and hopeful. || Pick it for faith-based drill with weight.
+cs: Gospel drill | Klouzavé 808 a poskakující virbly drillu pod posvátnými samply sboru a varhan, které mění temný rytmus v něco vzdorného a nadějného. || Vyberte pro drill s vírou a vahou.
+de: Gospel Drill | Die gleitenden 808s und hüpfenden Snares des Drill unter sakralen Chor- und Orgel-Samples, die einen dunklen Rhythmus in etwas Trotziges und Hoffnungsvolles verwandeln. || Wählen Sie dies für glaubensbasierten Drill mit Gewicht.
+
+@sg-afro-gospel mains=mg-gospel,mg-afrobeats tags=bright,warm
+Afro-gospel | Joyful African praise music with highlife guitars and percussion. | Afro-gospel | Afro-gospel
+en: Joyful African praise music with bright highlife guitars, bouncing Afro percussion, call-and-response choirs and a dancing, celebratory energy. || Pick it for colourful, danceable worship tracks.
+cs: Afro-gospel | Radostná africká chvalozpěvná hudba s jasnými kytarami highlife, poskakujícími afro perkusemi, sbory ve stylu výzva–odpověď a taneční, oslavnou energií. || Vyberte pro barevné, taneční chvalozpěvy.
+de: Afro-Gospel | Fröhliche afrikanische Lobpreismusik mit hellen Highlife-Gitarren, federnder Afro-Percussion, Call-and-Response-Chören und tanzender, festlicher Energie. || Wählen Sie dies für bunte, tanzbare Lobpreis-Tracks.
+
+@sg-quartet-gospel mains=mg-gospel tags=organic,retro
+Quartet gospel | Vintage four-voice harmony groups with sparse guitar and rhythm. | vintage quartet gospel | quartet gospel
+en: Vintage gospel sung by four-voice harmony groups, with tight, interlocking vocals over sparse guitar, bass and light percussion. || Pick it for warm, old-time, harmony-led pieces.
+cs: Kvartetní gospel | Vintage gospel zpívaný čtyřhlasými skupinami, s těsnými, proplétajícími se hlasy nad řídkou kytarou, basou a lehkými perkusemi. || Vyberte pro hřejivé, staromódní skladby vedené harmonií.
+de: Quartett-Gospel | Vintage-Gospel, gesungen von vierstimmigen Harmoniegruppen, mit engen, ineinandergreifenden Stimmen über sparsamer Gitarre, Bass und leichter Percussion. || Wählen Sie dies für warme, altmodische, harmoniegeführte Stücke.
+
+@sg-spirituals mains=mg-gospel,mg-blues tags=soft,organic
+Spirituals | Slow, haunting traditional hymns with hums and simple accompaniment. | traditional spirituals | spirituals
+en: Slow, haunting traditional songs of faith and longing, carried by humming voices, handclaps or a simple guitar or piano. Deeply moving. || Pick it for solemn, soulful, stripped-back pieces.
+cs: Spirituály | Pomalé, podmanivé tradiční písně víry a touhy nesené broukajícími hlasy, tlesky nebo jednoduchou kytarou či pianem. Hluboce dojemné. || Vyberte pro vážné, procítěné, osekané skladby.
+de: Spirituals | Langsame, eindringliche traditionelle Lieder von Glaube und Sehnsucht, getragen von summenden Stimmen, Handclaps oder schlichter Gitarre oder Klavier. Zutiefst bewegend. || Wählen Sie dies für feierliche, gefühlvolle, reduzierte Stücke.
+
+@sg-gospel-soul mains=mg-gospel,mg-rnb tags=warm,organic
+Gospel soul | Soul grooves with church chords, organ and impassioned vocals. | gospel soul | gospel soul
+en: Soul music rooted in church: warm grooves, gospel chord changes, Hammond organ and impassioned, testifying vocals. Heartfelt and powerful. || Pick it for deep, emotional, uplifting soul beats.
+cs: Gospel soul | Soul zakořeněný v kostele: hřejivé groovy, gospelové změny akordů, Hammondovy varhany a vášnivý, vyznávající zpěv. Procítěný a silný. || Vyberte pro hluboké, emotivní a povznášející soulové beaty.
+de: Gospel Soul | Soul mit kirchlichen Wurzeln: warme Grooves, Gospel-Akkordwechsel, Hammond-Orgel und leidenschaftlicher, bezeugender Gesang. Gefühlvoll und kraftvoll. || Wählen Sie dies für tiefe, emotionale, erhebende Soul-Beats.
+
+@sg-gospel-blues mains=mg-gospel,mg-blues tags=organic
+Gospel blues | Bluesy guitar and piano carrying sacred songs. | gospel blues | gospel blues
+en: Sacred songs sung over bluesy slide guitar or barrelhouse piano, mixing church feeling with the raw, earthy sound of the blues. || Pick it for gritty, soulful, old-time spiritual tracks.
+cs: Gospel blues | Posvátné písně zpívané nad bluesovou slide kytarou nebo hospodským pianem, spojující kostelní cítění se syrovým, zemitým zvukem blues. || Vyberte pro drsné, procítěné, staromódní duchovní skladby.
+de: Gospel Blues | Geistliche Lieder über bluesiger Slide-Gitarre oder Barrelhouse-Klavier, die kirchliches Gefühl mit dem rohen, erdigen Klang des Blues verbinden. || Wählen Sie dies für raue, gefühlvolle, altmodische spirituelle Tracks.
+
+@sg-modern-country mains=mg-country tags=organic,conventional
+Modern Nashville country | Polished country with big drums, twangy guitars and hooks. | modern Nashville country | modern country
+en: Polished modern country from Nashville with big live drums, twangy electric and acoustic guitars, pedal steel and catchy, radio-sized hooks. || Pick it for slick, heartfelt, radio-ready country.
+cs: Moderní nashvillské country | Uhlazené moderní country z Nashvillu s velkými živými bicími, nosovými elektrickými i akustickými kytarami, pedálovou steel kytarou a chytlavými refrény pro rádio. || Vyberte pro vyleštěné, procítěné country do rádia.
+de: ~Moderner Nashville-Country | Polierter moderner Country aus Nashville mit großen Live-Drums, näselnden E- und Akustikgitarren, Pedal-Steel und eingängigen, radiotauglichen Hooks. || Wählen Sie dies für glatten, gefühlvollen, radiotauglichen Country.
+
+@sg-country-pop mains=mg-country,mg-pop tags=bright
+Country pop | Bright pop songs with acoustic guitar and country twang. | country pop | country pop
+en: Bright, catchy pop songs dressed in acoustic guitar, light banjo or fiddle and a gentle country twang, built around big choruses. || Pick it for sunny, sing-along, crossover songs.
+cs: Country pop | Jasné, chytlavé popové písně oděné do akustické kytary, lehkého bendža nebo houslí a jemného country nádechu, postavené kolem velkých refrénů. || Vyberte pro slunečné písně ke zpívání na pomezí žánrů.
+de: Country-Pop | Helle, eingängige Pop-Songs mit Akustikgitarre, leichtem Banjo oder Fiddle und sanftem Country-Twang, gebaut um große Refrains. || Wählen Sie dies für sonnige Crossover-Songs zum Mitsingen.
+
+@sg-country-rap mains=mg-country,mg-trap,mg-hiphop tags=organic
+Country rap / country trap | Banjo or slide guitar loops over trap drums and 808s. | country trap | country rap
+en: Banjo, acoustic or slide guitar loops set over trap drums and booming 808s, mixing rural storytelling with modern rap swagger. || Pick it for rootsy, hard-hitting crossover beats.
+cs: Country rap / country trap | Smyčky bendža, akustické nebo slide kytary nad trapovými bicími a dunivými 808, spojující venkovské vyprávění s moderním rapovým stylem. || Vyberte pro kořenové, tvrdé beaty na pomezí žánrů.
+de: Country-Rap / Country-Trap | Banjo-, Akustik- oder Slide-Gitarren-Loops über Trap-Drums und dröhnenden 808s, die ländliches Erzählen mit modernem Rap-Swagger verbinden. || Wählen Sie dies für wurzelechte, harte Crossover-Beats.
+
+@sg-outlaw-country mains=mg-country tags=organic,retro
+Outlaw country | Raw, rebellious 70s country with gritty guitars. | outlaw country | outlaw country
+en: Raw, rebellious 1970s country with gritty electric guitars, a loose, honky-tonk band feel and a tough, road-worn attitude. || Pick it for rough, defiant, whiskey-soaked tracks.
+cs: Outlaw country | Syrové, rebelské country 70. let s drsnými elektrickými kytarami, volným pocitem honky-tonk kapely a tvrdým postojem ošlehaným cestou. || Vyberte pro drsné, vzdorné skladby nasáklé whiskey.
+de: Outlaw Country | Roher, rebellischer Country der 1970er mit rauen E-Gitarren, lockerem Honky-Tonk-Band-Gefühl und harter, straßenmüder Haltung. || Wählen Sie dies für raue, trotzige, whiskeygetränkte Tracks.
+
+@sg-bluegrass mains=mg-country,mg-folk tags=acoustic,fast
+Bluegrass | Fast acoustic picking on banjo, fiddle, mandolin and guitar. | bluegrass | bluegrass
+en: Fast, virtuosic acoustic music with banjo, fiddle, mandolin, guitar and upright bass trading quick, bright melodies and solos. || Pick it for lively, rustic, all-acoustic tracks.
+cs: Bluegrass | Rychlá, virtuózní akustická hudba, kde si bendžo, housle, mandolína, kytara a kontrabas předávají rychlé, jasné melodie a sóla. || Vyberte pro živé, rustikální, čistě akustické skladby.
+de: Bluegrass | Schnelle, virtuose Akustikmusik, bei der Banjo, Fiddle, Mandoline, Gitarre und Kontrabass flinke, helle Melodien und Soli austauschen. || Wählen Sie dies für lebhafte, rustikale, rein akustische Tracks.
+
+@sg-honky-tonk mains=mg-country tags=organic,retro
+Honky-tonk | Barroom country with shuffling rhythm, steel guitar and piano. | honky-tonk country | honky-tonk
+en: Classic barroom country with a shuffling two-step rhythm, crying pedal steel, tinkling piano and songs about heartbreak and nights out. || Pick it for retro, danceable, dive-bar country.
+cs: Honky-tonk | Klasické hospodské country se šoupavým rytmem two-step, plačící pedálovou steel kytarou, cinkavým pianem a písněmi o zlomeném srdci a nocích venku. || Vyberte pro retro, taneční country z hospody.
+de: Honky-Tonk | Klassischer Kneipen-Country mit schlurfendem Two-Step-Rhythmus, weinender Pedal-Steel, klimperndem Klavier und Liedern über Herzschmerz und lange Nächte. || Wählen Sie dies für retro, tanzbaren Spelunken-Country.
+
+@sg-americana mains=mg-country,mg-folk tags=organic,acoustic
+Americana | Rootsy blend of folk, country and blues with organic warmth. | rootsy Americana | Americana
+en: A rootsy blend of folk, country, blues and rock, with acoustic and electric guitars, organ, mandolin and an honest, lived-in warmth. || Pick it for earthy, story-driven, organic tracks.
+cs: Americana | Kořenový mix folku, country, blues a rocku s akustickými i elektrickými kytarami, varhanami, mandolínou a upřímnou, zažitou hřejivostí. || Vyberte pro zemité, přirozené skladby, které vyprávějí příběh.
+de: Americana | Eine wurzelechte Mischung aus Folk, Country, Blues und Rock, mit Akustik- und E-Gitarren, Orgel, Mandoline und ehrlicher, gelebter Wärme. || Wählen Sie dies für erdige, erzählende, organische Tracks.
+
+@sg-alt-country mains=mg-country,mg-rock tags=organic
+Alt-country | Country songwriting with indie-rock grit and looseness. | alt-country | alt-country
+en: Country songwriting played with indie and punk-rock grit: loose drums, ragged guitars and steel, less polished and more personal than Nashville. || Pick it for raw, melancholy, rootsy band tracks.
+cs: Alt-country | Countryové písničkářství hrané s drsností indie a punk rocku: volné bicí, otrhané kytary a steel kytara, méně uhlazené a osobnější než Nashville. || Vyberte pro syrové, melancholické, kořenové kapelové skladby.
+de: Alt-Country | Country-Songwriting mit Indie- und Punkrock-Biss: lockere Drums, zerfranste Gitarren und Steel, weniger poliert und persönlicher als Nashville. || Wählen Sie dies für rohe, melancholische, wurzelechte Band-Tracks.
+
+@sg-bro-country mains=mg-country tags=bright,conventional
+Bro-country | Party-ready country with rock guitars and hip-hop beats. | party bro-country | bro-country
+en: Party-ready modern country with loud rock guitars, programmed hip-hop-style beats and laid-back songs about trucks, summer and good times. || Pick it for upbeat, summery, tailgate anthems.
+cs: Bro-country | Moderní country na párty s hlasitými rockovými kytarami, programovanými beaty v hip-hopovém stylu a pohodovými písněmi o autech, létě a dobrých časech. || Vyberte pro svižné, letní hymny na grilovačky.
+de: Bro-Country | Partytauglicher moderner Country mit lauten Rockgitarren, programmierten Beats im Hip-Hop-Stil und lässigen Songs über Pick-ups, Sommer und gute Zeiten. || Wählen Sie dies für flotte, sommerliche Party-Hymnen.
+
+@sg-western-swing mains=mg-country,mg-jazz tags=bright,retro
+Western swing | Swinging country dance music with fiddle, steel and horns. | Western swing | Western swing
+en: Swinging 1930s and 40s country dance music mixing fiddle, steel guitar and piano with jazz horns and a bouncing big-band rhythm. || Pick it for playful, vintage, dance-hall grooves.
+cs: Western swing | Houpavá country taneční hudba 30. a 40. let, která míchá housle, steel kytaru a piano s jazzovými dechy a poskakujícím rytmem big bandu. || Vyberte pro hravé, vintage groovy z tanečního sálu.
+de: Western Swing | Swingende Country-Tanzmusik der 1930er und 40er, die Fiddle, Steel-Gitarre und Klavier mit Jazz-Bläsern und federndem Big-Band-Rhythmus mischt. || Wählen Sie dies für verspielte Vintage-Tanzsaal-Grooves.
+
+@sg-country-rock mains=mg-country,mg-rock tags=organic
+Country rock | Rock drums and electric guitars with country harmony and twang. | country rock | country rock
+en: Rock drums and electric guitars blended with country harmonies, twangy leads and steel guitar, laid-back but with a driving band groove. || Pick it for warm, open-road, guitar-led tracks.
+cs: Country rock | Rockové bicí a elektrické kytary spojené s country harmoniemi, nosovými sóly a steel kytarou, uvolněné, ale s hnacím groovem kapely. || Vyberte pro hřejivé kytarové skladby na otevřenou silnici.
+de: Country-Rock | Rock-Drums und E-Gitarren, verbunden mit Country-Harmonien, näselnden Leads und Steel-Gitarre, entspannt, aber mit treibendem Band-Groove. || Wählen Sie dies für warme, gitarrengeführte Open-Road-Tracks.
+
+@sg-red-dirt mains=mg-country tags=organic
+Texas / red-dirt country | Raw, independent Texas and Oklahoma country with live grit. | Texas red-dirt country | red-dirt country
+en: Raw, independent country from Texas and Oklahoma with a loose live-band sound, gritty guitars, fiddle and down-to-earth storytelling. || Pick it for honest, dusty, live-feel country.
+cs: Texaské / red-dirt country | Syrové nezávislé country z Texasu a Oklahomy s volným zvukem živé kapely, drsnými kytarami, houslemi a přízemním vyprávěním. || Vyberte pro upřímné, zaprášené country s pocitem živého hraní.
+de: Texas-Country / Red Dirt | Roher, unabhängiger Country aus Texas und Oklahoma mit lockerem Live-Band-Sound, rauen Gitarren, Fiddle und bodenständigem Erzählen. || Wählen Sie dies für ehrlichen, staubigen Country mit Live-Gefühl.
+
+@sg-bubblegum-bass mains=mg-hyperpop,mg-pop tags=bright,experimental
+Bubblegum bass | Sugary, plastic-sounding pop with bouncy, squeaky synths. | bubblegum bass | bubblegum bass
+en: Sugary, glossy and deliberately plastic-sounding pop with bouncy, squeaky synths, booming bass and cartoonish, pitched-up vocals that sound unreal. || Pick it for playful, over-the-top, candy-coloured tracks.
+cs: Bubblegum bass | Sladký, lesklý a záměrně umělohmotně znějící pop s pružnými, pištivými syntezátory, dunivou basou a kreslenými, zrychlenými vokály. || Vyberte pro hravé, přehnané skladby v barvách bonbonů.
+de: Bubblegum Bass | Zuckersüßer, glänzender und absichtlich plastikartig klingender Pop mit federnden, quietschenden Synths, dröhnendem Bass und cartoonhaften, hochgepitchten Vocals. || Wählen Sie dies für verspielte, überdrehte, bonbonbunte Tracks.
+
+@sg-digicore mains=mg-hyperpop,mg-trap tags=experimental,bright
+Digicore | Online-made, glitchy rap-pop with trap drums and pitched vocals. | digicore | digicore
+en: Internet-born rap-pop made by young producers online, with trap drums, glitchy edits, heavily pitched vocals and bright, emotional melodies. || Pick it for chaotic, emotional, Discord-era tracks.
+cs: Digicore | Rap-pop zrozený na internetu od mladých producentů, s trapovými bicími, glitchovými střihy, silně laděnými vokály a jasnými, emotivními melodiemi. || Vyberte pro chaotické, emotivní skladby éry Discordu.
+de: Digicore | Im Internet geborener Rap-Pop junger Online-Produzenten, mit Trap-Drums, glitchigen Schnitten, stark gepitchten Vocals und hellen, emotionalen Melodien. || Wählen Sie dies für chaotische, emotionale Tracks der Discord-Ära.
+
+@sg-glitchcore mains=mg-hyperpop,mg-electronic tags=experimental,aggressive
+Glitchcore | Stuttering, glitch-cut pop with blown-out bass and chaos. | glitchcore | glitchcore
+en: Pop and rap chopped into stuttering glitches, sudden cuts and blown-out bass, with bright melodies poking through the chaos. Overloaded on purpose. || Pick it for frantic, maximalist tracks.
+cs: Glitchcore | Pop a rap rozsekané do zadrhávajících glitchů, náhlých střihů a přebuzené basy, s jasnými melodiemi prosvítajícími chaosem. Záměrně přetížené. || Vyberte pro zběsilé, maximalistické skladby.
+de: Glitchcore | Pop und Rap, zerhackt in stotternde Glitches, plötzliche Schnitte und übersteuerten Bass, mit hellen Melodien, die durchs Chaos scheinen. Absichtlich überladen. || Wählen Sie dies für hektische, maximalistische Tracks.
+
+@sg-nightcore mains=mg-hyperpop tags=fast,bright
+Nightcore | Sped-up, pitched-up dance-pop with breathless energy. | sped-up nightcore | nightcore
+en: Dance-pop sped up and pitched up so voices sound high and bright, with fast, euphoric beats and a breathless, anime-style energy. || Pick it for hyper, sugary, sped-up tracks.
+cs: Nightcore | Dance-pop zrychlený a zvýšený tak, že hlasy znějí vysoko a jasně, s rychlými, euforickými beaty a bez dechu energií ve stylu anime. || Vyberte pro hyperaktivní, sladké, zrychlené skladby.
+de: Nightcore | Dance-Pop, beschleunigt und hochgepitcht, sodass Stimmen hoch und hell klingen, mit schnellen, euphorischen Beats und atemloser Anime-Energie. || Wählen Sie dies für überdrehte, zuckersüße, beschleunigte Tracks.
+
+@sg-dariacore mains=mg-hyperpop,mg-club tags=experimental,fast
+Dariacore | Hyper-fast, mash-up-heavy chopped samples over Jersey kicks. | dariacore | dariacore
+en: Hyper-fast, chaotic music built from heavily chopped and pitched pop samples mashed together over bouncing Jersey-club kicks and breakbeats. || Pick it for absurd, high-speed, meme-energy tracks.
+cs: Dariacore | Extrémně rychlá, chaotická hudba z hodně rozsekaných a laděných popových samplů slepených dohromady nad poskakujícími kopáky Jersey clubu a breakbeaty. || Vyberte pro absurdní, rychlé skladby s energií memů.
+de: Dariacore | Extrem schnelle, chaotische Musik aus stark gechoppten und gepitchten Pop-Samples, zusammengemischt über federnden Jersey-Club-Kicks und Breakbeats. || Wählen Sie dies für absurde Hochgeschwindigkeits-Tracks mit Meme-Energie.

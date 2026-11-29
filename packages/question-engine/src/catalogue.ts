@@ -1,4 +1,6 @@
+import type { CategoryId } from "@sonora/blueprint";
 import type { Catalogue, CatalogueOption, Family } from "./catalogue-types";
+import { EXISTING_SUB_MAINS, EXTRA_OPTIONS } from "./catalogue-extra";
 
 /**
  * Curated option catalogue. Phase 1 runs entirely from this file: no LLM key
@@ -13,7 +15,8 @@ type Extra = Partial<Pick<CatalogueOption, "families" | "defines" | "tags" | "co
 const o = (id: string, label: string, meaning: string, clause: string, short: string, extra: Extra = {}): CatalogueOption => ({ id, label, meaning, clause, short, ...extra });
 const F = (...f: Family[]) => f;
 
-const genre: CatalogueOption[] = [
+/** Sub-genres that predate the main/sub split; ids are unchanged so old sessions still resolve. */
+const legacySubgenre: CatalogueOption[] = [
   o("g-dark-trap", "Dark melodic trap", "Minor-key melodies over hard trap drums and long 808s.", "dark melodic trap", "dark melodic trap", { defines: F("trap"), tags: ["dark", "electronic"] }),
   o("g-rage-trap", "Rage / hyper trap", "Distorted synth leads, aggressive 808s, high-energy bounce.", "rage trap", "rage trap", { defines: F("trap", "experimental"), tags: ["aggressive", "electronic"] }),
   o("g-uk-drill", "UK / NY drill", "Sliding 808s, syncopated hats and snares, dark cinematic tone.", "drill", "drill", { defines: F("drill"), tags: ["dark", "electronic"] }),
@@ -274,10 +277,19 @@ const finalDirection: CatalogueOption[] = [
   o("f-radio-length", "Radio length", "Around three minutes.", "radio-length structure", "radio length", { families: F("pop", "afro", "rnb") }),
 ];
 
-export const CATALOGUE: Catalogue = Object.freeze({
-  genre, atmosphere, melodicIdentity, instrumentation, drums, bass, melodicArrangement, tempo,
+const subgenre: CatalogueOption[] = legacySubgenre.map((x) => ({ ...x, mains: EXISTING_SUB_MAINS[x.id] ?? [] }));
+const genre: CatalogueOption[] = [];
+
+const base: Record<CategoryId, CatalogueOption[]> = {
+  genre, subgenre, atmosphere, melodicIdentity, instrumentation, drums, bass, melodicArrangement, tempo,
   harmony, productionAesthetic, soundDesign, arrangement, energy, mixing, finalDirection,
-});
+};
+for (const [c, extra] of Object.entries(EXTRA_OPTIONS) as [CategoryId, CatalogueOption[]][]) base[c].push(...extra);
+
+/** Main genres, in the order they are shown (all at once, "Other" last). */
+export const MAIN_GENRE_IDS: readonly string[] = base.genre.map((x) => x.id);
+
+export const CATALOGUE: Catalogue = Object.freeze(base);
 
 export function findCatalogueOption(id: string): { category: keyof typeof CATALOGUE; option: CatalogueOption } | undefined {
   for (const [category, options] of Object.entries(CATALOGUE)) {

@@ -1,0 +1,180 @@
+## genre
+@mg-hiphop defines=boombap tags=conventional
+Hip-Hop | Sampled loops and head-nod drums built for rapping. | hip-hop | hip-hop
+en: Beats built from looped samples or keys over a steady, nodding drum groove, made to leave room for a rapper. || Pick it for classic rap beats with a strong pocket.
+cs: Hip-hop | Beaty z opakovaných samplů nebo kláves nad stálým, kývavým rytmem bicích, stavěné tak, aby nechaly místo rapperovi. || Vyberte pro klasické rapové beaty s pevným groovem.
+de: Hip-Hop | Beats aus geloopten Samples oder Keys über einem gleichmäßigen, nickenden Drum-Groove, gebaut, um Platz für einen Rapper zu lassen. || Wählen Sie dies für klassische Rap-Beats mit starkem Groove.
+
+@mg-trap defines=trap tags=electronic
+Trap | Booming 808 bass, fast ticking hi-hats and sharp snares. | trap | trap
+en: Deep, booming 808 bass under fast, ticking hi-hats and sharp snares, usually at a half-time pace. The sound behind most modern rap. || Pick it for hard-hitting modern rap beats.
+cs: Trap | Hluboká, dunivá basa 808 pod rychle cvakajícími hi-haty a ostrými virbly, většinou v polovičním tempu. Zvuk většiny dnešního rapu. || Vyberte pro tvrdé, moderní rapové beaty.
+de: Trap | Tiefe, dröhnende 808-Bässe unter schnell tickenden Hi-Hats und scharfen Snares, meist im Half-Time-Tempo. Der Sound hinter dem meisten modernen Rap. || Wählen Sie dies für harte, moderne Rap-Beats.
+
+@mg-drill defines=drill tags=dark,electronic
+Drill | Sliding 808s and off-beat snares with a dark, tense mood. | drill | drill
+en: Gliding 808 bass notes, skippy hi-hats and snares that land in unexpected places, with a dark and tense mood. Born in Chicago, reshaped in London. || Pick it for cold, menacing rap beats.
+cs: Drill | Klouzavé tóny basy 808, poskakující hi-haty a virbly na nečekaných místech, s temnou a napjatou náladou. Zrodil se v Chicagu, proměnil se v Londýně. || Vyberte pro chladné, výhružné rapové beaty.
+de: Drill | Gleitende 808-Basstöne, hüpfende Hi-Hats und Snares an unerwarteten Stellen, dazu eine dunkle, angespannte Stimmung. Entstanden in Chicago, geprägt in London. || Wählen Sie dies für kalte, bedrohliche Rap-Beats.
+
+@mg-rnb defines=rnb tags=smooth
+R&B / Soul | Smooth chords, soulful melodies and a relaxed, sensual groove. | R&B/soul | R&B
+en: Smooth, rich chords, soulful melodies and a relaxed groove that feels warm and sensual. Built around the space a singer needs. || Pick it for slow-jam, romantic or moody vocal beats.
+cs: R&B / soul | Hladké, bohaté akordy, procítěné melodie a uvolněný groove, který působí hřejivě a smyslně. Stavěné kolem prostoru pro zpěváka. || Vyberte pro pomalé, romantické nebo náladové beaty pro zpěv.
+de: R&B / Soul | Weiche, volle Akkorde, gefühlvolle Melodien und ein entspannter Groove, der warm und sinnlich wirkt. Gebaut um den Raum, den ein Sänger braucht. || Wählen Sie dies für langsame, romantische oder stimmungsvolle Gesangs-Beats.
+
+@mg-pop defines=pop tags=bright,conventional
+Pop | Catchy, bright and hook-led with a clean, polished sound. | pop | pop
+en: Catchy, bright music built around a memorable hook, with clean drums and a polished, radio-friendly sound that is easy to sing along to. || Pick it for instant, feel-good songs.
+cs: Pop | Chytlavá, jasná hudba postavená kolem zapamatovatelného refrénu, s čistými bicími a uhlazeným zvukem pro rádio, ke kterému se snadno zpívá. || Vyberte pro okamžitě chytlavé písně s dobrou náladou.
+de: Pop | Eingängige, helle Musik rund um eine einprägsame Hook, mit sauberen Drums und einem polierten, radiotauglichen Sound zum Mitsingen. || Wählen Sie dies für sofort eingängige Gute-Laune-Songs.
+
+@mg-afrobeats defines=afro tags=warm
+Afrobeats | West African rhythms, bouncing percussion and sunny melodies. | Afrobeats | Afrobeats
+en: West African dance music with bouncing percussion, syncopated drums and bright, sunny melodies. Relaxed but always moving, made for dancing in the heat. || Pick it for warm, rhythmic, danceable beats.
+cs: Afrobeats | Západoafrická taneční hudba s poskakujícími perkusemi, synkopovanými bicími a jasnými, slunečnými melodiemi. Uvolněná, ale pořád v pohybu, stvořená k tanci v horku. || Vyberte pro hřejivé, rytmické a taneční beaty.
+de: Afrobeats | Westafrikanische Tanzmusik mit federnder Percussion, synkopierten Drums und hellen, sonnigen Melodien. Entspannt, aber immer in Bewegung, gemacht zum Tanzen in der Hitze. || Wählen Sie dies für warme, rhythmische, tanzbare Beats.
+
+@mg-amapiano defines=afro,house tags=warm
+Amapiano | South African log-drum bass, shuffled percussion and jazzy keys. | amapiano | amapiano
+en: South African dance music with a deep, knocking log-drum bass, shuffling percussion and jazzy piano chords at an unhurried house tempo. || Pick it for smooth, hypnotic dance-floor grooves.
+cs: Amapiano | Jihoafrická taneční hudba s hlubokou, ťukající basou log drum, šoupavými perkusemi a jazzovými akordy piana v klidném house tempu. || Vyberte pro hladké, hypnotické taneční groovy.
+de: Amapiano | Südafrikanische Tanzmusik mit tiefem, klopfendem Log-Drum-Bass, schlurfender Percussion und jazzigen Klavierakkorden in gemächlichem House-Tempo. || Wählen Sie dies für geschmeidige, hypnotische Tanzflächen-Grooves.
+
+@mg-house defines=house tags=electronic
+House | Four-on-the-floor kick, warm chords and a steady dance groove. | house | house
+en: Dance music with a kick drum on every beat, off-beat hi-hats, warm chords and a steady groove around 120–128 BPM. The backbone of club culture. || Pick it for feel-good, steady dance tracks.
+cs: House | Taneční hudba s kopákem na každou dobu, hi-haty mezi dobami, hřejivými akordy a stálým groovem kolem 120–128 BPM. Páteř klubové kultury. || Vyberte pro pohodové, rovnoměrné taneční skladby.
+de: House | Tanzmusik mit einer Kickdrum auf jedem Schlag, Offbeat-Hi-Hats, warmen Akkorden und gleichmäßigem Groove um 120–128 BPM. Das Rückgrat der Clubkultur. || Wählen Sie dies für gut gelaunte, gleichmäßige Tanztracks.
+
+@mg-techno defines=techno,house tags=electronic,dark
+Techno | Driving machine kicks, hypnotic loops and a dark warehouse feel. | techno | techno
+en: Driving, mechanical dance music with a pounding kick, hypnotic repeating loops and few melodies, usually darker and harder than house. Made for long nights. || Pick it for relentless, hypnotic club tracks.
+cs: Techno | Hnací, strojová taneční hudba s dunícím kopákem, hypnotickými opakujícími se smyčkami a málem melodií, obvykle temnější a tvrdší než house. Pro dlouhé noci. || Vyberte pro neúprosné, hypnotické klubové skladby.
+de: Techno | Treibende, maschinelle Tanzmusik mit stampfender Kick, hypnotischen Loops und wenigen Melodien, meist dunkler und härter als House. Gemacht für lange Nächte. || Wählen Sie dies für unerbittliche, hypnotische Club-Tracks.
+
+@mg-trance defines=house,synthwave tags=electronic,bright
+Trance | Euphoric synth leads, long build-ups and rolling arpeggios. | trance | trance
+en: Fast, euphoric dance music with soaring synth melodies, rolling arpeggios and long build-ups that release into big, emotional drops. || Pick it for uplifting, hands-in-the-air moments.
+cs: Trance | Rychlá, euforická taneční hudba se stoupajícími syntezátorovými melodiemi, valícími se arpeggii a dlouhými gradacemi, které vyústí ve velké, emotivní dropy. || Vyberte pro povznášející chvíle s rukama nahoře.
+de: Trance | Schnelle, euphorische Tanzmusik mit aufsteigenden Synth-Melodien, rollenden Arpeggios und langen Build-ups, die sich in große, emotionale Drops entladen. || Wählen Sie dies für erhebende Hände-hoch-Momente.
+
+@mg-dnb defines=dnb tags=electronic,fast
+Drum & Bass | Fast breakbeats around 174 BPM over deep, rolling bass. | drum & bass | drum & bass
+en: Very fast, chopped-up drum breaks around 170–175 BPM over deep, rolling sub-bass. It feels urgent on top and smooth underneath. || Pick it for high-speed, high-energy tracks.
+cs: Drum & bass | Velmi rychlé, rozsekané breakbeaty kolem 170–175 BPM nad hlubokou, valící se sub-basou. Nahoře naléhavé, vespod hladké. || Vyberte pro rychlé skladby plné energie.
+de: Drum & Bass | Sehr schnelle, zerschnittene Drum-Breaks um 170–175 BPM über tiefem, rollendem Sub-Bass. Oben drängend, darunter geschmeidig. || Wählen Sie dies für schnelle, energiegeladene Tracks.
+
+@mg-ukg defines=garage,house tags=electronic
+UK Garage / Bass | Skippy, swung UK club rhythms and heavy wobbling bass. | UK garage/bass | UK garage
+en: British club music with skippy, swung drum patterns, chopped vocals and heavy, wobbling basslines, from 2-step garage to dubstep and grime. || Pick it for bouncy, bass-heavy UK club beats.
+cs: UK garage / bass | Britská klubová hudba s poskakujícími, swingujícími bicími, rozsekanými vokály a těžkými, vlnícími se basami – od 2-step garage po dubstep a grime. || Vyberte pro pružné britské klubové beaty s mohutnou basou.
+de: UK Garage / Bass | Britische Clubmusik mit hüpfenden, geswingten Drums, gechoppten Vocals und schweren, wabernden Basslines, von 2-Step-Garage bis Dubstep und Grime. || Wählen Sie dies für federnde, bassstarke UK-Club-Beats.
+
+@mg-dancehall defines=reggae,afro tags=warm
+Dancehall / Reggae | Jamaican off-beat skank, deep bass and bouncing riddims. | dancehall/reggae | dancehall
+en: Jamaican music built on deep bass and an off-beat rhythm, from laid-back roots reggae to the punchy, digital riddims of modern dancehall. || Pick it for sunny, swaying or bouncing Caribbean grooves.
+cs: Dancehall / reggae | Jamajská hudba postavená na hluboké base a rytmu mezi dobami – od klidného roots reggae po úderné digitální riddimy moderního dancehallu. || Vyberte pro slunečné, houpavé nebo poskakující karibské groovy.
+de: Dancehall / Reggae | Jamaikanische Musik auf tiefem Bass und Offbeat-Rhythmus, vom entspannten Roots-Reggae bis zu den knackigen, digitalen Riddims des modernen Dancehall. || Wählen Sie dies für sonnige, wiegende oder federnde karibische Grooves.
+
+@mg-latin defines=latin,pop tags=warm
+Latin / Reggaeton | Dembow rhythm, Latin percussion and hot, danceable hooks. | Latin/reggaeton | reggaeton
+en: Latin American dance music, led by the bouncing dembow rhythm of reggaeton, with hand percussion, warm guitars and catchy, hot hooks. || Pick it for sensual, party-ready Latin beats.
+cs: Latin / reggaeton | Latinskoamerická taneční hudba vedená poskakujícím rytmem dembow z reggaetonu, s ručními perkusemi, hřejivými kytarami a chytlavými, horkými refrény. || Vyberte pro smyslné latinské beaty na párty.
+de: Latin / Reggaeton | Lateinamerikanische Tanzmusik, angeführt vom federnden Dembow-Rhythmus des Reggaeton, mit Handpercussion, warmen Gitarren und eingängigen, heißen Hooks. || Wählen Sie dies für sinnliche, partytaugliche Latin-Beats.
+
+@mg-baile defines=latin,trap tags=aggressive
+Baile Funk | Brazilian favela funk: raw tamborzão drums and booming bass. | Brazilian baile funk | baile funk
+en: Brazilian funk from the favelas of Rio and São Paulo: raw, stuttering tamborzão drums, booming bass and chopped vocal shouts. Loud, rough and made for the party. || Pick it for wild, bass-heavy party beats.
+cs: Baile funk | Brazilský funk z favel Ria a São Paula: syrové, zadrhávající bicí tamborzão, dunivá basa a rozsekané vokální výkřiky. Hlasitý, drsný a stvořený pro párty. || Vyberte pro divoké párty beaty s mohutnou basou.
+de: Baile Funk | Brasilianischer Funk aus den Favelas von Rio und São Paulo: rohe, stotternde Tamborzão-Drums, dröhnender Bass und gechoppte Vocal-Shouts. Laut, rau und für die Party gemacht. || Wählen Sie dies für wilde, bassstarke Party-Beats.
+
+@mg-phonk defines=trap,lofi tags=dark,aggressive
+Phonk | Memphis-rap samples, cowbell melodies and distorted 808s. | phonk | phonk
+en: Dark, gritty rap music built on old Memphis-style vocal samples, cowbell melodies and heavily distorted 808 bass, often with a lo-fi, tape-worn edge. || Pick it for aggressive drift, gym or night-drive beats.
+cs: Phonk | Temná, drsná rapová hudba postavená na starých vokálních samplech v memphiském stylu, melodiích z kravských zvonců a silně zkreslené 808 basy, často s ošoupaným lo-fi nádechem. || Vyberte pro agresivní beaty na drift, posilovnu nebo noční jízdu.
+de: Phonk | Dunkle, raue Rap-Musik aus alten Vocal-Samples im Memphis-Stil, Cowbell-Melodien und stark verzerrten 808-Bässen, oft mit abgenutzter Lo-Fi-Kante. || Wählen Sie dies für aggressive Drift-, Gym- oder Nachtfahrt-Beats.
+
+@mg-lofi defines=lofi,boombap tags=lofi,calm
+Lo-Fi | Soft, dusty, relaxed beats with warm vinyl and tape character. | lo-fi | lo-fi
+en: Soft, relaxed and slightly dusty beats with gentle drums, jazzy chords and the warm crackle of old vinyl or tape. Calm background music. || Pick it for studying, relaxing or late-night chilling.
+cs: Lo-fi | Měkké, uvolněné a lehce zaprášené beaty s jemnými bicími, jazzovými akordy a hřejivým praskáním staré desky nebo pásky. Klidná hudba do pozadí. || Vyberte pro studium, odpočinek nebo noční pohodu.
+de: Lo-Fi | Weiche, entspannte und leicht staubige Beats mit sanften Drums, jazzigen Akkorden und dem warmen Knistern alter Platten oder Bänder. Ruhige Hintergrundmusik. || Wählen Sie dies zum Lernen, Entspannen oder für späte Abende.
+
+@mg-jazz defines=jazz,rnb tags=organic
+Jazz / Neo-Soul | Rich extended chords, live-feel grooves and improvised colour. | jazz/neo-soul | jazz
+en: Rich, colourful chords, loose live-feeling grooves and improvised-sounding melodies, from smoky jazz clubs to warm, modern neo-soul. || Pick it for sophisticated, musical and laid-back beats.
+cs: Jazz / neo-soul | Bohaté, barevné akordy, volné groovy jako od živé kapely a melodie, které znějí improvizovaně – od zakouřených jazzových klubů po hřejivý moderní neo-soul. || Vyberte pro vytříbené, muzikální a pohodové beaty.
+de: Jazz / Neo-Soul | Reiche, farbige Akkorde, lockere Grooves wie von einer Live-Band und improvisiert klingende Melodien, vom verrauchten Jazzclub bis zum warmen, modernen Neo-Soul. || Wählen Sie dies für anspruchsvolle, musikalische und entspannte Beats.
+
+@mg-funk defines=funk,house tags=bright
+Funk / Disco | Tight syncopated grooves, slap bass and glittering dance strings. | funk/disco | funk
+en: Tight, syncopated grooves with popping bass, choppy guitars and horns, through to the four-on-the-floor shine and strings of disco. Pure feel-good movement. || Pick it for groovy, joyful dance beats.
+cs: Funk / disco | Těsné, synkopované groovy s výraznou basou, sekanými kytarami a dechy, až po rovnoměrný lesk a smyčce disca. Čistý pohyb pro dobrou náladu. || Vyberte pro groovy, radostné taneční beaty.
+de: Funk / Disco | Enge, synkopierte Grooves mit knackigem Bass, abgehackten Gitarren und Bläsern, bis hin zum Four-on-the-Floor-Glanz und den Streichern der Disco. Pure Gute-Laune-Bewegung. || Wählen Sie dies für groovige, fröhliche Tanz-Beats.
+
+@mg-rock defines=rock,organic tags=organic
+Rock / Alternative | Guitars, live drums and band energy, from indie to heavy. | rock/alternative | rock
+en: Band music driven by electric guitars, live drums and bass, from dreamy indie and shoegaze to loud punk and heavy riffs. || Pick it for raw, guitar-led energy or a live-band feel.
+cs: Rock / alternativa | Kapelová hudba hnaná elektrickými kytarami, živými bicími a basou – od snového indie a shoegaze po hlasitý punk a těžké riffy. || Vyberte pro syrovou kytarovou energii nebo pocit živé kapely.
+de: Rock / Alternative | Bandmusik, angetrieben von E-Gitarren, Live-Drums und Bass, vom verträumten Indie und Shoegaze bis zu lautem Punk und schweren Riffs. || Wählen Sie dies für rohe Gitarrenenergie oder ein Live-Band-Gefühl.
+
+@mg-electronic defines=synthwave,experimental tags=electronic
+Electronic | Synth-built music beyond the club: retro, experimental or abstract. | electronic | electronic
+en: Music made mainly with synthesisers and computers that is not tied to one dance style, from retro synthwave to glitchy, experimental sound design. || Pick it for futuristic, synth-led or unusual beats.
+cs: Elektronika | Hudba tvořená hlavně syntezátory a počítači, která není svázaná s jedním tanečním stylem – od retro synthwave po glitchový, experimentální zvukový design. || Vyberte pro futuristické, syntezátorové nebo neobvyklé beaty.
+de: Elektronik | Musik, die vor allem mit Synthesizern und Computern entsteht und an keinen Tanzstil gebunden ist, vom Retro-Synthwave bis zum glitchigen, experimentellen Sounddesign. || Wählen Sie dies für futuristische, synthgetragene oder ungewöhnliche Beats.
+
+@mg-ambient defines=ambient tags=calm
+Ambient / Downtempo | Slow, spacious textures with little or gentle percussion. | ambient/downtempo | ambient
+en: Slow, spacious music made of drifting textures and soft tones, with little or very gentle percussion. It sets a mood rather than a beat. || Pick it for calm, atmospheric or meditative pieces.
+cs: Ambient / downtempo | Pomalá, prostorná hudba z plujících textur a měkkých tónů, s minimem nebo jen velmi jemnými perkusemi. Spíš vytváří náladu než rytmus. || Vyberte pro klidné, atmosférické nebo meditativní skladby.
+de: Ambient / Downtempo | Langsame, weiträumige Musik aus schwebenden Texturen und weichen Tönen, mit wenig oder sehr sanfter Percussion. Sie erzeugt eher Stimmung als Beat. || Wählen Sie dies für ruhige, atmosphärische oder meditative Stücke.
+
+@mg-cinematic defines=cinematic tags=orchestral,wide
+Cinematic / Orchestral | Film-score strings, brass, choirs and big dramatic swells. | cinematic orchestral | cinematic
+en: Music that sounds like a film or game soundtrack: strings, brass, choirs and deep percussion that build big, dramatic emotion. || Pick it for epic, emotional or story-telling instrumentals.
+cs: Filmová a orchestrální hudba | Hudba, která zní jako soundtrack k filmu nebo hře: smyčce, dechy, sbory a hluboké perkuse budující velké, dramatické emoce. || Vyberte pro epické, emotivní nebo vyprávěcí instrumentálky.
+de: Filmmusik / Orchester | Musik wie ein Film- oder Game-Soundtrack: Streicher, Bläser, Chöre und tiefe Percussion, die große, dramatische Gefühle aufbauen. || Wählen Sie dies für epische, emotionale oder erzählende Instrumentals.
+
+@mg-gospel defines=gospel,rnb tags=bright
+Gospel | Church organ, big choirs and uplifting, soulful chord changes. | gospel | gospel
+en: Church-born music full of organ, piano, big choir harmonies and soulful chord changes that lift you up. Joyful, emotional and powerful. || Pick it for uplifting, spiritual or celebratory beats.
+cs: Gospel | Hudba zrozená v kostele, plná varhan, piana, mohutných sborových harmonií a procítěných akordových změn, které pozvedají. Radostná, emotivní a silná. || Vyberte pro povznášející, duchovní nebo oslavné beaty.
+de: Gospel | In der Kirche geborene Musik voller Orgel, Klavier, großer Chorharmonien und gefühlvoller Akkordwechsel, die einen emporheben. Freudig, emotional und kraftvoll. || Wählen Sie dies für erhebende, spirituelle oder festliche Beats.
+
+@mg-country defines=folk,organic tags=organic,acoustic
+Country | Twangy guitars, steel guitar and storytelling Americana warmth. | country | country
+en: American roots music with twangy acoustic and electric guitars, pedal steel and fiddle, warm and down-to-earth, made for telling stories. || Pick it for heartfelt, rootsy or modern Nashville-style tracks.
+cs: Country | Americká kořenová hudba s nosovými akustickými i elektrickými kytarami, pedálovou steel kytarou a houslemi, hřejivá a přízemní, stvořená k vyprávění příběhů. || Vyberte pro upřímné, kořenové nebo moderní skladby v nashvillském stylu.
+de: Country | Amerikanische Roots-Musik mit näselnden Akustik- und E-Gitarren, Pedal-Steel und Fiddle, warm und bodenständig, gemacht zum Geschichtenerzählen. || Wählen Sie dies für gefühlvolle, wurzelechte oder moderne Tracks im Nashville-Stil.
+
+@mg-hyperpop defines=pop,experimental tags=experimental,bright
+Hyperpop | Exaggerated, glitchy, pitched-up pop turned up to the maximum. | hyperpop | hyperpop
+en: Pop pushed to the extreme: sugary, pitched-up sounds, distorted bass, glitches and sudden switches, playful and chaotic at the same time. || Pick it for loud, colourful, internet-age tracks.
+cs: Hyperpop | Pop dotažený do extrému: sladké, zrychlené zvuky, zkreslená basa, glitche a náhlé zvraty, hravé a chaotické zároveň. || Vyberte pro hlasité, barevné skladby internetové éry.
+de: Hyperpop | Pop bis zum Extrem: zuckersüße, hochgepitchte Sounds, verzerrter Bass, Glitches und plötzliche Wechsel, verspielt und chaotisch zugleich. || Wählen Sie dies für laute, bunte Tracks aus dem Internetzeitalter.
+
+@mg-club defines=house,garage tags=electronic,fast
+Club (Jersey / Baltimore) | Fast, chopped club breaks with bouncing triplet kicks. | Jersey/Baltimore club | Jersey club
+en: Fast American club music around 130–140 BPM with chopped breakbeats, bouncing triplet kick patterns, bed-squeak samples and vocal chops. || Pick it for frantic, bouncy dance-challenge energy.
+cs: Club (Jersey / Baltimore) | Rychlá americká klubová hudba kolem 130–140 BPM s rozsekanými breakbeaty, poskakujícími trojdobými kopáky, samplem vrzající postele a vokálními útržky. || Vyberte pro zběsilou, poskakující energii tanečních výzev.
+de: Club (Jersey / Baltimore) | Schnelle amerikanische Clubmusik um 130–140 BPM mit gechoppten Breakbeats, federnden Triolen-Kicks, quietschenden Bett-Samples und Vocal-Chops. || Wählen Sie dies für hektische, federnde Tanz-Challenge-Energie.
+
+@mg-blues defines=rock,organic,jazz tags=organic
+Blues | Bent guitar notes, twelve-bar shuffles and raw feeling. | blues | blues
+en: Soulful, raw music built on bent guitar notes, twelve-bar chord patterns and a swinging shuffle, full of longing and grit. || Pick it for gritty, emotional, old-soul grooves.
+cs: Blues | Procítěná, syrová hudba postavená na ohýbaných kytarových tónech, dvanáctitaktových akordových schématech a houpavém shuffle, plná touhy a drsnosti. || Vyberte pro drsné, emotivní groovy se starou duší.
+de: Blues | Gefühlvolle, rohe Musik aus gezogenen Gitarrentönen, Zwölftakt-Akkordschemata und schwingendem Shuffle, voller Sehnsucht und Biss. || Wählen Sie dies für raue, emotionale Grooves mit alter Seele.
+
+@mg-folk defines=folk,organic tags=organic,acoustic
+Folk / Acoustic | Acoustic guitars, intimate voices and natural, unplugged sound. | folk/acoustic | folk
+en: Natural, unplugged music built on acoustic guitar, piano, banjo or strings, intimate and honest, with very little electronic production. || Pick it for warm, gentle, organic tracks.
+cs: Folk / akustika | Přirozená hudba bez elektřiny, postavená na akustické kytaře, pianu, bendžu nebo smyčcích, intimní a upřímná, s velmi malým podílem elektronické produkce. || Vyberte pro hřejivé, jemné, přirozené skladby.
+de: Folk / Akustik | Natürliche, unverstärkte Musik aus Akustikgitarre, Klavier, Banjo oder Streichern, intim und ehrlich, mit sehr wenig elektronischer Produktion. || Wählen Sie dies für warme, sanfte, organische Tracks.
+
+@mg-kpop defines=pop,rnb tags=bright
+K-Pop | Polished Korean pop that switches styles inside one song. | K-pop | K-pop
+en: Highly polished Korean pop that mixes dance-pop, hip-hop, R&B and EDM, often switching style between verse, chorus and dance break. || Pick it for slick, high-production idol-style tracks.
+cs: K-pop | Vysoce uhlazený korejský pop, který míchá dance-pop, hip-hop, R&B a EDM a často mění styl mezi slokou, refrénem a tanečním breakem. || Vyberte pro vyleštěné skladby ve stylu idolů s velkou produkcí.
+de: K-Pop | Hochglanzpolierter koreanischer Pop, der Dance-Pop, Hip-Hop, R&B und EDM mischt und oft den Stil zwischen Strophe, Refrain und Dance-Break wechselt. || Wählen Sie dies für glatte, aufwendig produzierte Tracks im Idol-Stil.

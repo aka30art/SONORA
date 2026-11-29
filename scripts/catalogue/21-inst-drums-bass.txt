@@ -1,0 +1,272 @@
+## instrumentation
+@i-acoustic-guitar fam=folk,organic,pop,rock,latin tags=acoustic
+Steel-string acoustic guitar | Bright strummed or picked acoustic guitar. | steel-string acoustic guitar | acoustic guitar
+en: A bright, steel-string acoustic guitar, strummed for rhythm or fingerpicked for melody. Natural, warm and honest, the heart of folk and singer-songwriter music. || Pick it for organic, unplugged or campfire-style beats.
+cs: Akustická kytara s ocelovými strunami | Jasná akustická kytara s ocelovými strunami, brnkaná pro rytmus nebo hraná prsty pro melodii. Přirozená, hřejivá a upřímná, srdce folku i písničkářství. || Vyberte pro přirozené, nezesílené beaty jako u táboráku.
+de: Westerngitarre | Eine helle Akustikgitarre mit Stahlsaiten, geschlagen für Rhythmus oder gezupft für Melodie. Natürlich, warm und ehrlich, das Herz von Folk und Singer-Songwriter-Musik. || Wählen Sie dies für organische, unverstärkte Beats im Lagerfeuer-Stil.
+
+@i-banjo-mandolin fam=folk,organic tags=acoustic,bright
+Banjo and mandolin | Twangy, bright picked folk strings. | banjo and mandolin | banjo and mandolin
+en: Twangy, bright picked strings from American folk and bluegrass: the rolling banjo and the sparkling, high mandolin. Rustic and lively. || Pick it for country, bluegrass, folk-pop or country trap.
+cs: Bendžo a mandolína | Nosové, jasné drnkací struny z amerického folku a bluegrassu: valivé bendžo a jiskřivá, vysoká mandolína. Rustikální a živé. || Vyberte pro country, bluegrass, folk-pop nebo country trap.
+de: Banjo und Mandoline | Näselnde, helle Zupfinstrumente aus amerikanischem Folk und Bluegrass: das rollende Banjo und die funkelnde, hohe Mandoline. Rustikal und lebhaft. || Wählen Sie dies für Country, Bluegrass, Folk-Pop oder Country-Trap.
+
+@i-pedal-steel fam=folk,organic,ambient
+Pedal steel guitar | Sliding, crying country steel guitar. | pedal steel guitar | pedal steel
+en: The sliding, crying sound of a pedal steel guitar, gliding between notes with a sweet, lonely ache. Classic country colour that also works in dreamy ambient music. || Pick it for heartfelt country or wistful textures.
+cs: Pedálová steel kytara | Klouzavý, plačící zvuk pedálové steel kytary, která klouže mezi tóny se sladkou, osamělou bolestí. Klasická country barva, která funguje i ve snovém ambientu. || Vyberte pro procítěné country nebo tesklivé textury.
+de: Pedal-Steel-Gitarre | Der gleitende, weinende Klang einer Pedal-Steel-Gitarre, die mit süßem, einsamem Schmerz zwischen Tönen schwebt. Klassische Country-Farbe, die auch in verträumtem Ambient funktioniert. || Wählen Sie dies für gefühlvollen Country oder wehmütige Texturen.
+
+@i-grand-piano fam=cinematic,pop,jazz,gospel
+Grand piano | A full, rich concert piano. | rich grand piano | grand piano
+en: A full, rich concert grand piano with deep bass notes and clear, ringing highs, able to play big chords or delicate melodies. Classic and expressive. || Pick it for ballads, cinematic pieces, jazz or gospel.
+cs: Koncertní křídlo | Plné, bohaté koncertní křídlo s hlubokými basovými tóny a jasnými, zvonivými výškami, schopné hrát velké akordy i jemné melodie. Klasické a výrazné. || Vyberte pro balady, filmové skladby, jazz nebo gospel.
+de: Konzertflügel | Ein voller, reicher Konzertflügel mit tiefen Basstönen und klaren, klingenden Höhen, der große Akkorde wie zarte Melodien spielen kann. Klassisch und ausdrucksstark. || Wählen Sie dies für Balladen, filmische Stücke, Jazz oder Gospel.
+
+@i-wurlitzer fam=rnb,lofi,jazz,rock tags=warm
+Wurlitzer electric piano | A reedy, slightly gritty vintage keyboard. | Wurlitzer electric piano | Wurlitzer
+en: A vintage electric piano with a reedy, slightly gritty bark that is warmer and rougher than a Rhodes. Soulful, nostalgic and very human. || Pick it for neo-soul, lo-fi, indie and retro grooves.
+cs: Elektrické piano Wurlitzer | Vintage elektrické piano s rákosovým, lehce drsným zvukem, hřejivější a hrubší než Rhodes. Procítěné, nostalgické a velmi lidské. || Vyberte pro neo-soul, lo-fi, indie a retro groovy.
+de: Wurlitzer-E-Piano | Ein Vintage-E-Piano mit näselndem, leicht rauem Klang, wärmer und rauer als ein Rhodes. Gefühlvoll, nostalgisch und sehr menschlich. || Wählen Sie dies für Neo-Soul, Lo-Fi, Indie und Retro-Grooves.
+
+@i-clavinet fam=funk,rnb,boombap tags=bright
+Clavinet | A funky, percussive plucked keyboard. | funky clavinet | clavinet
+en: A funky, percussive keyboard that sounds plucked and snappy, perfect for tight rhythmic riffs. The sound of classic 1970s funk. || Pick it for groovy, syncopated, funk-based beats.
+cs: Clavinet | Funkový, perkusivní klávesový nástroj, který zní drnkavě a švihle, ideální pro těsné rytmické riffy. Zvuk klasického funku 70. let. || Vyberte pro groovy, synkopované beaty založené na funku.
+de: Clavinet | Ein funkiges, perkussives Keyboard, das gezupft und knackig klingt, perfekt für enge rhythmische Riffs. Der Sound des klassischen Funk der 1970er. || Wählen Sie dies für groovige, synkopierte, funkbasierte Beats.
+
+@i-vibraphone fam=jazz,lofi,funk,house tags=soft
+Vibraphone and mallets | Shimmering vibes, marimba and glockenspiel colour. | vibraphone and mallets | vibraphone
+en: Shimmering metal and wooden mallet instruments such as vibraphone, marimba and glockenspiel, ringing softly with a cool, jazzy sparkle. || Pick it for jazz, lo-fi, lounge or delicate pop colour.
+cs: Vibrafon a paličkové nástroje | Třpytivé kovové a dřevěné paličkové nástroje jako vibrafon, marimba a zvonkohra, které jemně zní s cool, jazzovým leskem. || Vyberte pro jazz, lo-fi, lounge nebo jemnou popovou barvu.
+de: Vibrafon und Mallets | Schimmernde Schlägelinstrumente aus Metall und Holz wie Vibrafon, Marimba und Glockenspiel, die sanft mit kühlem, jazzigem Funkeln klingen. || Wählen Sie dies für Jazz, Lo-Fi, Lounge oder zarte Pop-Farbe.
+
+@i-steel-drums fam=reggae,latin,afro,house tags=bright
+Steel drums | Caribbean steel pans, bright and bell-like. | Caribbean steel drums | steel drums
+en: Caribbean steel pans with a bright, bell-like ring, playing melodies or chords that instantly feel tropical, sunny and festive. || Pick it for dancehall, soca, tropical house and summer beats.
+cs: Ocelové bubny | Karibské ocelové bubny s jasným, zvonivým tónem, hrající melodie nebo akordy, které okamžitě působí tropicky, slunečně a slavnostně. || Vyberte pro dancehall, socu, tropical house a letní beaty.
+de: Steeldrums | Karibische Steelpans mit hellem, glockenartigem Klang, die Melodien oder Akkorde spielen, die sofort tropisch, sonnig und festlich wirken. || Wählen Sie dies für Dancehall, Soca, Tropical House und Sommer-Beats.
+
+@i-accordion fam=latin,folk,organic
+Accordion | Breathy, folky squeezebox chords and runs. | accordion | accordion
+en: A breathy, folky squeezebox that plays warm chords and quick runs, from French café music to cumbia, polka and sea shanties. || Pick it for rustic, old-world or Latin folk colour.
+cs: Akordeon | Dýchavá, lidová harmonika, která hraje hřejivé akordy a rychlé běhy, od francouzské kavárenské hudby po cumbii, polku a námořnické písně. || Vyberte pro rustikální, starosvětskou nebo latinskou lidovou barvu.
+de: Akkordeon | Eine hauchige, folkige Quetschkommode, die warme Akkorde und schnelle Läufe spielt, von französischer Café-Musik bis zu Cumbia, Polka und Seemannsliedern. || Wählen Sie dies für rustikale, altweltliche oder lateinamerikanische Folk-Farbe.
+
+@i-saxophone fam=jazz,rnb,funk,lofi,afro tags=warm
+Saxophone | Warm, breathy tenor or alto sax. | warm saxophone | saxophone
+en: A warm, breathy tenor or alto saxophone that can purr softly, wail with emotion or punch out funky riffs. Smoky and soulful. || Pick it for jazz, R&B, funk, lo-fi or late-night beats.
+cs: Saxofon | Hřejivý, dechový tenorový nebo altový saxofon, který umí tiše vrnět, kvílet emocemi nebo vystřelit funkové riffy. Zakouřený a procítěný. || Vyberte pro jazz, R&B, funk, lo-fi nebo noční beaty.
+de: Saxofon | Ein warmes, hauchiges Tenor- oder Altsaxofon, das sanft schnurren, emotional klagen oder funkige Riffs schmettern kann. Verraucht und gefühlvoll. || Wählen Sie dies für Jazz, R&B, Funk, Lo-Fi oder Late-Night-Beats.
+
+@i-muted-trumpet fam=jazz,lofi,cinematic,boombap tags=soft
+Muted trumpet | A soft, smoky trumpet with a mute. | muted trumpet | muted trumpet
+en: A trumpet played with a mute for a soft, buzzing, smoky tone, intimate and cool, like a jazz club at two in the morning. || Pick it for jazz rap, lo-fi, noir or melancholy beats.
+cs: Trubka s dusítkem | Trubka hraná s dusítkem pro měkký, bzučivý, zakouřený tón, intimní a cool, jako jazzový klub ve dvě ráno. || Vyberte pro jazz rap, lo-fi, noir nebo melancholické beaty.
+de: ~Gedämpfte Trompete | Eine Trompete mit Dämpfer für einen weichen, summenden, verrauchten Ton, intim und cool wie ein Jazzclub um zwei Uhr morgens. || Wählen Sie dies für Jazz-Rap, Lo-Fi, Noir oder melancholische Beats.
+
+@i-harmonica fam=folk,rock,organic tags=organic
+Harmonica | A wailing, bluesy mouth harp. | bluesy harmonica | harmonica
+en: A wailing, bluesy mouth harp that bends notes and cries out, raw and expressive, the sound of the blues, folk and road-trip rock. || Pick it for gritty, rootsy or lonesome tracks.
+cs: Foukací harmonika | Kvílivá, bluesová foukací harmonika, která ohýbá tóny a naříká, syrová a výrazná, zvuk blues, folku a rocku na cesty. || Vyberte pro drsné, kořenové nebo osamělé skladby.
+de: Mundharmonika | Eine klagende, bluesige Mundharmonika, die Töne biegt und aufschreit, roh und ausdrucksstark, der Klang von Blues, Folk und Roadtrip-Rock. || Wählen Sie dies für raue, wurzelechte oder einsame Tracks.
+
+@i-sitar fam=experimental,ambient,rock
+Sitar | Buzzing, resonant Indian strings. | resonant sitar | sitar
+en: The buzzing, resonant Indian sitar, with sympathetic strings that ring around every note and bending, ornamented melodies. Hypnotic and colourful. || Pick it for psychedelic, meditative or exotic-sounding beats.
+cs: Sitár | Bzučivý, rezonující indický sitár s rezonančními strunami, které zní kolem každého tónu, a ohýbanými, zdobnými melodiemi. Hypnotický a barevný. || Vyberte pro psychedelické, meditativní nebo exoticky znějící beaty.
+de: Sitar | Die summende, resonante indische Sitar mit mitschwingenden Saiten, die um jeden Ton klingen, und gezogenen, verzierten Melodien. Hypnotisch und farbig. || Wählen Sie dies für psychedelische, meditative oder exotisch klingende Beats.
+
+@i-mellotron fam=rock,cinematic,lofi tags=retro
+Mellotron | Wobbly vintage tape flutes, strings and choirs. | vintage Mellotron | Mellotron
+en: A vintage keyboard that plays tape recordings of flutes, strings and choirs, slightly wobbly and dusty, with a haunting, 1960s psychedelic charm. || Pick it for retro, dreamy or eerie textures.
+cs: Mellotron | Vintage klávesový nástroj, který přehrává páskové nahrávky fléten, smyčců a sborů, lehce kolísavé a zaprášené, s podmanivým psychedelickým kouzlem 60. let. || Vyberte pro retro, snové nebo strašidelné textury.
+de: Mellotron | Ein Vintage-Keyboard, das Bandaufnahmen von Flöten, Streichern und Chören abspielt, leicht leiernd und staubig, mit eindringlichem psychedelischem Charme der 1960er. || Wählen Sie dies für retro, verträumte oder unheimliche Texturen.
+
+@i-vocoder fam=funk,synthwave,house,experimental tags=electronic
+Vocoder and talk box | Robotic, singing synth voices. | vocoder and talk box | vocoder
+en: Robotic, singing synth voices made with a vocoder or talk box, turning melodies into futuristic, playful or eerie machine vocals without real lyrics. || Pick it for funk, electro, French house or sci-fi beats.
+cs: Vokodér a talkbox | Robotické, zpívající syntezátorové hlasy z vokodéru nebo talkboxu, které mění melodie ve futuristické, hravé nebo strašidelné strojové vokály bez skutečného textu. || Vyberte pro funk, electro, francouzský house nebo sci-fi beaty.
+de: Vocoder und Talkbox | Robotische, singende Synth-Stimmen aus Vocoder oder Talkbox, die Melodien in futuristische, verspielte oder unheimliche Maschinen-Vocals ohne echten Text verwandeln. || Wählen Sie dies für Funk, Electro, French House oder Sci-Fi-Beats.
+
+@i-congas-bongos fam=latin,afro,house,funk tags=organic
+Congas and bongos | Warm, hand-played Latin drums. | congas and bongos | hand drums
+en: Warm, hand-played Latin drums whose slaps and tones add a human, rolling groove on top of the beat, from salsa to house. || Pick it for Latin, Afro, funk or organic house grooves.
+cs: Kongy a bonga | Hřejivé latinské bubny hrané rukama, jejichž plácnutí a tóny přidávají nad beat lidský, valivý groove, od salsy po house. || Vyberte pro latinské, afro, funkové nebo organické house groovy.
+de: Congas und Bongos | Warme, mit der Hand gespielte Latin-Trommeln, deren Slaps und Töne dem Beat einen menschlichen, rollenden Groove geben, von Salsa bis House. || Wählen Sie dies für Latin-, Afro-, Funk- oder Organic-House-Grooves.
+
+## drums
+@d-dembow fam=latin,reggae,pop
+Dembow rhythm | The bouncing boom-ch-boom-chick of reggaeton. | dembow reggaeton rhythm | dembow
+en: The bouncing boom-ch-boom-chick pattern of reggaeton and dembow, with a steady kick and a syncopated snare that makes people move. || Pick it for reggaeton, Latin pop and dancehall-flavoured beats.
+cs: Rytmus dembow | Poskakující vzorec bum-č-bum-čik z reggaetonu a dembow se stálým kopákem a synkopovaným virblem, který rozhýbe lidi. || Vyberte pro reggaeton, latinský pop a beaty s příchutí dancehallu.
+de: Dembow-Rhythmus | Das federnde Bum-tsch-Bum-tschick-Muster von Reggaeton und Dembow, mit gleichmäßiger Kick und synkopierter Snare, die Menschen bewegt. || Wählen Sie dies für Reggaeton, Latin-Pop und Dancehall-gefärbte Beats.
+
+@d-one-drop fam=reggae tags=slow
+Reggae one-drop | Kick and snare together on beat three, laid-back. | reggae one-drop groove | one-drop
+en: The classic reggae drum feel where the kick and rimshot land together on beat three, leaving beat one empty for a laid-back, swaying groove. || Pick it for roots reggae, dub and lovers rock.
+cs: Reggae one-drop | Klasický reggae pocit bicích, kde kopák a rimshot dopadnou společně na třetí dobu a první doba zůstane prázdná pro uvolněný, houpavý groove. || Vyberte pro roots reggae, dub a lovers rock.
+de: Reggae One-Drop | Das klassische Reggae-Drumgefühl, bei dem Kick und Rimshot gemeinsam auf die Drei fallen und die Eins leer bleibt, für einen entspannten, wiegenden Groove. || Wählen Sie dies für Roots Reggae, Dub und Lovers Rock.
+
+@d-2step fam=garage,house
+2-step garage shuffle | Skippy, swung kicks that skip beats. | skippy 2-step garage shuffle | 2-step shuffle
+en: The skippy, swung UK garage pattern where the kick skips some beats and the hats shuffle, giving a bouncy, rolling, off-balance groove. || Pick it for garage, UK R&B and bouncy club beats.
+cs: Shuffle 2-step garage | Poskakující, swingující vzorec britského garage, kde kopák vynechává některé doby a hi-haty šoupají, což dává pružný, valivý, nevyvážený groove. || Vyberte pro garage, britské R&B a pružné klubové beaty.
+de: 2-Step-Garage-Shuffle | Das hüpfende, geswingte UK-Garage-Muster, bei dem die Kick manche Schläge auslässt und die Hats schlurfen, für einen federnden, rollenden, unausbalancierten Groove. || Wählen Sie dies für Garage, UK R&B und federnde Club-Beats.
+
+@d-jersey-kicks fam=house,garage,drill tags=fast
+Jersey club triplet kicks | Bouncing kick triplets and bed-squeak samples. | Jersey club triplet kick pattern | Jersey kicks
+en: The bouncing Jersey club pattern of rapid kick triplets, sharp claps and squeaky sampled hits, playful, frantic and made for dance challenges. || Pick it for Jersey club, Jersey drill and hyperpop.
+cs: Triolové kopáky Jersey clubu | Poskakující vzorec Jersey clubu z rychlých trojic kopáků, ostrých tlesků a pištivých samplů, hravý, zběsilý a stvořený pro taneční výzvy. || Vyberte pro Jersey club, Jersey drill a hyperpop.
+de: Jersey-Club-Triolen-Kicks | Das federnde Jersey-Club-Muster aus schnellen Kick-Triolen, scharfen Claps und quietschenden gesampelten Hits, verspielt, hektisch und für Tanz-Challenges gemacht. || Wählen Sie dies für Jersey Club, Jersey Drill und Hyperpop.
+
+@d-amen-break fam=dnb,experimental tags=fast
+Amen break | The legendary chopped funk drum break of jungle. | chopped Amen break | Amen break
+en: The legendary six-second funk drum break chopped and rearranged at high speed, the backbone of jungle and drum & bass. Raw, crunchy and urgent. || Pick it for jungle, DnB and breakcore.
+cs: Amen break | Legendární šestivteřinový funkový break bicích, rozsekaný a přeskládaný ve vysoké rychlosti, páteř jungle a drum & bass. Syrový, chrupavý a naléhavý. || Vyberte pro jungle, DnB a breakcore.
+de: Amen Break | Der legendäre sechssekündige Funk-Drumbreak, zerschnitten und im Hochtempo neu angeordnet, das Rückgrat von Jungle und Drum & Bass. Roh, knackig und drängend. || Wählen Sie dies für Jungle, DnB und Breakcore.
+
+@d-tamborzao fam=latin,trap tags=aggressive
+Tamborzão funk drums | Booming, stuttering baile funk drum loop. | booming tamborzão drum loop | tamborzão
+en: The booming, stuttering tamborzão loop of Brazilian baile funk, with heavy syncopated kicks and claps that feel raw, loud and irresistible. || Pick it for baile funk, Brazilian phonk and party beats.
+cs: Bicí tamborzão | Dunivá, zadrhávající smyčka tamborzão z brazilského baile funku s těžkými synkopovanými kopáky a tlesky, které působí syrově, hlasitě a neodolatelně. || Vyberte pro baile funk, brazilský phonk a párty beaty.
+de: Tamborzão-Funk-Drums | Der dröhnende, stotternde Tamborzão-Loop des brasilianischen Baile Funk, mit schweren synkopierten Kicks und Claps, die roh, laut und unwiderstehlich wirken. || Wählen Sie dies für Baile Funk, brasilianischen Phonk und Party-Beats.
+
+@d-blues-shuffle fam=rock,jazz,folk tags=organic
+Blues shuffle | Swinging triplet-feel shuffle on a live kit. | swinging blues shuffle | shuffle
+en: A swinging, triplet-feel shuffle on a live kit, the loping groove of blues, rockabilly and classic rock that makes heads bob and feet tap. || Pick it for blues, roots rock and boogie grooves.
+cs: Bluesový shuffle | Houpavý shuffle s trojdobým pocitem na živé soupravě, kolébavý groove blues, rockabilly a klasického rocku, při kterém kývá hlava a podupávají nohy. || Vyberte pro blues, kořenový rock a boogie groovy.
+de: Blues-Shuffle | Ein swingender Shuffle mit Triolengefühl auf einem Live-Set, der schlaksige Groove von Blues, Rockabilly und klassischem Rock, bei dem Köpfe nicken und Füße wippen. || Wählen Sie dies für Blues, Roots Rock und Boogie-Grooves.
+
+@d-brushed-jazz fam=jazz,lofi tags=soft,organic
+Brushed jazz kit | Soft brushes and a swinging ride cymbal. | brushed jazz kit with swing ride | brushed kit
+en: A jazz drum kit played with soft wire brushes and a swinging ride cymbal, gentle, airy and intimate, like a small club late at night. || Pick it for jazz, lo-fi, bossa and lounge beats.
+cs: Jazzové bicí s metličkami | Jazzová souprava hraná měkkými drátěnými metličkami a houpavým rideovým činelem, jemná, vzdušná a intimní, jako malý klub pozdě v noci. || Vyberte pro jazz, lo-fi, bossu a lounge beaty.
+de: Jazz-Set mit Besen | Ein Jazz-Schlagzeug, gespielt mit weichen Drahtbesen und swingendem Ride-Becken, sanft, luftig und intim wie ein kleiner Club spät in der Nacht. || Wählen Sie dies für Jazz, Lo-Fi, Bossa und Lounge-Beats.
+
+@d-rock-kit fam=rock,pop tags=big,organic
+Big rock kit | Loud, roomy live drums with crashing cymbals. | big roomy rock drum kit | rock kit
+en: Loud, roomy live rock drums with a powerful backbeat snare, booming toms and crashing cymbals, played hard by a human drummer. || Pick it for rock, pop-punk, indie and band-style tracks.
+cs: Mohutné rockové bicí | Hlasité, prostorné živé rockové bicí se silným virblem na druhou a čtvrtou dobu, dunivými tomy a třeskutými činely, hrané naplno lidským bubeníkem. || Vyberte pro rock, pop-punk, indie a kapelové skladby.
+de: ~Großes Rock-Schlagzeug | Laute, raumige Live-Rock-Drums mit kraftvoller Backbeat-Snare, dröhnenden Toms und krachenden Becken, hart gespielt von einem menschlichen Drummer. || Wählen Sie dies für Rock, Pop-Punk, Indie und Band-Tracks.
+
+@d-double-kick fam=rock,experimental tags=aggressive,fast
+Double-kick metal drums | Rapid double bass drum and blasting snare. | rapid double-kick metal drums | double-kick drums
+en: Rapid-fire double bass drum rolls, blasting snares and crashing cymbals in the style of metal. Relentless, heavy and overwhelming. || Pick it for metal, trap metal and the most aggressive tracks.
+cs: Metalové bicí se dvěma kopáky | Kulometné víry dvou basových bubnů, burácející virbly a třeskuté činely ve stylu metalu. Neúprosné, těžké a ohromující. || Vyberte pro metal, trap metal a nejagresivnější skladby.
+de: Doublebass-Metal-Drums | Schnellfeuer-Wirbel auf zwei Bassdrums, schmetternde Snares und krachende Becken im Metal-Stil. Unerbittlich, schwer und überwältigend. || Wählen Sie dies für Metal, Trap Metal und die aggressivsten Tracks.
+
+@d-909-house fam=house,techno tags=electronic
+909 house kit | Classic drum-machine kick, claps and open hats. | classic 909 drum-machine kit | 909 kit
+en: The classic house and techno drum-machine kit: a punchy kick on every beat, crisp claps, ticking closed hats and sizzling open hats on the off-beats. || Pick it for house, techno and retro club tracks.
+cs: Souprava 909 pro house | Klasická souprava bicího automatu pro house a techno: úderný kopák na každou dobu, ostré tlesky, cvakající zavřené hi-haty a syčivé otevřené hi-haty mezi dobami. || Vyberte pro house, techno a retro klubové skladby.
+de: 909-House-Kit | Das klassische Drumcomputer-Kit für House und Techno: eine knackige Kick auf jedem Schlag, scharfe Claps, tickende geschlossene und zischende offene Hats auf den Offbeats. || Wählen Sie dies für House, Techno und Retro-Club-Tracks.
+
+@d-techno-rumble fam=techno,house tags=dark,electronic
+Rumbling techno kick | A pounding kick with a dark, rolling rumble tail. | pounding kick with rumbling low tail | rumble kick
+en: A pounding four-on-the-floor kick drenched in a dark, rolling rumble of reverb and distortion that fills the low end like thunder. || Pick it for warehouse techno and hypnotic club tracks.
+cs: Dunivý technový kopák | Dunící kopák na každou dobu zalitý temným, valivým duněním dozvuku a zkreslení, které vyplní basy jako hrom. || Vyberte pro warehouse techno a hypnotické klubové skladby.
+de: ~Grollende Techno-Kick | Eine stampfende Four-on-the-Floor-Kick, getränkt in ein dunkles, rollendes Grollen aus Hall und Verzerrung, das den Tiefbass wie Donner füllt. || Wählen Sie dies für Warehouse-Techno und hypnotische Club-Tracks.
+
+@d-latin-perc fam=latin,jazz,house,funk tags=organic
+Latin hand percussion | Congas, timbales, cowbell and clave patterns. | congas, timbales and clave percussion | Latin percussion
+en: Live Latin percussion with congas, timbales, cowbell and the clave pattern locking everything together, hot, busy and joyful. || Pick it for salsa, Latin house, Latin jazz and funk.
+cs: Latinské ruční perkuse | Živé latinské perkuse s kongami, timbales, kravským zvoncem a vzorcem clave, který vše spojuje, žhavé, rušné a radostné. || Vyberte pro salsu, latin house, latin jazz a funk.
+de: Latin-Handpercussion | Live-Latin-Percussion mit Congas, Timbales, Cowbell und dem Clave-Muster, das alles zusammenhält, heiß, bewegt und fröhlich. || Wählen Sie dies für Salsa, Latin House, Latin Jazz und Funk.
+
+@d-tambourine-claps fam=gospel,rock,pop,funk tags=bright
+Tambourine and handclaps | Jangling tambourine and live claps on the backbeat. | tambourine and handclaps on the backbeat | tambourine and claps
+en: A jangling tambourine and real handclaps on the backbeat, the joyful sound of gospel, Motown and stomping folk-pop. Human, bright and celebratory. || Pick it for uplifting, sing-along grooves.
+cs: Tamburína a tlesky | Cinkavá tamburína a skutečné tlesky na druhou a čtvrtou dobu, radostný zvuk gospelu, Motownu a dupavého folk-popu. Lidské, jasné a oslavné. || Vyberte pro povznášející groovy ke zpívání.
+de: Tamburin und Handclaps | Ein klirrendes Tamburin und echte Handclaps auf dem Backbeat, der fröhliche Klang von Gospel, Motown und stampfendem Folk-Pop. Menschlich, hell und festlich. || Wählen Sie dies für erhebende Mitsing-Grooves.
+
+@d-808-machine fam=boombap,trap,funk tags=retro,electronic
+Classic 808 machine kit | Booming kick, snappy clap and cowbell from the TR-808. | classic TR-808 drum-machine kit | 808 kit
+en: The full classic 808 drum machine: a booming kick, snappy clap, ticking hats, cowbell and congas, the retro sound behind electro, Miami bass and early hip-hop. || Pick it for retro electronic and rap grooves.
+cs: Klasická souprava 808 | Celý klasický bicí automat 808: dunivý kopák, švihlý tlesk, cvakající hi-haty, kravský zvonec a kongy, retro zvuk za electrem, Miami bass a raným hip-hopem. || Vyberte pro retro elektronické a rapové groovy.
+de: ~Klassisches 808-Kit | Der komplette klassische 808-Drumcomputer: dröhnende Kick, knackiger Clap, tickende Hats, Cowbell und Congas, der Retro-Sound hinter Electro, Miami Bass und frühem Hip-Hop. || Wählen Sie dies für Retro-Elektronik- und Rap-Grooves.
+
+## bass
+@b-acid-303 fam=house,techno,experimental tags=electronic,bass-lead
+Acid 303 bassline | Squelchy, resonant, ever-changing synth bass. | squelchy acid 303 bassline | acid bassline
+en: A squelchy, resonant synth bassline that twists and screams as its filter opens and closes, the hypnotic engine of acid house and techno. || Pick it for raves, acid house and trippy club tracks.
+cs: Acid basa 303 | Čvachtavá, rezonující syntezátorová basa, která se kroutí a ječí, jak se filtr otevírá a zavírá, hypnotický motor acid house a techna. || Vyberte pro rave, acid house a trippy klubové skladby.
+de: Acid-303-Bassline | Eine schmatzende, resonante Synth-Bassline, die sich windet und kreischt, während ihr Filter auf- und zugeht, der hypnotische Motor von Acid House und Techno. || Wählen Sie dies für Raves, Acid House und trippige Club-Tracks.
+
+@b-slap-bass fam=funk,rock,rnb tags=bright,bass-lead
+Slap bass | Popping, thumbing funk electric bass. | popping slap bass | slap bass
+en: Electric bass played by thumbing and popping the strings for a bright, percussive, bouncing sound full of funk and attitude. || Pick it for funk, disco, funk rock and groovy pop.
+cs: Slap basa | Elektrická basa hraná údery palce a trháním strun pro jasný, perkusivní, poskakující zvuk plný funku a postoje. || Vyberte pro funk, disco, funk rock a groovy pop.
+de: Slap-Bass | E-Bass, gespielt durch Daumenschlag und Zupfen der Saiten, für einen hellen, perkussiven, federnden Klang voller Funk und Haltung. || Wählen Sie dies für Funk, Disco, Funk Rock und groovigen Pop.
+
+@b-walking fam=jazz,lofi,folk tags=organic,bass-lead
+Walking bass | Step-by-step upright bass line on every beat. | walking upright bassline | walking bass
+en: A jazz bass line that walks up and down, one note on every beat, linking the chords together with a steady, swinging stride. || Pick it for jazz, swing, lo-fi and noir grooves.
+cs: Kráčející basa | Jazzová basová linka, která kráčí nahoru a dolů, jeden tón na každou dobu, a spojuje akordy stálým, houpavým krokem. || Vyberte pro jazz, swing, lo-fi a noir groovy.
+de: Walking Bass | Eine Jazz-Basslinie, die auf und ab läuft, ein Ton auf jedem Schlag, und die Akkorde mit gleichmäßigem, swingendem Schritt verbindet. || Wählen Sie dies für Jazz, Swing, Lo-Fi und Noir-Grooves.
+
+@b-dub-bass fam=reggae,dnb,garage tags=sub-lead
+Deep dub bassline | Round, heavy reggae bass that leads the groove. | deep, round dub reggae bassline | dub bass
+en: A round, heavy reggae bassline that is loud enough to lead the whole track, with simple melodic phrases you feel in your chest. || Pick it for dub, reggae, ragga jungle and dubstep.
+cs: Hluboká dubová basa | Kulatá, těžká reggae basa dost hlasitá na to, aby vedla celou skladbu, s jednoduchými melodickými frázemi, které cítíte v hrudi. || Vyberte pro dub, reggae, ragga jungle a dubstep.
+de: ~Tiefe Dub-Bassline | Eine runde, schwere Reggae-Bassline, laut genug, um den ganzen Track zu führen, mit einfachen melodischen Phrasen, die man in der Brust spürt. || Wählen Sie dies für Dub, Reggae, Ragga Jungle und Dubstep.
+
+@b-octave-disco fam=funk,house tags=bright,bass-lead
+Octave disco bass | Bouncing between low and high octaves. | bouncing octave disco bass | octave bass
+en: A bouncing disco bassline that jumps between a low note and the same note an octave higher, driving the dance floor with relentless joy. || Pick it for disco, nu-disco, Italo and French house.
+cs: Oktávová disco basa | Poskakující disco basa, která skáče mezi nízkým tónem a stejným tónem o oktávu výš a pohání taneční parket neúnavnou radostí. || Vyberte pro disco, nu-disco, Italo a francouzský house.
+de: Oktav-Disco-Bass | Eine federnde Disco-Bassline, die zwischen einem tiefen Ton und demselben Ton eine Oktave höher springt und die Tanzfläche mit unermüdlicher Freude antreibt. || Wählen Sie dies für Disco, Nu-Disco, Italo und French House.
+
+@b-rolling-sub fam=dnb,garage tags=sub-lead
+Rolling DnB sub-bass | A smooth, rolling sub that glides under fast breaks. | smooth rolling sub-bass | rolling sub
+en: A smooth, deep sub-bass that rolls and glides in long phrases under fast breakbeats, felt more than heard, keeping the groove fluid. || Pick it for liquid DnB, rollers and atmospheric jungle.
+cs: Valivá DnB sub-basa | Hladká, hluboká sub-basa, která se valí a klouže v dlouhých frázích pod rychlými breakbeaty, spíš cítěná než slyšená, a udržuje groove plynulý. || Vyberte pro liquid DnB, rollers a atmosférický jungle.
+de: ~Rollender DnB-Sub-Bass | Ein weicher, tiefer Sub-Bass, der in langen Phrasen unter schnellen Breakbeats rollt und gleitet, eher gefühlt als gehört, und den Groove fließen lässt. || Wählen Sie dies für Liquid DnB, Rollers und atmosphärischen Jungle.
+
+@b-organ-bassline fam=garage,house tags=bright,bass-lead
+Bouncing organ-style bassline | A melodic, bouncy, organ-like garage bass. | bouncing organ-style bassline | organ bassline
+en: A melodic, bouncy bassline with an organ-like, slightly buzzy tone that skips around the beat, the signature of UK bassline and speed garage. || Pick it for cheeky, bass-led UK club tracks.
+cs: Poskakující basa jako varhany | Melodická, pružná basa s tónem podobným varhanám, lehce bzučivá, která poskakuje kolem rytmu, poznávací znamení britského bassline a speed garage. || Vyberte pro drzé britské klubové skladby vedené basou.
+de: ~Federnde Orgel-Bassline | Eine melodische, federnde Bassline mit orgelartigem, leicht summendem Ton, die um den Beat hüpft, das Markenzeichen von UK Bassline und Speed Garage. || Wählen Sie dies für freche, bassgeführte UK-Club-Tracks.
+
+@b-tuba fam=latin,folk,cinematic tags=organic,bass-lead
+Tuba bass | A booming, bouncy brass bass line. | booming tuba bassline | tuba bass
+en: A booming, bouncy tuba playing the bass line, warm and playful, the heartbeat of Mexican regional music, brass bands and marching rhythms. || Pick it for corridos, brass-band and quirky cinematic grooves.
+cs: Basa z tuby | Dunivá, pružná tuba hrající basovou linku, hřejivá a hravá, tep mexické regionální hudby, dechovek a pochodových rytmů. || Vyberte pro corridos, dechovky a svérázné filmové groovy.
+de: Tuba-Bass | Eine dröhnende, federnde Tuba als Basslinie, warm und verspielt, der Herzschlag mexikanischer Regionalmusik, Blaskapellen und Marschrhythmen. || Wählen Sie dies für Corridos, Blaskapellen und skurrile filmische Grooves.
+
+@b-fuzz-bass fam=rock,experimental tags=aggressive,bass-lead
+Fuzz bass | A gritty, overdriven electric bass. | gritty fuzz bass | fuzz bass
+en: An electric bass pushed through fuzz and overdrive for a thick, gritty, growling tone that sits between bass and rhythm guitar. || Pick it for garage rock, grunge, stoner rock and heavy beats.
+cs: Fuzz basa | Elektrická basa prohnaná efekty fuzz a overdrive pro hutný, drsný, vrčivý tón mezi basou a rytmickou kytarou. || Vyberte pro garage rock, grunge, stoner rock a těžké beaty.
+de: Fuzz-Bass | Ein E-Bass durch Fuzz und Overdrive gejagt, für einen dicken, rauen, knurrenden Ton zwischen Bass und Rhythmusgitarre. || Wählen Sie dies für Garage Rock, Grunge, Stoner Rock und schwere Beats.
+
+@b-techno-rumble fam=techno tags=dark,sub-lead
+Techno rumble bass | A dark, reverb-smeared low rumble under the kick. | dark rumbling techno low end | rumble bass
+en: A dark, rolling low rumble made from a reverb-smeared, distorted kick that fills the space between beats, heavy and hypnotic. || Pick it for warehouse, industrial and hypnotic techno.
+cs: Dunivá technová basa | Temné, valivé hluboké dunění z rozmazaného, zkresleného kopáku, které vyplní prostor mezi dobami, těžké a hypnotické. || Vyberte pro warehouse, industriální a hypnotické techno.
+de: Techno-Rumble-Bass | Ein dunkles, rollendes Tiefgrollen aus einer hallverwischten, verzerrten Kick, das den Raum zwischen den Schlägen füllt, schwer und hypnotisch. || Wählen Sie dies für Warehouse-, Industrial- und Hypnotic-Techno.
+
+@b-square-grime fam=garage,drill tags=aggressive,bass-lead
+Square-wave grime bass | Buzzing, hollow square-wave bass stabs. | buzzing square-wave grime bass | square-wave bass
+en: Buzzing, hollow square-wave bass notes, raw and video-game-like, stabbing in rhythm with the drums. The cold signature of early grime. || Pick it for grime, UK rap and gritty 140 BPM beats.
+cs: Grime basa s pravoúhlou vlnou | Bzučivé, duté basové tóny z pravoúhlé vlny, syrové a jako z videohry, bodající v rytmu s bicími. Chladný podpis raného grime. || Vyberte pro grime, britský rap a drsné beaty ve 140 BPM.
+de: Rechteck-Grime-Bass | Summende, hohle Rechteckwellen-Basstöne, roh und videospielartig, die im Rhythmus mit den Drums stechen. Die kalte Signatur des frühen Grime. || Wählen Sie dies für Grime, UK-Rap und raue 140-BPM-Beats.
+
+@b-picked-rock fam=rock,pop tags=organic,bass-lead
+Picked rock bass | A driving, plectrum-played electric bass. | driving picked rock bass | picked bass
+en: A driving electric bass played with a pick for a punchy, clear attack, locking tight with the kick drum to push the band forward. || Pick it for rock, punk, post-punk and indie.
+cs: Rocková basa hraná trsátkem | Hnací elektrická basa hraná trsátkem pro úderný, jasný nástup, těsně spojená s kopákem, aby tlačila kapelu dopředu. || Vyberte pro rock, punk, post-punk a indie.
+de: ~Mit Plektrum gespielter Rock-Bass | Ein treibender E-Bass, mit Plektrum gespielt für einen knackigen, klaren Anschlag, eng verzahnt mit der Kickdrum, um die Band nach vorn zu treiben. || Wählen Sie dies für Rock, Punk, Post-Punk und Indie.
+
+@b-arp-synth-bass fam=synthwave,funk,house tags=retro,bass-lead
+Arpeggiated synth bass | A pulsing, sequenced 16th-note synth bass. | pulsing arpeggiated synth bass | arp bass
+en: A pulsing synth bass that repeats quick sixteenth notes in a sequence, driving and hypnotic, the motor of Italo disco, synthwave and 80s soundtracks. || Pick it for retro, night-drive and synth-heavy tracks.
+cs: Arpeggiová syntezátorová basa | Pulzující syntezátorová basa, která v sekvenci opakuje rychlé šestnáctinové tóny, hnací a hypnotická, motor Italo disca, synthwave a soundtracků 80. let. || Vyberte pro retro skladby na noční jízdu plné syntezátorů.
+de: ~Arpeggierter Synth-Bass | Ein pulsierender Synth-Bass, der schnelle Sechzehntel in einer Sequenz wiederholt, treibend und hypnotisch, der Motor von Italo Disco, Synthwave und 80er-Soundtracks. || Wählen Sie dies für retro, synthlastige Nachtfahrt-Tracks.
+
+@b-fretless fam=jazz,funk,ambient tags=smooth,bass-lead
+Fretless bass | A singing, gliding, vocal-like bass tone. | singing fretless bass | fretless bass
+en: A fretless electric bass with a smooth, singing, almost vocal tone that slides between notes, warm and expressive, as heard in jazz fusion. || Pick it for fusion, smooth jazz and dreamy grooves.
+cs: Bezpražcová basa | Bezpražcová elektrická basa s hladkým, zpěvným, téměř lidským tónem, která klouže mezi tóny, hřejivá a výrazná, jak ji známe z jazz fusion. || Vyberte pro fusion, smooth jazz a snové groovy.
+de: ~Bundloser Bass | Ein bundloser E-Bass mit weichem, singendem, fast stimmähnlichem Ton, der zwischen Tönen gleitet, warm und ausdrucksstark, wie man ihn aus Jazz Fusion kennt. || Wählen Sie dies für Fusion, Smooth Jazz und verträumte Grooves.

@@ -32,6 +32,12 @@ export interface Question {
   options: QuestionOption[];
   reason: string; // why the planner asked it
   refinement?: boolean;
+  /** Ids shown so far on this question across refreshes, oldest first (persisted so a reload keeps the page). */
+  shown?: string[];
+  /** How many times “Show different options” was used on this question. */
+  refreshes?: number;
+  /** The last refresh had nothing unseen left: the same pool was reshuffled. */
+  reshuffled?: boolean;
 }
 
 export interface OptionRef {

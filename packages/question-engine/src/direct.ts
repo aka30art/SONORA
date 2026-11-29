@@ -19,7 +19,7 @@ const LEXICON: [CategoryId, RegExp][] = [
   ["melodicIdentity", /\b(melody|motif|lead|hook melody|riff|sample|arpeggio)\b/i],
   ["instrumentation", /\b(piano|keys|rhodes|guitar|strings|violin|cello|synths?|pads?|bells?|flute|brass|horns?|organ|choir|harp|kalimba|sax(ophone)?|marimba)\b/i],
   ["atmosphere", /\b(dark|moody|melancholic|sad|euphoric|dreamy|nocturnal|menacing|aggressive|uplifting|nostalgic|tense|intimate|sensual|cold|hypnotic|playful|triumphant|haunting)\b/i],
-  ["genre", /\b(trap|drill|boom[- ]?bap|hip[- ]?hop|lo[- ]?fi|r&b|rnb|pop|afro\w*|amapiano|house|techno|drum (and|&) bass|dnb|jungle|synthwave|cinematic|ambient|downtempo|experimental|glitch)\b/i],
+  ["genre", /\b(trap|drill|boom[- ]?bap|hip[- ]?hop|lo[- ]?fi|r&b|rnb|pop|afro\w*|amapiano|house|techno|drum (and|&) bass|dnb|jungle|synthwave|cinematic|ambient|downtempo|experimental|glitch|rock|metal|punk|grunge|jazz|funk|disco|soul|gospel|country|folk|blues|reggae|reggaeton|dancehall|latin|baile|phonk|trance|garage|grime|k[- ]?pop|hyperpop|electronic|edm|dubstep)\b/i],
 ];
 
 function matchOptions(category: CategoryId, fragment: string): CatalogueOption[] {
@@ -62,6 +62,20 @@ export function parseDirectInstruction(text: string, preferCategory?: CategoryId
     let category: CategoryId | undefined = LEXICON.find(([, re]) => re.test(frag))?.[0];
     if (!category && preferCategory) category = preferCategory;
     if (!category) { unmapped.push(frag); continue; }
+    if (category === "genre") {
+      // A sub-genre match also fills its main genre; otherwise try the main genres alone.
+      const sub = matchOptions("subgenre", frag)[0];
+      if (sub) {
+        const subSlot = byCat.get("subgenre") ?? { selections: [], manual: [] };
+        if (subSlot.selections.length < 2 && !subSlot.selections.some((x) => x.optionId === sub.id)) subSlot.selections.push(ref(sub));
+        byCat.set("subgenre", subSlot);
+        const main = CATALOGUE.genre.find((g) => g.id === sub.mains?.[0]);
+        const mainSlot = byCat.get("genre") ?? { selections: [], manual: [] };
+        if (main && mainSlot.selections.length < 2 && !mainSlot.selections.some((x) => x.optionId === main.id)) mainSlot.selections.push(ref(main));
+        byCat.set("genre", mainSlot);
+        continue;
+      }
+    }
     const slot = byCat.get(category) ?? { selections: [], manual: [] };
     const meta = CATEGORIES[category];
     const max = meta.selection.kind === "single" ? 1 : meta.selection.max;

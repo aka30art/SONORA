@@ -1,0 +1,282 @@
+## subgenre
+@sg-detroit-techno mains=mg-techno tags=electronic,retro
+Detroit techno | Soulful, futuristic machine music with warm synth chords. | Detroit techno | Detroit techno
+en: The original techno from Detroit: soulful, futuristic machine music with steady drum-machine grooves, warm synth chords and a hopeful, sci-fi feel. || Pick it for musical, classic techno.
+cs: Detroitské techno | Původní techno z Detroitu: procítěná, futuristická strojová hudba se stálými groovy bicích automatů, hřejivými syntezátorovými akordy a nadějným, sci-fi pocitem. || Vyberte pro muzikální, klasické techno.
+de: Detroit Techno | Der ursprüngliche Techno aus Detroit: gefühlvolle, futuristische Maschinenmusik mit gleichmäßigen Drumcomputer-Grooves, warmen Synth-Akkorden und hoffnungsvollem Sci-Fi-Gefühl. || Wählen Sie dies für musikalischen, klassischen Techno.
+
+@sg-berlin-techno mains=mg-techno tags=dark,electronic
+Berlin warehouse techno | Dark, pounding, stripped-back techno for concrete rooms. | dark Berlin warehouse techno | warehouse techno
+en: Dark, pounding and stripped-back techno made for huge concrete rooms: a relentless kick, rumbling low end and cold, metallic textures. || Pick it for heavy, hypnotic, late-night techno.
+cs: Berlínské warehouse techno | Temné, dunící a osekané techno pro obrovské betonové prostory: neúprosný kopák, hřmotné basy a chladné, kovové textury. || Vyberte pro těžké, hypnotické noční techno.
+de: Berliner Warehouse-Techno | Dunkler, stampfender, reduzierter Techno für riesige Betonhallen: eine unerbittliche Kick, grollender Tiefbass und kalte, metallische Texturen. || Wählen Sie dies für schweren, hypnotischen Late-Night-Techno.
+
+@sg-minimal-techno mains=mg-techno tags=electronic
+Minimal techno | Sparse clicks, tiny loops and subtle, hypnotic changes. | minimal techno | minimal techno
+en: Techno reduced to the essentials: sparse clicks, tiny looping sounds and very subtle changes that slowly pull you in. Precise and hypnotic. || Pick it for stripped-down, groove-focused tracks.
+cs: Minimal techno | Techno zredukované na podstatu: řídká cvaknutí, drobné opakující se zvuky a velmi jemné změny, které vás pomalu vtáhnou. Přesné a hypnotické. || Vyberte pro osekané skladby zaměřené na groove.
+de: Minimal-Techno | Techno, auf das Wesentliche reduziert: sparsame Klicks, winzige Loops und sehr feine Veränderungen, die einen langsam hineinziehen. Präzise und hypnotisch. || Wählen Sie dies für reduzierte, grooveorientierte Tracks.
+
+@sg-industrial-techno mains=mg-techno,mg-electronic tags=aggressive,dark
+Industrial techno | Distorted, noisy techno with metallic hits and harsh texture. | industrial techno | industrial techno
+en: Harsh, distorted techno with metallic, factory-like hits, noise and grinding textures over a pounding kick. Brutal, cold and intense. || Pick it for abrasive, aggressive club tracks.
+cs: Industriální techno | Drsné, zkreslené techno s kovovými údery jako z továrny, šumem a skřípavými texturami nad dunícím kopákem. Brutální, chladné a intenzivní. || Vyberte pro hrubé, agresivní klubové skladby.
+de: Industrial Techno | Harter, verzerrter Techno mit metallischen, fabrikartigen Schlägen, Rauschen und knirschenden Texturen über einer stampfenden Kick. Brutal, kalt und intensiv. || Wählen Sie dies für raue, aggressive Club-Tracks.
+
+@sg-hard-techno mains=mg-techno tags=aggressive,fast
+Hard techno | Fast, distorted kicks at 145+ BPM with rave energy. | fast hard techno | hard techno
+en: Fast techno above 145 BPM with distorted, booming kicks, rave stabs and relentless, high-energy drive. Loud, sweaty and unforgiving. || Pick it for peak-hour, full-throttle rave tracks.
+cs: Hard techno | Rychlé techno nad 145 BPM se zkreslenými, dunivými kopáky, rave údery a neúprosnou energií. Hlasité, zpocené a nemilosrdné. || Vyberte pro rave skladby na plný plyn ve špičce noci.
+de: Hard Techno | Schneller Techno über 145 BPM mit verzerrten, dröhnenden Kicks, Rave-Stabs und unerbittlichem, energiegeladenem Antrieb. Laut, schweißtreibend und gnadenlos. || Wählen Sie dies für Vollgas-Rave-Tracks zur Peak-Time.
+
+@sg-dub-techno mains=mg-techno,mg-ambient tags=calm,electronic
+Dub techno | Deep, echoing chord stabs drifting in fog over a soft kick. | dub techno | dub techno
+en: Deep, misty techno where echoing chord stabs drift through layers of delay and reverb over a soft, steady kick. Calm, hypnotic and spacious. || Pick it for deep, meditative electronic grooves.
+cs: Dub techno | Hluboké, mlžné techno, kde se ozvěnou nesené akordové údery vznášejí vrstvami delaye a dozvuku nad měkkým, stálým kopákem. Klidné, hypnotické a prostorné. || Vyberte pro hluboké, meditativní elektronické groovy.
+de: Dub Techno | Tiefer, nebliger Techno, bei dem hallende Akkord-Stabs durch Schichten aus Delay und Hall über einer weichen, gleichmäßigen Kick schweben. Ruhig, hypnotisch und weiträumig. || Wählen Sie dies für tiefe, meditative elektronische Grooves.
+
+@sg-hypnotic-techno mains=mg-techno tags=dark,electronic
+Hypnotic techno | Rolling, trance-inducing loops that shift very slowly. | hypnotic rolling techno | hypnotic techno
+en: Rolling, trance-inducing techno built from deep, repeating loops and rumbling bass that shift almost invisibly, pulling the listener into a deep state. || Pick it for immersive, long-form club tracks.
+cs: Hypnotické techno | Valivé techno navozující trans, postavené na hlubokých, opakujících se smyčkách a hřmotné base, které se mění téměř neznatelně a vtahují posluchače do hlubokého stavu. || Vyberte pro pohlcující, dlouhé klubové skladby.
+de: ~Hypnotischer Techno | Rollender, tranceartiger Techno aus tiefen, sich wiederholenden Loops und grollendem Bass, die sich fast unmerklich verändern und den Hörer in einen tiefen Zustand ziehen. || Wählen Sie dies für immersive, lange Club-Tracks.
+
+@sg-peak-time-techno mains=mg-techno tags=big,electronic
+Peak-time techno | Big, driving techno with huge builds and riffs for the busiest hour. | peak-time techno | peak-time techno
+en: Big, driving techno designed for the busiest hour of the night, with powerful kicks, rising riffs, long builds and explosive breakdowns. || Pick it for anthemic, high-energy techno.
+cs: Peak-time techno | Velké, hnací techno pro nejrušnější hodinu noci, se silnými kopáky, stoupajícími riffy, dlouhými gradacemi a výbušnými breakdowny. || Vyberte pro hymnické, energické techno.
+de: Peak-Time-Techno | Großer, treibender Techno für die vollste Stunde der Nacht, mit kraftvollen Kicks, steigenden Riffs, langen Build-ups und explosiven Breakdowns. || Wählen Sie dies für hymnischen, energiegeladenen Techno.
+
+@sg-ebm mains=mg-techno,mg-electronic tags=dark,retro
+EBM | Stomping 80s electronic body music with sequenced bass and cold vocals. | EBM electronic body music | EBM
+en: Electronic body music from the 1980s: stomping drum machines, hard sequenced synth basslines and cold, militant energy. The ancestor of industrial techno. || Pick it for dark, marching, retro electronic beats.
+cs: EBM | Electronic body music z 80. let: dupající bicí automaty, tvrdé sekvencované syntezátorové basy a chladná, militantní energie. Předek industriálního techna. || Vyberte pro temné, pochodující retro elektronické beaty.
+de: EBM | Electronic Body Music der 1980er: stampfende Drumcomputer, harte sequenzierte Synth-Basslines und kalte, militante Energie. Der Vorfahre des Industrial Techno. || Wählen Sie dies für dunkle, marschierende Retro-Elektronik-Beats.
+
+@sg-detroit-electro mains=mg-techno,mg-electronic tags=electronic,retro
+Detroit electro | Robotic 808 breaks, vocoders and sci-fi synth lines. | Detroit electro | electro
+en: Robotic, sci-fi electronic music with funky 808 drum-machine breaks, vocoder voices and cold, futuristic synth lines that sound like dancing robots. || Pick it for retro-futuristic, funky machine grooves.
+cs: Detroitské electro | Robotická sci-fi elektronika s funkovými breaky bicího automatu 808, vokodérovými hlasy a chladnými, futuristickými syntezátorovými linkami. || Vyberte pro retro-futuristické, funkové strojové groovy.
+de: Detroit Electro | Robotische Sci-Fi-Elektronik mit funkigen 808-Drumcomputer-Breaks, Vocoder-Stimmen und kalten, futuristischen Synth-Linien. || Wählen Sie dies für retro-futuristische, funkige Maschinen-Grooves.
+
+@sg-uplifting-trance mains=mg-trance tags=bright,big
+Uplifting trance | Soaring, euphoric melodies and big emotional breakdowns. | uplifting trance | uplifting trance
+en: Soaring, euphoric trance with big supersaw melodies, emotional piano or string breakdowns and a massive lift when the beat returns. || Pick it for tear-jerking, hands-up euphoria.
+cs: Uplifting trance | Stoupající, euforický trance s velkými supersaw melodiemi, emotivními breakdowny piana nebo smyčců a mohutným vzepětím, když se rytmus vrátí. || Vyberte pro dojemnou euforii s rukama nahoře.
+de: Uplifting Trance | Aufsteigender, euphorischer Trance mit großen Supersaw-Melodien, emotionalen Klavier- oder Streicher-Breakdowns und einem gewaltigen Schub, wenn der Beat zurückkehrt. || Wählen Sie dies für rührende Hände-hoch-Euphorie.
+
+@sg-progressive-trance mains=mg-trance tags=electronic,wide
+Progressive trance | Deeper, slowly building trance with rolling bass and pads. | progressive trance | progressive trance
+en: Deeper, more patient trance that builds slowly with rolling basslines, evolving pads and subtle melodies rather than one huge drop. || Pick it for deep, journeying electronic tracks.
+cs: Progressive trance | Hlubší, trpělivější trance, který pomalu graduje s valivými basami, vyvíjejícími se pady a jemnými melodiemi místo jednoho obřího dropu. || Vyberte pro hluboké elektronické skladby jako cesta.
+de: Progressive Trance | Tieferer, geduldigerer Trance, der sich langsam mit rollenden Basslines, sich entwickelnden Pads und feinen Melodien aufbaut statt mit einem riesigen Drop. || Wählen Sie dies für tiefe, reisende Elektronik-Tracks.
+
+@sg-psytrance mains=mg-trance tags=fast,experimental
+Psytrance | Fast, galloping bass and trippy, twisting synth sounds. | psytrance | psytrance
+en: Fast, psychedelic trance around 140–148 BPM with a galloping, rolling bassline under twisting, bubbling and trippy synth effects. Built for outdoor festivals. || Pick it for intense, mind-bending dance tracks.
+cs: Psytrance | Rychlý psychedelický trance kolem 140–148 BPM s cválající, valivou basou pod kroutícími se, bublajícími a trippy syntezátorovými efekty. Stvořený pro festivaly pod širým nebem. || Vyberte pro intenzivní taneční skladby, které otevírají mysl.
+de: Psytrance | Schneller, psychedelischer Trance um 140–148 BPM mit galoppierender, rollender Bassline unter sich windenden, blubbernden und trippigen Synth-Effekten. Gemacht für Open-Air-Festivals. || Wählen Sie dies für intensive, bewusstseinserweiternde Tanztracks.
+
+@sg-goa-trance mains=mg-trance tags=retro,experimental
+Goa trance | 90s psychedelic trance with Eastern melodies and acid squelches. | Goa trance | Goa trance
+en: The 1990s psychedelic trance born on the beaches of Goa, with Eastern-sounding melodies, squelchy acid lines and long, colourful, spiritual journeys. || Pick it for retro, mystical, trippy dance tracks.
+cs: Goa trance | Psychedelický trance 90. let zrozený na plážích Goy, s orientálně znějícími melodiemi, čvachtavými acid linkami a dlouhými, barevnými, duchovními cestami. || Vyberte pro retro, mystické a trippy taneční skladby.
+de: Goa Trance | Der psychedelische Trance der 1990er von den Stränden Goas, mit orientalisch klingenden Melodien, schmatzenden Acid-Linien und langen, bunten, spirituellen Reisen. || Wählen Sie dies für retro, mystische, trippige Tanztracks.
+
+@sg-vocal-trance mains=mg-trance tags=bright
+Vocal trance | Euphoric trance built around a big, emotional vocal hook. | vocal trance | vocal trance
+en: Euphoric trance built around a big, emotional vocal topline, with lush pads, rolling arpeggios and soaring choruses that feel like pop songs. || Pick it for emotional, sing-along trance.
+cs: Vokální trance | Euforický trance postavený kolem velké, emotivní vokální linky, s bohatými pady, valivými arpeggii a stoupajícími refrény, které působí jako popové písně. || Vyberte pro emotivní trance ke zpívání.
+de: Vocal Trance | Euphorischer Trance rund um eine große, emotionale Gesangslinie, mit üppigen Pads, rollenden Arpeggios und aufsteigenden Refrains, die wie Pop-Songs wirken. || Wählen Sie dies für emotionalen Mitsing-Trance.
+
+@sg-tech-trance mains=mg-trance,mg-techno tags=dark,electronic
+Tech trance | Trance energy with hard, driving techno drums and stabs. | tech trance | tech trance
+en: Trance energy crossed with techno: hard, driving drums, sharp synth stabs and darker, rolling riffs with fewer big melodies. || Pick it for punchy, driving, peak-time trance.
+cs: Tech trance | Trancová energie zkřížená s technem: tvrdé, hnací bicí, ostré syntezátorové údery a temnější, valivé riffy s méně velkými melodiemi. || Vyberte pro úderný, hnací trance do špičky noci.
+de: Tech Trance | Trance-Energie gekreuzt mit Techno: harte, treibende Drums, scharfe Synth-Stabs und dunklere, rollende Riffs mit weniger großen Melodien. || Wählen Sie dies für knackigen, treibenden Peak-Time-Trance.
+
+@sg-hard-trance mains=mg-trance tags=aggressive,fast
+Hard trance | Fast, aggressive trance with pounding kicks and acid leads. | hard trance | hard trance
+en: Fast, aggressive trance with pounding, distorted kicks, screaming acid or supersaw leads and a relentless, rave-ready drive from start to finish. || Pick it for intense, high-speed rave anthems.
+cs: Hard trance | Rychlý, agresivní trance s dunícími, zkreslenými kopáky, ječivými acid nebo supersaw linkami a neúprosnou energií pro rave. || Vyberte pro intenzivní, rychlé rave hymny.
+de: Hard Trance | Schneller, aggressiver Trance mit stampfenden, verzerrten Kicks, kreischenden Acid- oder Supersaw-Leads und unerbittlichem, rave-tauglichem Antrieb. || Wählen Sie dies für intensive Hochgeschwindigkeits-Rave-Hymnen.
+
+@sg-dream-trance mains=mg-trance tags=soft,retro
+Dream trance | 90s piano-led trance with dreamy, nostalgic melodies. | 90s dream trance | dream trance
+en: Mid-1990s trance led by soft, dreamy piano melodies over gentle pads and a steady beat, nostalgic and emotional rather than aggressive. || Pick it for wistful, retro, melodic dance tracks.
+cs: Dream trance | Trance z poloviny 90. let vedený měkkými, snovými klavírními melodiemi nad jemnými pady a stálým rytmem, spíš nostalgický a emotivní než agresivní. || Vyberte pro tesklivé, retro melodické taneční skladby.
+de: Dream Trance | Trance der mittleren 1990er, geführt von weichen, verträumten Klaviermelodien über sanften Pads und gleichmäßigem Beat, eher nostalgisch und emotional als aggressiv. || Wählen Sie dies für wehmütige, retro, melodische Tanztracks.
+
+@sg-acid-trance mains=mg-trance tags=retro,electronic
+Acid trance | Hypnotic trance driven by squelching 303 acid lines. | acid trance | acid trance
+en: Hypnotic, early-1990s-style trance driven by squelching, resonant 303 acid lines that twist and rise over a steady four-on-the-floor kick. || Pick it for raw, trippy, retro rave energy.
+cs: Acid trance | Hypnotický trance ve stylu počátku 90. let hnaný čvachtavými, rezonujícími linkami 303, které se kroutí a stoupají nad stálým kopákem na každou dobu. || Vyberte pro syrovou, trippy retro rave energii.
+de: Acid Trance | Hypnotischer Trance im Stil der frühen 1990er, angetrieben von schmatzenden, resonanten 303-Acid-Linien, die sich über einer gleichmäßigen Four-on-the-Floor-Kick winden und steigen. || Wählen Sie dies für rohe, trippige Retro-Rave-Energie.
+
+@sg-balearic mains=mg-trance,mg-ambient tags=warm,soft
+Balearic | Sunset, beach-side electronic music with guitars and warm pads. | Balearic sunset electronic | Balearic
+en: Warm, sunset-coloured electronic music from the Ibiza beach scene, mixing gentle beats, Spanish guitar, warm pads and a relaxed, blissful glow. || Pick it for sunny, chilled, beach-side tracks.
+cs: Baleárský styl | Hřejivá elektronika v barvách západu slunce z plážové scény Ibizy, míchající jemné beaty, španělskou kytaru, hřejivé pady a uvolněnou, blaženou záři. || Vyberte pro slunečné, odpočinkové skladby na pláž.
+de: Balearic | Warme, sonnenuntergangsfarbene Elektronik aus der Strandszene Ibizas, mit sanften Beats, spanischer Gitarre, warmen Pads und entspanntem, seligem Glanz. || Wählen Sie dies für sonnige, entspannte Strand-Tracks.
+
+@sg-hardstyle mains=mg-trance tags=aggressive,big
+Hardstyle | Distorted, pitched kicks at 150 BPM with euphoric melodies. | hardstyle | hardstyle
+en: Hard dance music around 150 BPM built on huge, distorted and pitched kick drums, mixed with euphoric, anthemic synth melodies. || Pick it for massive, aggressive festival anthems.
+cs: Hardstyle | Tvrdá taneční hudba kolem 150 BPM postavená na obrovských, zkreslených a laděných kopácích, smíchaných s euforickými, hymnickými syntezátorovými melodiemi. || Vyberte pro mohutné, agresivní festivalové hymny.
+de: Hardstyle | Harte Tanzmusik um 150 BPM auf riesigen, verzerrten und gestimmten Kickdrums, gemischt mit euphorischen, hymnischen Synth-Melodien. || Wählen Sie dies für gewaltige, aggressive Festival-Hymnen.
+
+@sg-eurodance mains=mg-trance,mg-pop tags=bright,retro
+Eurodance | 90s European dance-pop with big synth riffs and catchy hooks. | 90s Eurodance | Eurodance
+en: 1990s European dance-pop with bouncy four-on-the-floor beats, big, cheesy synth riffs and catchy, sing-along hooks. Pure retro party fun. || Pick it for nostalgic, upbeat party tracks.
+cs: Eurodance | Evropský dance-pop 90. let s pružnými beaty s kopákem na každou dobu, velkými, kýčovitými syntezátorovými riffy a chytlavými refrény ke zpívání. Čistá retro párty zábava. || Vyberte pro nostalgické, svižné párty skladby.
+de: Eurodance | Europäischer Dance-Pop der 1990er mit federnden Four-on-the-Floor-Beats, großen, kitschigen Synth-Riffs und eingängigen Mitsing-Hooks. Purer Retro-Partyspaß. || Wählen Sie dies für nostalgische, flotte Party-Tracks.
+
+@sg-classic-trance mains=mg-trance tags=retro,electronic
+Classic 90s trance | Straight, late-90s trance with rolling bass and anthem leads. | classic late-90s trance | classic trance
+en: Straight trance in its late-1990s form: rolling offbeat bass, crisp hats, a long breakdown and a big, simple anthem lead that everyone remembers. || Pick it for timeless, classic trance.
+cs: Klasický trance 90. let | Čistý trance v podobě konce 90. let: valivá basa mezi dobami, ostré hi-haty, dlouhý breakdown a velká, jednoduchá hymnická melodie, kterou si každý pamatuje. || Vyberte pro nadčasový, klasický trance.
+de: ~Klassischer 90er-Trance | Purer Trance in seiner Form der späten 1990er: rollender Offbeat-Bass, knackige Hats, ein langer Breakdown und eine große, einfache Hymnen-Melodie, die jeder kennt. || Wählen Sie dies für zeitlosen, klassischen Trance.
+
+@sg-ambient-trance mains=mg-trance,mg-ambient tags=calm
+Ambient trance | Soft, floating trance with gentle beats and wide pads. | ambient trance | ambient trance
+en: Soft, floating trance from the early 1990s where gentle beats sit under wide, slowly evolving pads and dreamy, faraway melodies. || Pick it for calm but moving electronic tracks.
+cs: Ambient trance | Měkký, plující trance z počátku 90. let, kde jemné beaty leží pod širokými, pomalu se vyvíjejícími pady a snovými, vzdálenými melodiemi. || Vyberte pro klidné, ale pohyblivé elektronické skladby.
+de: Ambient Trance | Weicher, schwebender Trance der frühen 1990er, bei dem sanfte Beats unter weiten, sich langsam entwickelnden Pads und verträumten, fernen Melodien liegen. || Wählen Sie dies für ruhige, aber bewegte Elektronik-Tracks.
+
+@sg-liquid-dnb mains=mg-dnb tags=smooth,fast
+Liquid drum & bass | Smooth, soulful DnB with lush chords and rolling bass. | soulful liquid drum & bass | liquid DnB
+en: The smooth, soulful side of drum & bass: lush jazzy chords, warm pads, soft vocals and rolling bass under the fast breakbeats. || Pick it for fast but relaxing, melodic tracks.
+cs: Liquid drum & bass | Hladká, procítěná strana drum & bass: bohaté jazzové akordy, hřejivé pady, měkký zpěv a valivá basa pod rychlými breakbeaty. || Vyberte pro rychlé, ale uklidňující melodické skladby.
+de: Liquid Drum & Bass | Die weiche, gefühlvolle Seite des Drum & Bass: üppige, jazzige Akkorde, warme Pads, sanfte Vocals und rollender Bass unter den schnellen Breakbeats. || Wählen Sie dies für schnelle, aber entspannende melodische Tracks.
+
+@sg-neurofunk mains=mg-dnb tags=dark,aggressive
+Neurofunk | Dark, technical DnB with twisting, mechanical basslines. | neurofunk | neurofunk
+en: Dark, technical drum & bass with twisting, growling and mechanical basslines, tight punchy drums and a cold, sci-fi intensity. || Pick it for heavy, intricate, aggressive DnB.
+cs: Neurofunk | Temný, technický drum & bass s kroutícími se, vrčícími a mechanickými basami, těsnými údernými bicími a chladnou sci-fi intenzitou. || Vyberte pro těžký, propracovaný a agresivní DnB.
+de: Neurofunk | Dunkler, technischer Drum & Bass mit sich windenden, knurrenden und mechanischen Basslines, engen, knackigen Drums und kalter Sci-Fi-Intensität. || Wählen Sie dies für schweren, kunstvollen, aggressiven DnB.
+
+@sg-ragga-jungle mains=mg-dnb,mg-dancehall tags=fast,retro
+Ragga jungle | Chopped Amen breaks, dub sub-bass and dancehall vocals. | ragga jungle | ragga jungle
+en: The 1990s UK jungle sound: frantic, chopped Amen breakbeats over deep, dubby sub-bass, with dancehall vocal samples and sirens. || Pick it for raw, old-school, rave-energy tracks.
+cs: Ragga jungle | Britský jungle 90. let: zběsilé, rozsekané breakbeaty Amen nad hlubokou, dubovou sub-basou, s dancehallovými vokálními samply a sirénami. || Vyberte pro syrové skladby staré školy s rave energií.
+de: Ragga Jungle | Der UK-Jungle-Sound der 1990er: hektische, gechoppte Amen-Breakbeats über tiefem, dubbigem Sub-Bass, mit Dancehall-Vocal-Samples und Sirenen. || Wählen Sie dies für rohe Old-School-Tracks mit Rave-Energie.
+
+@sg-jump-up mains=mg-dnb tags=aggressive,bright
+Jump-up | Bouncy, playful DnB with cheeky, wobbling bass riffs. | jump-up drum & bass | jump-up
+en: Bouncy, party-focused drum & bass with cheeky, wobbling bass riffs, simple punchy drums and a fun, crowd-pleasing energy. || Pick it for rowdy, playful rave tracks.
+cs: Jump-up | Pružný drum & bass zaměřený na párty, s drzými, vlnícími se basovými riffy, jednoduchými údernými bicími a zábavnou energií pro dav. || Vyberte pro divoké, hravé rave skladby.
+de: Jump-Up | Federnder, partyorientierter Drum & Bass mit frechen, wabernden Bass-Riffs, einfachen, knackigen Drums und spaßiger Energie für die Menge. || Wählen Sie dies für wilde, verspielte Rave-Tracks.
+
+@sg-dancefloor-dnb mains=mg-dnb tags=big,bright
+Dancefloor drum & bass | Big, anthemic DnB with hooks, builds and festival drops. | anthemic dancefloor drum & bass | dancefloor DnB
+en: Big, anthemic drum & bass with catchy hooks, vocal toplines, long builds and festival-sized drops. Energetic and instantly accessible. || Pick it for crowd-pleasing, high-energy DnB.
+cs: Taneční drum & bass | Velký, hymnický drum & bass s chytlavými refrény, vokálními linkami, dlouhými gradacemi a dropy festivalové velikosti. Energický a hned přístupný. || Vyberte pro energický DnB, který potěší dav.
+de: Dancefloor Drum & Bass | Großer, hymnischer Drum & Bass mit eingängigen Hooks, Gesangslinien, langen Build-ups und Festival-Drops. Energiegeladen und sofort zugänglich. || Wählen Sie dies für publikumswirksamen, energiegeladenen DnB.
+
+@sg-rollers mains=mg-dnb tags=electronic
+Minimal rollers | Stripped-back, rolling DnB built on groove and sub-bass. | minimal rolling drum & bass | rollers
+en: Stripped-back drum & bass built for the groove: steady rolling breaks, deep sub-bass and very few extra elements, hypnotic and smooth. || Pick it for tight, minimal, groove-led DnB.
+cs: Minimal rollers | Osekaný drum & bass stavěný pro groove: stálé valivé breaky, hluboká sub-basa a velmi málo dalších prvků, hypnotický a hladký. || Vyberte pro těsný, minimalistický DnB vedený groovem.
+de: Minimal-Rollers | Reduzierter Drum & Bass für den Groove: gleichmäßig rollende Breaks, tiefer Sub-Bass und sehr wenige zusätzliche Elemente, hypnotisch und geschmeidig. || Wählen Sie dies für engen, minimalen, groovegeführten DnB.
+
+@sg-halftime-dnb mains=mg-dnb,mg-ukg tags=halftime,dark
+Halftime DnB | DnB tempo with slow, heavy half-speed drums and huge bass. | halftime drum & bass | halftime
+en: Drum & bass tempo with the drums played at half speed, giving a slow, heavy, head-nodding stomp under huge, dark bass sounds. || Pick it for heavy, spacious, menacing bass music.
+cs: Halftime DnB | Tempo drum & bass, ale bicí hrané polovičním tempem, což dává pomalé, těžké, kývavé dupání pod obrovskými, temnými basovými zvuky. || Vyberte pro těžkou, prostornou a výhružnou basovou hudbu.
+de: Halftime DnB | Drum-&-Bass-Tempo mit Drums in halber Geschwindigkeit, was ein langsames, schweres Kopfnick-Stampfen unter riesigen, dunklen Bässen ergibt. || Wählen Sie dies für schwere, weiträumige, bedrohliche Bassmusik.
+
+@sg-atmospheric-dnb mains=mg-dnb,mg-ambient tags=calm,wide
+Atmospheric drum & bass | Spacious, dreamy DnB with wide pads and soft breaks. | atmospheric drum & bass | atmospheric DnB
+en: Spacious, dreamy drum & bass with wide, washing pads, soft, crisp breakbeats and deep, gentle sub-bass. Calm on top, moving underneath. || Pick it for immersive, reflective, fast-paced tracks.
+cs: Atmosférický drum & bass | Prostorný, snový drum & bass se širokými, plynoucími pady, měkkými, ostrými breakbeaty a hlubokou, jemnou sub-basou. Nahoře klid, vespod pohyb. || Vyberte pro pohlcující, zamyšlené a rychlé skladby.
+de: ~Atmosphärischer Drum & Bass | Weiträumiger, verträumter Drum & Bass mit weiten, fließenden Pads, weichen, knackigen Breakbeats und tiefem, sanftem Sub-Bass. Oben ruhig, darunter in Bewegung. || Wählen Sie dies für immersive, nachdenkliche, schnelle Tracks.
+
+@sg-techstep mains=mg-dnb tags=dark,aggressive
+Techstep | Cold, dark late-90s DnB with metallic, distorted bass. | techstep | techstep
+en: Cold, dark late-1990s drum & bass with metallic, distorted basslines, stiff, hard-hitting breaks and a bleak, industrial mood. || Pick it for grim, heavy, futuristic DnB.
+cs: Techstep | Chladný, temný drum & bass konce 90. let s kovovými, zkreslenými basami, strnulými, tvrdými breaky a bezútěšnou, industriální náladou. || Vyberte pro ponurý, těžký a futuristický DnB.
+de: Techstep | Kalter, dunkler Drum & Bass der späten 1990er mit metallischen, verzerrten Basslines, steifen, harten Breaks und trostloser, industrieller Stimmung. || Wählen Sie dies für grimmigen, schweren, futuristischen DnB.
+
+@sg-breakcore mains=mg-dnb,mg-electronic,mg-hyperpop tags=experimental,fast
+Breakcore | Chaotic, hyper-fast chopped breaks and abrupt genre switches. | chaotic breakcore | breakcore
+en: Chaotic, hyper-fast electronic music made of brutally chopped breakbeats, distorted bass and abrupt switches between styles and moods. || Pick it for frantic, intense, unpredictable tracks.
+cs: Breakcore | Chaotická, extrémně rychlá elektronika z brutálně rozsekaných breakbeatů, zkreslené basy a náhlých přechodů mezi styly a náladami. || Vyberte pro zběsilé, intenzivní a nepředvídatelné skladby.
+de: Breakcore | Chaotische, extrem schnelle Elektronik aus brutal gechoppten Breakbeats, verzerrtem Bass und abrupten Wechseln zwischen Stilen und Stimmungen. || Wählen Sie dies für hektische, intensive, unberechenbare Tracks.
+
+@sg-jazzstep mains=mg-dnb,mg-jazz tags=organic,fast
+Jazzstep | DnB breaks with upright bass, jazz chords and live-feel solos. | jazzstep | jazzstep
+en: Drum & bass breakbeats combined with jazz: walking upright bass, rich jazz chords, Rhodes and improvised-feeling horn or keyboard solos. || Pick it for musical, sophisticated, fast tracks.
+cs: Jazzstep | Breakbeaty drum & bass spojené s jazzem: kráčející kontrabas, bohaté jazzové akordy, Rhodes a sóla dechů nebo kláves, která zní improvizovaně. || Vyberte pro muzikální, vytříbené a rychlé skladby.
+de: Jazzstep | Drum-&-Bass-Breakbeats kombiniert mit Jazz: laufender Kontrabass, reiche Jazzakkorde, Rhodes und improvisiert klingende Bläser- oder Keyboard-Soli. || Wählen Sie dies für musikalische, anspruchsvolle, schnelle Tracks.
+
+@sg-sambass mains=mg-dnb,mg-latin tags=warm,fast
+Sambass | Brazilian samba rhythms and bossa colour over DnB breaks. | Brazilian sambass | sambass
+en: Brazilian samba percussion, bossa nova guitar and sunny melodies over fast drum & bass breakbeats and rolling bass. Warm and joyful at speed. || Pick it for sunny, fast, Latin-flavoured tracks.
+cs: Sambass | Brazilské perkuse samby, kytara bossa novy a slunečné melodie nad rychlými breakbeaty drum & bass a valivou basou. Hřejivé a radostné ve vysoké rychlosti. || Vyberte pro slunečné, rychlé skladby s latinskou příchutí.
+de: Sambass | Brasilianische Samba-Percussion, Bossa-Nova-Gitarre und sonnige Melodien über schnellen Drum-&-Bass-Breakbeats und rollendem Bass. Warm und fröhlich im Hochtempo. || Wählen Sie dies für sonnige, schnelle Tracks mit Latin-Note.
+
+@sg-2step mains=mg-ukg,mg-kpop tags=warm
+UK garage 2-step | Skippy, shuffling 2-step drums with chopped vocals and warm bass. | UK garage 2-step | 2-step garage
+en: The classic UK garage 2-step groove: skippy, shuffling drums that skip the kick on some beats, chopped soulful vocals and warm, bouncing bass. || Pick it for smooth, bouncy, late-night club beats.
+cs: UK garage 2-step | Klasický groove britského 2-step garage: poskakující, šoupavé bicí, které na některých dobách vynechají kopák, rozsekané soulové vokály a hřejivá, pružná basa. || Vyberte pro hladké, pružné noční klubové beaty.
+de: UK Garage 2-Step | Der klassische UK-Garage-2-Step-Groove: hüpfende, schlurfende Drums, die auf manchen Schlägen die Kick auslassen, gechoppte soulige Vocals und warmer, federnder Bass. || Wählen Sie dies für geschmeidige, federnde Late-Night-Club-Beats.
+
+@sg-speed-garage mains=mg-ukg,mg-house tags=electronic
+Speed garage | Four-on-the-floor garage with rumbling bass and ragga vocal samples. | speed garage | speed garage
+en: Late-1990s UK garage on a steady four-on-the-floor kick, with rumbling, wobbling bass, ragga vocal samples and sharp, shuffling hats. || Pick it for punchy, bass-heavy retro club tracks.
+cs: Speed garage | Britský garage konce 90. let na stálém kopáku na každou dobu, s hřmotnou, vlnící se basou, ragga vokálními samply a ostrými, šoupavými hi-haty. || Vyberte pro úderné retro klubové skladby s mohutnou basou.
+de: Speed Garage | UK Garage der späten 1990er auf gleichmäßiger Four-on-the-Floor-Kick, mit grollendem, waberndem Bass, Ragga-Vocal-Samples und scharfen, schlurfenden Hats. || Wählen Sie dies für knackige, bassstarke Retro-Club-Tracks.
+
+@sg-bassline mains=mg-ukg tags=bright,electronic
+Bassline (niche) | Northern English garage with bouncing, melodic organ-style bass. | UK bassline | bassline
+en: A garage style from the North of England built around a bouncing, melodic, organ-like bassline, with four-on-the-floor kicks and pitched-up vocals. || Pick it for cheeky, bass-led, bouncy club tracks.
+cs: Bassline (niche) | Garage ze severní Anglie postavený kolem poskakující, melodické basy podobné varhanám, s kopákem na každou dobu a zrychlenými vokály. || Vyberte pro drzé, pružné klubové skladby vedené basou.
+de: Bassline (Niche) | Ein Garage-Stil aus Nordengland rund um eine federnde, melodische, orgelartige Bassline, mit Four-on-the-Floor-Kicks und hochgepitchten Vocals. || Wählen Sie dies für freche, bassgeführte, federnde Club-Tracks.
+
+@sg-dubstep mains=mg-ukg tags=halftime,dark
+Dubstep (original) | Dark, spacious 140 BPM half-time with deep sub-bass wobbles. | original deep dubstep | dubstep
+en: The original South London dubstep: dark, spacious half-time beats at 140 BPM with deep, wobbling sub-bass, echoing dub effects and plenty of silence. || Pick it for heavy, meditative bass music.
+cs: Dubstep (původní) | Původní jihlondýnský dubstep: temné, prostorné beaty v polovičním tempu při 140 BPM s hlubokou, vlnící se sub-basou, ozvěnovými dubovými efekty a spoustou ticha. || Vyberte pro těžkou, meditativní basovou hudbu.
+de: Dubstep (Original) | Der ursprüngliche Südlondoner Dubstep: dunkle, weiträumige Half-Time-Beats bei 140 BPM mit tiefem, waberndem Sub-Bass, hallenden Dub-Effekten und viel Stille. || Wählen Sie dies für schwere, meditative Bassmusik.
+
+@sg-riddim mains=mg-ukg,mg-electronic tags=aggressive,halftime
+Riddim dubstep | Stripped, repetitive, heavy dubstep with aggressive bass stabs. | riddim dubstep | riddim
+en: Heavy, stripped-back dubstep built on short, repetitive and aggressive bass stabs over half-time drums, loud and minimal at the same time. || Pick it for headbanging, bass-heavy drops.
+cs: Riddim dubstep | Těžký, osekaný dubstep postavený na krátkých, opakujících se a agresivních basových úderech nad bicími v polovičním tempu, hlasitý a minimalistický zároveň. || Vyberte pro dropy s mohutnou basou na headbanging.
+de: Riddim Dubstep | Schwerer, reduzierter Dubstep aus kurzen, sich wiederholenden, aggressiven Bass-Stabs über Half-Time-Drums, laut und minimal zugleich. || Wählen Sie dies für Headbang-Drops mit viel Bass.
+
+@sg-future-garage mains=mg-ukg,mg-ambient tags=soft,sad
+Future garage | Ghostly, rainy 2-step with pitched vocals and deep pads. | future garage | future garage
+en: Ghostly, melancholic garage with shuffling 2-step drums, pitched and chopped vocals, deep washed-out pads and a rainy, nocturnal feel. || Pick it for emotional, atmospheric night-time beats.
+cs: Future garage | Přízračný, melancholický garage se šoupavými bicími 2-step, laděnými a rozsekanými vokály, hlubokými vybledlými pady a deštivým nočním pocitem. || Vyberte pro emotivní, atmosférické noční beaty.
+de: Future Garage | Geisterhafter, melancholischer Garage mit schlurfenden 2-Step-Drums, gepitchten und gechoppten Vocals, tiefen, verwaschenen Pads und regnerischem, nächtlichem Gefühl. || Wählen Sie dies für emotionale, atmosphärische Nacht-Beats.
+
+@sg-uk-bass mains=mg-ukg,mg-electronic tags=electronic
+UK bass / post-dubstep | Experimental UK club music mixing garage, dubstep and techno. | UK bass | UK bass
+en: Experimental UK club music that mixes garage swing, dubstep weight and techno drive, with inventive rhythms and deep, rumbling low end. || Pick it for fresh, unusual, bass-led club tracks.
+cs: UK bass / post-dubstep | Experimentální britská klubová hudba, která míchá švih garage, tíhu dubstepu a energii techna, s nápaditými rytmy a hlubokými, hřmotnými basami. || Vyberte pro svěží, neobvyklé klubové skladby vedené basou.
+de: UK Bass / Post-Dubstep | Experimentelle UK-Clubmusik, die Garage-Swing, Dubstep-Gewicht und Techno-Antrieb mischt, mit einfallsreichen Rhythmen und tiefem, grollendem Bass. || Wählen Sie dies für frische, ungewöhnliche, bassgeführte Club-Tracks.
+
+@sg-4x4-garage mains=mg-ukg,mg-house tags=warm
+4x4 garage | Garage on a steady four-on-the-floor kick with soulful vocals. | 4x4 UK garage | 4x4 garage
+en: UK garage on a steady four-on-the-floor kick instead of the skippy 2-step, with soulful vocals, organ stabs and a warm, swinging groove. || Pick it for smooth, steady, soulful club tracks.
+cs: 4x4 garage | Britský garage na stálém kopáku na každou dobu místo poskakujícího 2-step, se soulovým zpěvem, varhanními údery a hřejivým, houpavým groovem. || Vyberte pro hladké, rovnoměrné, soulové klubové skladby.
+de: 4x4 Garage | UK Garage auf gleichmäßiger Four-on-the-Floor-Kick statt hüpfendem 2-Step, mit souligen Vocals, Orgel-Stabs und warmem, schwingendem Groove. || Wählen Sie dies für geschmeidige, gleichmäßige, soulige Club-Tracks.
+
+@sg-future-bass mains=mg-ukg,mg-electronic,mg-hyperpop tags=bright
+Future bass | Bright, wobbling supersaw chords and cute vocal chops. | future bass | future bass
+en: Bright, emotional electronic music with wobbling, side-chained supersaw chords, cute pitched vocal chops and big, colourful drops full of feeling. || Pick it for uplifting, sparkling, emotional drops.
+cs: Future bass | Jasná, emotivní elektronika s vlnícími se, sidechainovanými supersaw akordy, roztomilými laděnými vokálními útržky a velkými, barevnými dropy. || Vyberte pro povznášející, jiskřivé a emotivní dropy.
+de: Future Bass | Helle, emotionale Elektronik mit wabernden, gesidechainten Supersaw-Akkorden, süßen, gepitchten Vocal-Chops und großen, bunten Drops. || Wählen Sie dies für erhebende, funkelnde, emotionale Drops.
+
+@sg-bass-house mains=mg-ukg,mg-house tags=aggressive,electronic
+Bass house | House drums under gnarly, growling garage-style basslines. | bass house | bass house
+en: Punchy house drums under gnarly, growling and wobbling basslines borrowed from UK garage and bass music. Loud, bouncy and made to shake the floor. || Pick it for heavy, bouncy club tracks.
+cs: Bass house | Úderné house bicí pod drsnými, vrčícími a vlnícími se basami převzatými z britského garage a basové hudby. Hlasitý, pružný a stvořený k otřesení parketem. || Vyberte pro těžké, pružné klubové skladby.
+de: Bass House | Knackige House-Drums unter fiesen, knurrenden und wabernden Basslines aus UK Garage und Bassmusik. Laut, federnd und gemacht, um den Boden zu erschüttern. || Wählen Sie dies für schwere, federnde Club-Tracks.
+
+@sg-wave mains=mg-ukg,mg-electronic tags=dark,soft
+Wave | Dark, ethereal trap-garage hybrid with icy pads and big 808s. | ethereal wave | wave
+en: A dark, ethereal electronic style mixing trap and garage drums with icy, washed-out pads, haunting vocal chops and booming 808 bass. || Pick it for moody, cold, atmospheric bass music.
+cs: Wave | Temný, éterický elektronický styl, který míchá trapové a garage bicí s ledovými, vybledlými pady, strašidelnými vokálními útržky a dunivou basou 808. || Vyberte pro náladovou, chladnou, atmosférickou basovou hudbu.
+de: Wave | Ein dunkler, ätherischer Elektronikstil, der Trap- und Garage-Drums mit eisigen, verwaschenen Pads, gespenstischen Vocal-Chops und dröhnendem 808-Bass verbindet. || Wählen Sie dies für stimmungsvolle, kalte, atmosphärische Bassmusik.

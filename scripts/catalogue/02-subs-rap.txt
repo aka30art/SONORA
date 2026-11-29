@@ -1,0 +1,161 @@
+@@g-dark-trap mains=mg-trap
+@@g-rage-trap mains=mg-trap,mg-hyperpop
+@@g-uk-drill mains=mg-drill
+@@g-boombap mains=mg-hiphop
+@@g-lofi mains=mg-lofi,mg-hiphop
+@@g-alt-rnb mains=mg-rnb
+@@g-pop-rap mains=mg-trap,mg-hiphop,mg-pop
+@@g-afro-fusion mains=mg-afrobeats,mg-rnb
+@@g-amapiano mains=mg-amapiano
+@@g-deep-house mains=mg-house
+@@g-dnb mains=mg-dnb
+@@g-synthwave mains=mg-electronic
+@@g-cinematic mains=mg-cinematic
+@@g-ambient mains=mg-ambient
+@@g-organic-melodic mains=mg-hiphop,mg-pop
+@@g-experimental mains=mg-electronic
+
+## subgenre
+@sg-classic-trap mains=mg-trap tags=conventional
+Classic Atlanta trap | Straight, hard Southern trap: booming 808s, snare on three, rapid hats. | classic Atlanta trap | Atlanta trap
+en: The original Southern trap sound: booming 808s, a hard snare on the third beat, rapid hi-hats and simple, ominous synth or brass loops. || Pick it for straight, no-frills trap.
+cs: Klasický atlantský trap | Původní jižanský trapový zvuk: dunivé 808, tvrdý virbl na třetí dobu, rychlé hi-haty a jednoduché, zlověstné smyčky syntezátorů nebo dechů. || Vyberte pro čistý trap bez přikrášlení.
+de: ~Klassischer Atlanta-Trap | Der ursprüngliche Südstaaten-Trap-Sound: dröhnende 808s, harte Snare auf der Drei, rasende Hi-Hats und einfache, unheilvolle Synth- oder Bläser-Loops. || Wählen Sie dies für puren Trap ohne Schnörkel.
+
+@sg-trapsoul mains=mg-trap,mg-rnb tags=smooth
+Trap soul | Moody R&B chords and singing melodies over slow trap drums. | trap soul | trap soul
+en: Smooth, moody R&B chords and sung melodies floating over slow trap drums and soft 808s. Late-night, emotional and intimate. || Pick it for melodic beats a singer can ride.
+cs: Trap soul | Hladké, náladové R&B akordy a zpívané melodie plující nad pomalými trapovými bicími a měkkými 808. Noční, emotivní a intimní. || Vyberte pro melodické beaty, na které může zpívat zpěvák.
+de: Trap Soul | Weiche, stimmungsvolle R&B-Akkorde und gesungene Melodien über langsamen Trap-Drums und sanften 808s. Nächtlich, emotional und intim. || Wählen Sie dies für melodische Beats, auf denen ein Sänger gleiten kann.
+
+@sg-cinematic-trap mains=mg-trap,mg-cinematic tags=orchestral,wide
+Cinematic trap | Orchestral strings, choirs and brass over hard trap drums. | cinematic orchestral trap | cinematic trap
+en: Hard trap drums and 808s under sweeping strings, choirs and brass, so the beat feels like a film trailer. Dramatic and larger than life. || Pick it for epic, victorious or dark-hero rap beats.
+cs: Filmový trap | Tvrdé trapové bicí a 808 pod rozmáchlými smyčci, sbory a dechy, takže beat působí jako filmový trailer. Dramatický a větší než život. || Vyberte pro epické, vítězné nebo temně hrdinské rapové beaty.
+de: ~Filmischer Trap | Harte Trap-Drums und 808s unter schwungvollen Streichern, Chören und Bläsern, sodass der Beat wie ein Filmtrailer wirkt. Dramatisch und überlebensgroß. || Wählen Sie dies für epische, siegreiche oder düster-heldenhafte Rap-Beats.
+
+@sg-plugg mains=mg-trap tags=bright,electronic
+Plugg | Airy, bell-like synth melodies over bouncy 808s and sparse drums. | plugg | plugg
+en: Light, airy trap with sweet bell and synth melodies, bouncy 808s and sparse, simple drums. It sounds dreamy and playful rather than dark. || Pick it for floaty, carefree rap beats.
+cs: Plugg | Lehký, vzdušný trap se sladkými melodiemi zvonků a syntezátorů, pružnými 808 a řídkými, jednoduchými bicími. Zní snově a hravě, ne temně. || Vyberte pro vznášivé, bezstarostné rapové beaty.
+de: Plugg | Leichter, luftiger Trap mit süßen Glocken- und Synth-Melodien, federnden 808s und sparsamen, einfachen Drums. Klingt verträumt und verspielt statt düster. || Wählen Sie dies für schwebende, unbeschwerte Rap-Beats.
+
+@sg-pluggnb mains=mg-trap,mg-rnb tags=smooth,bright
+PluggnB | Plugg beats with lush R&B chords and sweet, dreamy melodies. | pluggnb | pluggnb
+en: Plugg trap drums and bouncy 808s mixed with lush, romantic R&B chords and sweet synth melodies. Soft, dreamy and slightly nostalgic. || Pick it for tender, melodic rap or R&B beats.
+cs: PluggnB | Bicí a pružné 808 z pluggu smíchané s bohatými, romantickými R&B akordy a sladkými syntezátorovými melodiemi. Měkké, snové a lehce nostalgické. || Vyberte pro něžné, melodické rapové nebo R&B beaty.
+de: PluggnB | Plugg-Drums und federnde 808s, gemischt mit üppigen, romantischen R&B-Akkorden und süßen Synth-Melodien. Weich, verträumt und leicht nostalgisch. || Wählen Sie dies für zarte, melodische Rap- oder R&B-Beats.
+
+@sg-cloud-rap mains=mg-trap,mg-hiphop tags=soft
+Cloud rap | Hazy, reverb-soaked pads and slow, floating trap drums. | hazy cloud rap | cloud rap
+en: Hazy, dream-like rap beats with washed-out pads, lots of reverb and slow, floating drums. It feels like drifting through fog. || Pick it for spacey, laid-back, atmospheric rap.
+cs: Cloud rap | Zamlžené, snové rapové beaty s vybledlými pady, spoustou dozvuku a pomalými, plujícími bicími. Jako byste pluli mlhou. || Vyberte pro vesmírný, pohodový a atmosférický rap.
+de: Cloud Rap | Dunstige, traumartige Rap-Beats mit verwaschenen Pads, viel Hall und langsamen, schwebenden Drums. Wie ein Treiben durch Nebel. || Wählen Sie dies für spacigen, entspannten, atmosphärischen Rap.
+
+@sg-emo-rap mains=mg-trap,mg-hiphop,mg-hyperpop tags=sad
+Emo rap | Sad guitar loops over trap drums with a raw, emotional edge. | emo rap | emo rap
+en: Melancholic guitar or piano loops over trap drums and 808s, mixing rap with the raw emotion of emo and pop-punk. Heartbroken and honest. || Pick it for sad, vulnerable, emotional beats.
+cs: Emo rap | Melancholické kytarové nebo klavírní smyčky nad trapovými bicími a 808, mísící rap se syrovou emocí emo a pop-punku. Zlomené srdce a upřímnost. || Vyberte pro smutné, zranitelné a emotivní beaty.
+de: Emo-Rap | Melancholische Gitarren- oder Klavier-Loops über Trap-Drums und 808s, die Rap mit der rohen Emotion von Emo und Pop-Punk verbinden. Herzschmerz und Ehrlichkeit. || Wählen Sie dies für traurige, verletzliche, emotionale Beats.
+
+@sg-edm-trap mains=mg-trap,mg-electronic tags=electronic,big
+EDM trap | Festival-sized trap drops with huge synths and build-ups. | festival EDM trap | EDM trap
+en: Trap drums and 808s blown up to festival size: giant synth stabs, long build-ups and explosive drops made for big crowds. || Pick it for loud, high-impact drops.
+cs: EDM trap | Trapové bicí a 808 nafouknuté na festivalovou velikost: obří syntezátorové údery, dlouhé gradace a výbušné dropy pro velké davy. || Vyberte pro hlasité, úderné dropy.
+de: EDM-Trap | Trap-Drums und 808s auf Festivalgröße aufgeblasen: riesige Synth-Stabs, lange Build-ups und explosive Drops für große Menschenmengen. || Wählen Sie dies für laute, wuchtige Drops.
+
+@sg-latin-trap mains=mg-trap,mg-latin tags=dark
+Latin trap | Trap drums and 808s with Latin melodies and swagger. | Latin trap | Latin trap
+en: Dark trap drums and heavy 808s mixed with Latin guitar or piano melodies and a hint of reggaeton swing, born in Puerto Rico. || Pick it for moody, Spanish-language-style rap beats.
+cs: Latin trap | Temné trapové bicí a těžké 808 smíchané s latinskými kytarovými či klavírními melodiemi a náznakem reggaetonového švihu, zrozený v Portoriku. || Vyberte pro náladové rapové beaty ve španělském stylu.
+de: Latin Trap | Dunkle Trap-Drums und schwere 808s, gemischt mit lateinamerikanischen Gitarren- oder Klaviermelodien und einem Hauch Reggaeton-Swing, geboren in Puerto Rico. || Wählen Sie dies für stimmungsvolle Rap-Beats im spanischsprachigen Stil.
+
+@sg-afro-trap mains=mg-trap,mg-afrobeats tags=warm
+Afro-trap | French-style blend of trap 808s with bouncing African rhythms. | Afro-trap | Afro-trap
+en: A French-born blend of trap 808s and hi-hats with bouncing African percussion and sunny, chant-like melodies. Hard but danceable. || Pick it for energetic rap beats you can dance to.
+cs: Afro-trap | Ve Francii zrozený mix trapových 808 a hi-hatů s poskakujícími africkými perkusemi a slunečnými, popěvkovými melodiemi. Tvrdý, ale taneční. || Vyberte pro energické rapové beaty, na které se dá tančit.
+de: Afro-Trap | Eine in Frankreich entstandene Mischung aus Trap-808s und Hi-Hats mit federnder afrikanischer Percussion und sonnigen, gesangsartigen Melodien. Hart, aber tanzbar. || Wählen Sie dies für energiegeladene Rap-Beats zum Tanzen.
+
+@sg-detroit-trap mains=mg-trap,mg-hiphop tags=dark
+Detroit-style trap | Off-kilter, sparse beats with eerie piano and punchy, broken bass. | Detroit-style sparse trap | Detroit trap
+en: Sparse, off-kilter trap from Detroit and Flint with eerie piano or synth loops, punchy, broken-up bass hits and lots of empty space for fast flows. || Pick it for raw, eerie, rapid-fire rap.
+cs: Trap v detroitském stylu | Řídký, nevyvážený trap z Detroitu a Flintu se strašidelnými smyčkami piana či syntezátoru, údernými, přerývanými basovými ranami a spoustou prázdna pro rychlé flow. || Vyberte pro syrový, strašidelný a rychlopalný rap.
+de: Trap im Detroit-Stil | Sparsamer, schräger Trap aus Detroit und Flint mit unheimlichen Klavier- oder Synth-Loops, knackigen, abgehackten Basstreffern und viel Leerraum für schnelle Flows. || Wählen Sie dies für rohen, unheimlichen Schnellfeuer-Rap.
+
+@sg-trap-metal mains=mg-trap,mg-rock tags=aggressive
+Trap metal | Distorted, screaming trap with metal guitars and blown-out 808s. | trap metal | trap metal
+en: Trap pushed into metal territory: blown-out 808s, distorted guitars, crushing drums and a screamed, furious energy. Extremely loud and aggressive. || Pick it for rage-filled, mosh-pit beats.
+cs: Trap metal | Trap dotlačený na území metalu: přebuzené 808, zkreslené kytary, drtivé bicí a křičená, zuřivá energie. Extrémně hlasitý a agresivní. || Vyberte pro beaty plné vzteku do moshpitu.
+de: Trap Metal | Trap in Metal-Gefilden: übersteuerte 808s, verzerrte Gitarren, zermalmende Drums und eine geschriene, wütende Energie. Extrem laut und aggressiv. || Wählen Sie dies für wutgeladene Moshpit-Beats.
+
+@sg-chicago-drill mains=mg-drill tags=dark,aggressive
+Chicago drill | The raw original: menacing piano or synth loops and hard trap drums. | raw Chicago drill | Chicago drill
+en: The raw original drill sound from Chicago: menacing piano or synth loops, hard trap drums and heavy 808s at a tense, steady pace. || Pick it for gritty, confrontational rap beats.
+cs: Chicagský drill | Syrový původní drillový zvuk z Chicaga: výhružné smyčky piana nebo syntezátoru, tvrdé trapové bicí a těžké 808 v napjatém, stálém tempu. || Vyberte pro drsné, konfrontační rapové beaty.
+de: Chicago Drill | Der rohe Original-Drill-Sound aus Chicago: bedrohliche Klavier- oder Synth-Loops, harte Trap-Drums und schwere 808s in angespanntem, gleichmäßigem Tempo. || Wählen Sie dies für raue, konfrontative Rap-Beats.
+
+@sg-brooklyn-drill mains=mg-drill tags=dark,aggressive
+Brooklyn drill | New York drill with booming, gliding 808s and hard, bouncing drums. | Brooklyn drill | Brooklyn drill
+en: New York's take on drill: huge, gliding 808s that slide between notes, bouncing snares and a loud, energetic swagger. || Pick it for hard, bass-heavy drill with bounce.
+cs: Brooklynský drill | Newyorská podoba drillu: obrovské, klouzavé 808, které přejíždějí mezi tóny, poskakující virbly a hlasitý, energický styl. || Vyberte pro tvrdý drill s mohutnou basou a švihem.
+de: Brooklyn Drill | New Yorks Version von Drill: riesige, gleitende 808s, die zwischen Tönen rutschen, federnde Snares und lauter, energiegeladener Swagger. || Wählen Sie dies für harten, bassstarken Drill mit Bounce.
+
+@sg-bronx-drill mains=mg-drill tags=dark
+Bronx drill | Fast, punchy New York drill with chopped samples and bouncing hats. | Bronx drill | Bronx drill
+en: A faster, punchier New York drill style with chopped vocal or pop samples, bouncing hi-hats and sliding 808s. Energetic and catchy. || Pick it for upbeat, sample-flipping drill.
+cs: Bronxský drill | Rychlejší a údernější newyorský drill s rozsekanými vokálními nebo popovými samply, poskakujícími hi-haty a klouzavými 808. Energický a chytlavý. || Vyberte pro svižný drill s přetvořenými samply.
+de: Bronx Drill | Ein schnellerer, knackigerer New-York-Drill mit gechoppten Vocal- oder Pop-Samples, federnden Hi-Hats und gleitenden 808s. Energiegeladen und eingängig. || Wählen Sie dies für flotten Drill mit umgebauten Samples.
+
+@sg-sample-drill mains=mg-drill,mg-hiphop tags=dark
+Sample drill | Drill drums under a flipped, recognisable-feeling melody sample. | sample-based drill | sample drill
+en: Drill drums and sliding 808s built around a flipped melodic sample, often a sped-up R&B or pop hook, so the beat feels familiar but hard. || Pick it for catchy drill with a nostalgic twist.
+cs: Sample drill | Drillové bicí a klouzavé 808 postavené kolem přetvořeného melodického samplu, často zrychleného R&B nebo popového refrénu, takže beat zní povědomě, ale tvrdě. || Vyberte pro chytlavý drill s nostalgickým nádechem.
+de: Sample Drill | Drill-Drums und gleitende 808s rund um ein umgebautes melodisches Sample, oft eine beschleunigte R&B- oder Pop-Hook, sodass der Beat vertraut, aber hart klingt. || Wählen Sie dies für eingängigen Drill mit nostalgischem Dreh.
+
+@sg-melodic-drill mains=mg-drill tags=sad
+Melodic drill | Drill rhythms under soft, emotional guitar or piano melodies. | melodic drill | melodic drill
+en: Drill rhythms and sliding 808s softened by emotional guitar, piano or vocal melodies, so the beat feels reflective instead of only menacing. || Pick it for heartfelt, melodic drill.
+cs: Melodický drill | Drillové rytmy a klouzavé 808 změkčené emotivními melodiemi kytary, piana nebo hlasu, takže beat působí zamyšleně, nejen výhružně. || Vyberte pro procítěný, melodický drill.
+de: ~Melodischer Drill | Drill-Rhythmen und gleitende 808s, abgemildert durch emotionale Gitarren-, Klavier- oder Gesangsmelodien, sodass der Beat nachdenklich statt nur bedrohlich wirkt. || Wählen Sie dies für gefühlvollen, melodischen Drill.
+
+@sg-jersey-drill mains=mg-drill,mg-club tags=fast
+Jersey drill | Drill 808s on fast Jersey-club bounce and triplet kicks. | Jersey club drill | Jersey drill
+en: Drill's dark 808s and snares sped up onto the bouncing triplet kicks and chopped samples of Jersey club. Frantic, fun and danceable. || Pick it for hyper, bouncing drill energy.
+cs: Jersey drill | Temné 808 a virbly drillu zrychlené na poskakující trojdobé kopáky a rozsekané samply Jersey clubu. Zběsilý, zábavný a taneční. || Vyberte pro hyperaktivní, poskakující drillovou energii.
+de: Jersey Drill | Die dunklen 808s und Snares des Drill, beschleunigt auf die federnden Triolen-Kicks und gechoppten Samples des Jersey Club. Hektisch, spaßig und tanzbar. || Wählen Sie dies für überdrehte, federnde Drill-Energie.
+
+@sg-afro-drill mains=mg-drill,mg-afrobeats tags=warm
+Afro drill (Asakaa) | Ghanaian drill: sliding 808s meet African percussion and chants. | Afro drill | Afro drill
+en: Drill from Ghana and Nigeria, known as Asakaa: sliding 808s and dark drill drums mixed with African percussion, chants and local swagger. || Pick it for drill with a West African flavour.
+cs: Afro drill (Asakaa) | Drill z Ghany a Nigérie, známý jako Asakaa: klouzavé 808 a temné drillové bicí smíchané s africkými perkusemi, popěvky a místním stylem. || Vyberte pro drill se západoafrickou příchutí.
+de: Afro Drill (Asakaa) | Drill aus Ghana und Nigeria, bekannt als Asakaa: gleitende 808s und dunkle Drill-Drums, gemischt mit afrikanischer Percussion, Chants und lokalem Swagger. || Wählen Sie dies für Drill mit westafrikanischer Note.
+
+@sg-aussie-drill mains=mg-drill tags=dark,aggressive
+Australian drill | Aggressive, raw drill with stark synths and heavy sliding bass. | Australian drill | Aussie drill
+en: Australia's raw, aggressive drill style with stark synth or piano lines, heavy sliding bass and tight, punchy drums. Gritty and direct. || Pick it for hard, stripped-back drill.
+cs: Australský drill | Syrový, agresivní australský drill s holými linkami syntezátoru nebo piana, těžkou klouzavou basou a těsnými, údernými bicími. Drsný a přímý. || Vyberte pro tvrdý, osekaný drill.
+de: ~Australischer Drill | Australiens roher, aggressiver Drill mit kargen Synth- oder Klavierlinien, schwerem gleitendem Bass und engen, knackigen Drums. Rau und direkt. || Wählen Sie dies für harten, reduzierten Drill.
+
+@sg-french-drill mains=mg-drill tags=dark
+French drill | Polished, melodic drill with dark strings and glossy production. | French drill | French drill
+en: France's polished drill sound: dark strings, piano or vocal melodies, crisp drill drums and glossy, modern production. Moody but radio-ready. || Pick it for slick, melodic, dark drill.
+cs: Francouzský drill | Uhlazený francouzský drill: temné smyčce, melodie piana nebo hlasu, ostré drillové bicí a lesklá moderní produkce. Náladový, ale připravený pro rádio. || Vyberte pro vyleštěný, melodický a temný drill.
+de: ~Französischer Drill | Frankreichs polierter Drill-Sound: dunkle Streicher, Klavier- oder Gesangsmelodien, knackige Drill-Drums und glänzende, moderne Produktion. Düster, aber radiotauglich. || Wählen Sie dies für glatten, melodischen, dunklen Drill.
+
+@sg-dutch-drill mains=mg-drill tags=dark,aggressive
+Dutch drill | Hard, minimal Dutch drill with eerie melodies and punchy 808s. | Dutch drill | Dutch drill
+en: A hard, minimal drill style from the Netherlands with eerie bell or synth melodies, punchy 808s and tight, skippy drums. Cold and focused. || Pick it for stark, menacing drill.
+cs: Nizozemský drill | Tvrdý, minimalistický drill z Nizozemska se strašidelnými melodiemi zvonků nebo syntezátorů, údernými 808 a těsnými, poskakujícími bicími. Chladný a soustředěný. || Vyberte pro strohý, výhružný drill.
+de: ~Niederländischer Drill | Ein harter, minimaler Drill-Stil aus den Niederlanden mit unheimlichen Glocken- oder Synth-Melodien, knackigen 808s und engen, hüpfenden Drums. Kalt und fokussiert. || Wählen Sie dies für kargen, bedrohlichen Drill.
+
+@sg-spanish-drill mains=mg-drill,mg-latin tags=dark
+Spanish drill | Drill rhythms with Spanish guitar and Latin melodic colour. | Spanish drill | Spanish drill
+en: Drill rhythms and sliding 808s from Spain and Latin America, coloured by Spanish guitar, flamenco touches and Latin melodies. || Pick it for drill with Mediterranean or Latin heat.
+cs: Španělský drill | Drillové rytmy a klouzavé 808 ze Španělska a Latinské Ameriky, zabarvené španělskou kytarou, nádechem flamenka a latinskými melodiemi. || Vyberte pro drill se středomořským nebo latinským žárem.
+de: ~Spanischer Drill | Drill-Rhythmen und gleitende 808s aus Spanien und Lateinamerika, gefärbt von spanischer Gitarre, Flamenco-Anklängen und Latin-Melodien. || Wählen Sie dies für Drill mit mediterraner oder lateinamerikanischer Hitze.
+
+@sg-irish-drill mains=mg-drill tags=dark
+Irish drill | Gritty, sparse drill with dark keys and rolling 808s. | Irish drill | Irish drill
+en: Ireland's gritty drill scene: sparse, dark piano or synth chords, rolling 808s and skippy drums with a raw, street-level feel. || Pick it for understated, gritty drill.
+cs: Irský drill | Drsná irská drillová scéna: řídké, temné akordy piana nebo syntezátoru, valící se 808 a poskakující bicí se syrovým pouličním pocitem. || Vyberte pro zdrženlivý, drsný drill.
+de: ~Irischer Drill | Irlands raue Drill-Szene: sparsame, dunkle Klavier- oder Synth-Akkorde, rollende 808s und hüpfende Drums mit einem rohen Straßengefühl. || Wählen Sie dies für zurückhaltenden, rauen Drill.

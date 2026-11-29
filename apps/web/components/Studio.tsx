@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   CATEGORIES, CATEGORY_IDS, MANUAL_OPTION_ID, diffBlueprints, diffPrompts,
@@ -56,6 +56,14 @@ export function Studio({ initial }: { initial: SessionView }) {
   const [variations, setVariations] = useState<PromptVersion[]>([]);
   const { t, m, locale } = useI18n();
   const s = view.session;
+  // After an answer moves things on, bring the next step to the top of the screen.
+  const [scrollTo, setScrollTo] = useState<{ target: "question" | "main"; n: number } | null>(null);
+  const openId = useRef(initial.session.openQuestion?.id ?? null);
+  useEffect(() => {
+    if (!scrollTo) return;
+    const el = document.querySelector<HTMLElement>(scrollTo.target === "question" ? '[data-testid="question-section"]' : '[data-testid="studio-main"]');
+    if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 12), behavior: "instant" as ScrollBehavior });
+  }, [scrollTo]);
 
   const send = useCallback(async (cmd: Cmd, opts: { stay?: boolean } = {}) => {
     setBusy(true); setError(null);
@@ -68,7 +76,15 @@ export function Studio({ initial }: { initial: SessionView }) {
       setView(v);
       setMessage(v.message ?? null);
       if (v.variations) setVariations(v.variations);
-      if (!opts.stay) setPanel(pickPanel(v, cmd));
+      const before = openId.current;
+      const after = v.session.openQuestion?.id ?? null;
+      openId.current = after;
+      if (!opts.stay) {
+        const nextPanel = pickPanel(v, cmd);
+        setPanel(nextPanel);
+        if (after && nextPanel === "question" && (after !== before || cmd.type === "REFRESH_OPTIONS")) setScrollTo((x) => ({ target: "question", n: (x?.n ?? 0) + 1 }));
+        else if (before && !after) setScrollTo((x) => ({ target: "main", n: (x?.n ?? 0) + 1 }));
+      }
       return v;
     } finally { setBusy(false); }
   }, [s.id]);
@@ -109,7 +125,7 @@ export function Studio({ initial }: { initial: SessionView }) {
       </nav>
 
       {/* Main */}
-      <div className="min-w-0 space-y-4">
+      <div className="min-w-0 space-y-4" data-testid="studio-main">
         {message && <div className="panel border-graphite-raised p-3 text-sm text-steel" data-testid="message">{m(message)}</div>}
         {error && <div className="panel p-3 text-sm text-error" role="alert" data-testid="error">{m(error)}</div>}
         {s.pendingMapping && <MappingCard view={view} busy={busy} send={send} />}
@@ -195,27 +211,43 @@ function QuestionCard({ q, view, busy, send, onReview }: P & { q: Question; onRe
     return () => window.removeEventListener("keydown", onKey);
   }, [meaningful, toggle, field.state, busy, send]);
 
+  const manualCard = (o: Question["options"][number]) => {
+    const active = !!(field.state === "pending" && field.value?.manual);
+    return (
+      <div key={o.id} data-testid="option-manual" className={`rounded-lg border border-graphite-raised p-3 sm:col-span-2 2xl:col-span-3 ${active ? "is-pending" : ""}`}>
+        <div className="flex items-center justify-between"><span className="font-medium">{optionLabel(o.id, o.label, locale)}</span><Tag>{t(active ? "q.pending" : "q.alwaysAvailable")}</Tag></div>
+        <p className="mt-1 text-xs text-steel">{optionSummary(o.id, o.meaning, locale)}</p>
+        <textarea className="input mt-2 min-h-16" data-testid="manual-text" placeholder={t("q.manualPlaceholder")} value={manual} onChange={(e) => setManual(e.target.value)} />
+        {locale !== "en" && <p className="mt-1 text-[11px] text-steel/80">{t("hint.englishInput")}</p>}
+        <div className="mt-2 flex flex-wrap items-center gap-3 text-xs">
+          <label className="flex items-center gap-1"><input type="radio" checked={manualMode === "supplement"} onChange={() => setManualMode("supplement")} /> {t("q.addTo")}</label>
+          <label className="flex items-center gap-1"><input type="radio" checked={manualMode === "override"} onChange={() => setManualMode("override")} /> {t("q.replace")}</label>
+          <button className="btn ml-auto py-1 text-xs" data-testid="manual-set" disabled={busy} onClick={() => void send({ type: "MANUAL", category: q.category, questionId: q.id, text: manual, mode: manualMode })}>{t("q.setManual")}</button>
+        </div>
+      </div>
+    );
+  };
+
   return (
+    <div data-testid="question-section" data-question-id={q.id} className="scroll-mt-3">
     <Section eyebrow={`${q.categoryNumber} · ${cat(q.category)}`} title={questionPrompt(q, locale)}
       actions={<><Tag>{max === 1 ? t("q.single") : t("q.multi", { n: max })}</Tag><span className="mono text-xs text-steel" data-testid="question-number">{t("q.number", { n: q.number })}</span></>}>
       <p className="-mt-2 mb-4 text-xs text-steel">{m(q.reason)}{q.refinement ? ` · ${t("q.refinement")}` : ""}</p>
+      {(q.refreshes ?? 0) > 0 && <p className="-mt-2 mb-4 text-xs text-cyan" data-testid="refresh-note">{t(q.reshuffled ? "q.reshuffled" : "q.refreshed", { n: (q.refreshes ?? 0) + 1 })}</p>}
       <div className="grid gap-2 sm:grid-cols-2 2xl:grid-cols-3" data-testid="options">
         {q.options.map((o, i) => {
           if (o.kind === "manual") {
-            const active = !!(field.state === "pending" && field.value?.manual);
-            return (
-              <div key={o.id} data-testid="option-manual" className={`rounded-lg border border-graphite-raised p-3 sm:col-span-2 2xl:col-span-3 ${active ? "is-pending" : ""}`}>
-                <div className="flex items-center justify-between"><span className="font-medium">{optionLabel(o.id, o.label, locale)}</span><Tag>{t(active ? "q.pending" : "q.alwaysAvailable")}</Tag></div>
-                <p className="mt-1 text-xs text-steel">{optionSummary(o.id, o.meaning, locale)}</p>
-                <textarea className="input mt-2 min-h-16" data-testid="manual-text" placeholder={t("q.manualPlaceholder")} value={manual} onChange={(e) => setManual(e.target.value)} />
-                {locale !== "en" && <p className="mt-1 text-[11px] text-steel/80">{t("hint.englishInput")}</p>}
-                <div className="mt-2 flex flex-wrap items-center gap-3 text-xs">
-                  <label className="flex items-center gap-1"><input type="radio" checked={manualMode === "supplement"} onChange={() => setManualMode("supplement")} /> {t("q.addTo")}</label>
-                  <label className="flex items-center gap-1"><input type="radio" checked={manualMode === "override"} onChange={() => setManualMode("override")} /> {t("q.replace")}</label>
-                  <button className="btn ml-auto py-1 text-xs" data-testid="manual-set" disabled={busy} onClick={() => void send({ type: "MANUAL", category: q.category, questionId: q.id, text: manual, mode: manualMode })}>{t("q.setManual")}</button>
+            return [
+              <button key="refresh" type="button" data-testid="option-refresh" disabled={busy} onClick={() => void send({ type: "REFRESH_OPTIONS", questionId: q.id })}
+                className="rounded-lg border border-dashed border-graphite-raised p-3 text-left transition hover:border-steel">
+                <div className="flex items-start justify-between gap-2">
+                  <span className="font-medium"><svg aria-hidden viewBox="0 0 16 16" className="mr-2 inline h-3 w-3 -translate-y-px text-steel" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" /><path d="M13.5 2.5v3h-3" /></svg>{t("q.refreshLabel")}</span>
+                  <Tag>{t("q.refreshTag")}</Tag>
                 </div>
-              </div>
-            );
+                <p className="mt-1 text-xs leading-relaxed text-steel">{t("q.refreshSummary")}</p>
+              </button>,
+              manualCard(o),
+            ];
           }
           const selected = pendingIds.includes(o.id);
           return (
@@ -243,6 +275,7 @@ function QuestionCard({ q, view, busy, send, onReview }: P & { q: Question; onRe
         <button className="btn" disabled={busy || !direct.trim()}>{t("q.map")}</button>
       </form>
     </Section>
+    </div>
   );
 }
 
@@ -601,7 +634,7 @@ function ManualPanel({ view, busy, send }: P) {
 function ProducerPanel({ view, busy, send }: P) {
   const s = view.session;
   const [scope, setScope] = useState<"session" | CategoryId[]>(s.producerMode.scope);
-  const cats = CATEGORY_IDS.filter((c) => c !== "genre" && c !== "finalDirection");
+  const cats = CATEGORY_IDS.filter((c) => c !== "genre" && c !== "subgenre" && c !== "finalDirection");
   const { t, cat } = useI18n();
   return (
     <Section eyebrow={t("pr.eyebrow")} title={t("pr.title")} actions={<>

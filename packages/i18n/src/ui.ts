@@ -163,6 +163,11 @@ export const UI = {
   "q.confirm": t("Confirm and lock", "Potvrdit a zamknout", "Bestätigen und sperren"),
   "q.change": t("Change", "Změnit", "Ändern"),
   "q.skip": t("Skip question", "Přeskočit otázku", "Frage überspringen"),
+  "q.refreshLabel": t("Show different options", "Ukázat jiné možnosti", "Andere Optionen zeigen"),
+  "q.refreshSummary": t("None of these fit? Get a fresh set of answers for this question.", "Nic z toho nesedí? Nechte si k této otázce ukázat novou sadu odpovědí.", "Nichts davon passt? Lassen Sie sich für diese Frage neue Antworten zeigen."),
+  "q.refreshTag": t("New set", "Nová sada", "Neue Auswahl"),
+  "q.refreshed": t("Fresh set {n} for this question. Your typed text is kept.", "Nová sada č. {n} pro tuto otázku. Napsaný text zůstává.", "Neue Auswahl Nr. {n} für diese Frage. Ihr eingegebener Text bleibt erhalten."),
+  "q.reshuffled": t("You have now seen every option for this question, so earlier ones are back in a new order.", "Viděli jste už všechny možnosti této otázky, proto se dřívější vracejí v novém pořadí.", "Sie haben alle Optionen dieser Frage gesehen, daher erscheinen frühere in neuer Reihenfolge."),
   "q.directPlaceholder": t(
     "Or tell the producer directly — e.g. “144 bpm, sliding 808s, no vocals”",
     "Nebo to řekněte producentovi přímo (anglicky) – např. „144 bpm, sliding 808s, no vocals“",

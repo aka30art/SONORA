@@ -3,6 +3,7 @@ import {
   SUNO_PROMPT_CONFIG, filterNames, stripSettingsLanguage, tidyPunctuation, verifyStylePrompt,
   type NameEntry, type SunoPromptConfig, type Verification,
 } from "@sonora/verifier";
+import { findCatalogueOption } from "@sonora/question-engine";
 
 /** Trim priority, highest first. The instrumental flag is never trimmed when requested. */
 export const CLAUSE_PRIORITY = [
@@ -12,7 +13,7 @@ export const CLAUSE_PRIORITY = [
 export type ClauseGroup = (typeof CLAUSE_PRIORITY)[number];
 
 export const GROUP_CATEGORIES: Readonly<Record<ClauseGroup, readonly CategoryId[]>> = {
-  identity: ["genre"],
+  identity: ["genre", "subgenre"],
   tempo: ["tempo"],
   instrumentation: ["instrumentation"],
   drumsBass: ["drums", "bass"],
@@ -75,6 +76,13 @@ function phrases(f: BlueprintField | undefined, level: Level, names: readonly Na
   return out.filter(Boolean);
 }
 
+/** Main genre ids already implied by a locked sub-genre (e.g. dark melodic trap implies trap). */
+export function impliedMains(s: SessionState): string[] {
+  const f = s.fields.subgenre;
+  if (!f || f.state !== "locked" || !f.value) return [];
+  return [...new Set(f.value.selections.flatMap((x) => findCatalogueOption(x.optionId)?.option.mains ?? []))];
+}
+
 const cap = (s: string) => (s ? s[0]!.toUpperCase() + s.slice(1) : s);
 const list = (xs: string[]) => xs.join(", ");
 
@@ -90,7 +98,11 @@ function render(s: SessionState, levels: Record<ClauseGroup, Level>, names: read
   const instrumental = isInstrumentalRequested(s);
   const sentences: string[] = [];
 
-  const genre = phrases(F.genre, levels.identity, names, removed);
+  // Identity: the sub-genre clauses, plus any main genre a chosen sub-genre does not already imply.
+  const implied = impliedMains(s);
+  const subs = phrases(F.subgenre, levels.identity, names, removed);
+  const mains = phrases(F.genre, levels.identity, names, removed, implied);
+  const genre = levels.identity >= 2 ? [...subs, ...mains].slice(0, 1) : [...subs, ...mains];
   const identity = genre.length
     ? `${cap(genre.length > 1 ? `${genre.slice(0, -1).join(", ")} and ${genre[genre.length - 1]} hybrid` : genre[0]!)} ${instrumental ? "instrumental" : "beat"}, original composition`
     : `Original ${instrumental ? "instrumental" : "beat"} composition`;

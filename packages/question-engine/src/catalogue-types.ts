@@ -3,10 +3,12 @@ import type { CategoryId } from "@sonora/blueprint";
 /** Genre families used to rank options and score categories. */
 export type Family =
   | "trap" | "drill" | "boombap" | "lofi" | "rnb" | "pop" | "house" | "dnb"
-  | "synthwave" | "afro" | "cinematic" | "ambient" | "organic" | "experimental";
+  | "synthwave" | "afro" | "cinematic" | "ambient" | "organic" | "experimental"
+  | "techno" | "garage" | "reggae" | "latin" | "jazz" | "funk" | "rock" | "folk" | "gospel";
 
 export const FAMILIES: readonly Family[] = [
   "trap", "drill", "boombap", "lofi", "rnb", "pop", "house", "dnb", "synthwave", "afro", "cinematic", "ambient", "organic", "experimental",
+  "techno", "garage", "reggae", "latin", "jazz", "funk", "rock", "folk", "gospel",
 ];
 
 export interface CatalogueOption {
@@ -17,8 +19,10 @@ export interface CatalogueOption {
   short: string;
   /** Families this option suits best. Empty = universal. */
   families?: Family[];
-  /** Genre options only: families this genre belongs to. */
+  /** Main and sub-genre options only: families this genre belongs to. */
   defines?: Family[];
+  /** Sub-genre options only: the main genres (mg-* ids) this sub-genre sits under. */
+  mains?: string[];
   /** Semantic tags used by Quality Control and settings recommendations. */
   tags?: string[];
   /** Option ids (any category) that musically contradict this one. */
