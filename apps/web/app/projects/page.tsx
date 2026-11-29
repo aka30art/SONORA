@@ -1,10 +1,10 @@
-import Link from "next/link";
 import { ProjectList } from "@/components/ProjectList";
+import { ProjectsHeading } from "@/components/Headings";
 
 export default function ProjectsPage() {
   return (
     <div className="space-y-4">
-      <div className="flex items-center justify-between"><h1 className="text-2xl font-semibold tracking-tight">Projects</h1><Link href="/" className="btn btn-primary">New Beat</Link></div>
+      <ProjectsHeading />
       <ProjectList variant="full" />
     </div>
   );

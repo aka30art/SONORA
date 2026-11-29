@@ -1,0 +1,30 @@
+{
+  "name": "@sonora/i18n",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@sonora/blueprint": "workspace:*",
+    "@sonora/question-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@sonora/config": "workspace:*",
+    "@sonora/studio-engine": "workspace:*",
+    "@sonora/prompt-compiler": "workspace:*",
+    "@sonora/reference-analysis": "workspace:*",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2",
+    "@types/node": "^24.0.0"
+  },
+  "description": "EN/CS/DE display copy for the SONORA UI. The engine and the SUNO prompt stay English."
+}

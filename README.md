@@ -21,6 +21,7 @@ Start from a blank canvas or from artist/song references (Reference-Led: song be
 - The public site is a **static build**: the same rule engine and 1,000-character verifier run in your browser. No server, no AI key, no login.
 - **Projects, sessions and prompt versions are saved in your browser on that device** (localStorage). They are not synced, and clearing site data removes them. Another browser or device starts empty.
 - It still does not connect to SUNO: copy the prompt into your own SUNO account.
+- **The interface is available in English, Czech and German** (switch EN / CS / DE in the header); the SUNO prompt itself always stays in English.
 
 ## Run it locally
 
@@ -62,6 +63,7 @@ packages/question-engine     curated catalogue, option validator, planner, direc
 packages/reference-analysis  starting-mode resolution and reference trait blending
 packages/prompt-compiler     prompt compiler, settings, Quality Control, delivery A–E
 packages/studio-engine       session state machine and the 10 commands
+packages/i18n                EN/CS/DE interface text and beginner-friendly option explanations (display only; the prompt stays English)
 packages/ui, packages/config design tokens, shared tsconfig
 docs/                        requirements, rules traceability, architecture, SUNO facts, brand, product
 infra/migrations             PostgreSQL schema proposal (not used in Phase 1)

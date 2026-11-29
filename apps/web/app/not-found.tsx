@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { NotFoundView } from "@/components/NotFoundView";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -13,9 +13,7 @@ export default function NotFound() {
   return (
     <div className="panel max-w-xl space-y-3 p-6" data-testid="page-not-found">
       <script dangerouslySetInnerHTML={{ __html: redirect }} />
-      <h1 className="text-lg font-semibold">Page not found</h1>
-      <p className="text-sm text-steel">If you followed a session or project link, it is opening now. Otherwise start a new beat.</p>
-      <div className="flex gap-2"><Link href="/" className="btn btn-primary">New Beat</Link><Link href="/projects" className="btn">Projects</Link></div>
+      <NotFoundView />
     </div>
   );
 }

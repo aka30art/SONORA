@@ -14,6 +14,7 @@
   },
   "dependencies": {
     "@sonora/blueprint": "workspace:*",
+    "@sonora/i18n": "workspace:*",
     "@sonora/prompt-compiler": "workspace:*",
     "@sonora/question-engine": "workspace:*",
     "@sonora/reference-analysis": "workspace:*",
