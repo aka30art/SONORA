@@ -1,30 +1,27 @@
 1:"$Sreact.fragment"
-2:"/SONORA/_next/static/chunks/1kar_l6a920nv.js"
-3:"/SONORA/_next/static/chunks/1ammk60hunrr2.js"
-4:"/SONORA/_next/static/chunks/0t1n9imtbr09r.js"
-5:I[67687,["$2","$3","$4"],"I18nProvider"]
-6:I[54642,["$2","$3","$4"],"AuthProvider"]
-7:I[22602,["$2","$3","$4"],"SiteHeader"]
-8:I[51159,["$2","$3","$4"],"AuthGate"]
-9:I[84977,["$2","$3","$4"],"default"]
-a:I[59322,["$2","$3","$4"],"default"]
-b:"/SONORA/_next/static/chunks/3139l97erjz8w.js"
-c:I[50212,["$2","$3","$4","$b"],"NotFoundView"]
-d:I[22602,["$2","$3","$4"],"SiteFooter"]
-11:I[23945,["$2","$3","$4"],"OutletBoundary"]
-12:"$Sreact.suspense"
-14:"ViewportBoundary"
-15:I[23945,["$2","$3","$4"],"$14"]
-17:"MetadataBoundary"
-18:I[23945,["$2","$3","$4"],"$17"]
-1a:I[71193,["$2","$3","$4"],"default",1]
-:HL["/SONORA/_next/static/chunks/1swi5itr4-idc.css","style"]
-f:X
-10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"panel max-w-xl space-y-3 p-6","data-testid":"page-not-found","children":["$","$Lc",null,{}]}],[["$","script","script-0",{"src":"/SONORA/_next/static/chunks/3139l97erjz8w.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
-e:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/SONORA/_next/static/chunks/1swi5itr4-idc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/SONORA/_next/static/chunks/1kar_l6a920nv.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/SONORA/_next/static/chunks/1ammk60hunrr2.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/SONORA/_next/static/chunks/0t1n9imtbr09r.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-GB","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var s=localStorage.getItem(\"sonora:locale\");var m={en:\"en-GB\",cs:\"cs\",de:\"de\"};var l=m[s]?s:null;if(!l){var n=navigator.languages||[navigator.language];for(var i=0;i<n.length;i++){var b=String(n[i]).toLowerCase().split(\"-\")[0];if(m[b]){l=b;break;}}}document.documentElement.lang=m[l||\"en\"];}catch(e){}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var m=location.pathname.match(/\\/(studio|projects)\\/([A-Za-z0-9_-]+)\\/?$/);if(m){location.replace(\"/SONORA\"+(m[1]===\"studio\"?\"/studio/?id=\":\"/project/?id=\")+encodeURIComponent(m[2])+location.hash);}})();"}}]]}],["$","body",null,{"className":"min-h-screen","children":["$","$L5",null,{"children":["$","$L6",null,{"children":[["$","$L7",null,{}],["$","main",null,{"className":"mx-auto max-w-[1500px] px-5 py-6","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"panel max-w-xl space-y-3 p-6","data-testid":"page-not-found","children":["$","$Lc",null,{}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","$Ld",null,{}]]}]}]}]]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/SONORA/_next/static/chunks/1swi5itr4-idc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"YyTDFOhVyrTybLY_-RTPt"}
-f:C
-16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1b:I[28911,["$2","$3","$4"],"IconMark"]
-13:null
-19:[["$","title","0",{"children":"SONORA — Beat Builder Prompt Studio"}],["$","meta","1",{"name":"description","content":"Shape the Sound. Build the Music. A prompt builder for SUNO Style of Music prompts."}],["$","link","2",{"rel":"icon","href":"/SONORA/icon.svg?icon.15hak80j05rds.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]
+2:"/SONORA/_next/static/chunks/03936imoh41oh.js"
+3:"/SONORA/_next/static/chunks/34ovux2y0vvfs.js"
+4:I[67687,["$2","$3"],"I18nProvider"]
+5:I[22602,["$2","$3"],"SiteHeader"]
+6:I[84977,["$2","$3"],"default"]
+7:I[59322,["$2","$3"],"default"]
+8:"/SONORA/_next/static/chunks/3139l97erjz8w.js"
+9:I[50212,["$2","$3","$8"],"NotFoundView"]
+a:I[22602,["$2","$3"],"SiteFooter"]
+e:I[23945,["$2","$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[23945,["$2","$3"],"$11"]
+14:"MetadataBoundary"
+15:I[23945,["$2","$3"],"$14"]
+17:I[71193,["$2","$3"],"default",1]
+:HL["/SONORA/_next/static/chunks/0kru8me5a85zm.css","style"]
+c:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"panel max-w-xl space-y-3 p-6","data-testid":"page-not-found","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var m=location.pathname.match(/\\/(studio|projects)\\/([A-Za-z0-9_-]+)\\/?$/);if(m){location.replace(\"/SONORA\"+(m[1]===\"studio\"?\"/studio/?id=\":\"/project/?id=\")+encodeURIComponent(m[2])+location.hash);}})();"}}],["$","$L9",null,{}]]}],[["$","script","script-0",{"src":"/SONORA/_next/static/chunks/3139l97erjz8w.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/SONORA/_next/static/chunks/0kru8me5a85zm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/SONORA/_next/static/chunks/03936imoh41oh.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/SONORA/_next/static/chunks/34ovux2y0vvfs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-GB","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var s=localStorage.getItem(\"sonora:locale\");var m={en:\"en-GB\",cs:\"cs\",de:\"de\"};var l=m[s]?s:null;if(!l){var n=navigator.languages||[navigator.language];for(var i=0;i<n.length;i++){var b=String(n[i]).toLowerCase().split(\"-\")[0];if(m[b]){l=b;break;}}}document.documentElement.lang=m[l||\"en\"];}catch(e){}})();"}}]}],["$","body",null,{"className":"min-h-screen","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto max-w-[1500px] px-5 py-6","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"panel max-w-xl space-y-3 p-6","data-testid":"page-not-found","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var m=location.pathname.match(/\\/(studio|projects)\\/([A-Za-z0-9_-]+)\\/?$/);if(m){location.replace(\"/SONORA\"+(m[1]===\"studio\"?\"/studio/?id=\":\"/project/?id=\")+encodeURIComponent(m[2])+location.hash);}})();"}}],["$","$L9",null,{}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$La",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/SONORA/_next/static/chunks/0kru8me5a85zm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"5nDhGq0ppbUsIlrpjayrq"}
+c:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+18:I[28911,["$2","$3"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"SONORA — Beat Builder Prompt Studio"}],["$","meta","1",{"name":"description","content":"Shape the Sound. Build the Music. A prompt builder for SUNO Style of Music prompts."}],["$","link","2",{"rel":"icon","href":"/SONORA/icon.svg?icon.15hak80j05rds.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]
