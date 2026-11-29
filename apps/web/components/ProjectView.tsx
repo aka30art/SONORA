@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { diffBlueprints, diffPrompts, type Project, type ProjectStatus, type PromptVersion } from "@sonora/blueprint";
 import { canCopy, verifyStylePrompt } from "@sonora/verifier";
 import { Section, Tag } from "./bits";
+import { ConfirmButton } from "./Confirm";
 import { client } from "@/lib/client";
 import { studioHref } from "@/lib/routes";
 import { useI18n } from "@/lib/i18n";
@@ -43,6 +44,10 @@ export function ProjectView({ initial }: { initial: Detail }) {
     const view = await client.startSession({ projectId: p.id, text: "" });
     router.push(studioHref(view.session.id));
   }
+  async function remove() {
+    await client.deleteProject(p.id);
+    router.push("/projects");
+  }
   const [a, b] = compare.map((id) => versions.find((v) => v.id === id)!);
 
   return (
@@ -54,6 +59,10 @@ export function ProjectView({ initial }: { initial: Detail }) {
           <input className="input" placeholder={t("project.tags")} value={tagText} onChange={(e) => setTagText(e.target.value)} onBlur={() => void patch({ tags: tagText.split(",").map((t) => t.trim()).filter(Boolean) })} />
           <span />
           <textarea className="input md:col-span-2" placeholder={t("project.notes")} value={p.notes} onChange={(e) => setP({ ...p, notes: e.target.value })} onBlur={() => void patch({ notes: p.notes })} />
+        </div>
+        <div className="mt-4 flex justify-end">
+          <ConfirmButton testId="delete-project" label={t("projects.deleteYes")} confirmLabel={t("projects.deleteYes")}
+            question={t("projects.deleteConfirm", { name: projectName(p.name, locale) })} onConfirm={remove} />
         </div>
       </Section>
       <Section eyebrow={t("project.sessions")}>

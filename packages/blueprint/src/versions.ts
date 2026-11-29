@@ -12,6 +12,8 @@ export interface Project {
   createdAt: string;
   updatedAt: string;
   sessionIds: string[];
+  /** Account that owns the project (browser accounts on the static build). Absent on the server runtime. */
+  ownerId?: string;
 }
 
 export type SettingName = "Weirdness" | "Style Influence" | "Variety";

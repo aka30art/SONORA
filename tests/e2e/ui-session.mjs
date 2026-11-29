@@ -8,8 +8,11 @@
  * Uses playwright-core with a locally installed Chrome/Chromium (CHROME_PATH, default /usr/bin/google-chrome).
  * Screenshots are written to tests/e2e/output/.
  * The last part switches the UI to Czech and German and checks that the SUNO prompt stays English.
+ * On the static build (browser accounts) it first runs the one-time admin setup, sign-in, administration
+ * (add / edit / remove a user) and project deletion. Passwords are random per run and never printed.
  */
 import { mkdirSync } from "node:fs";
+import { randomBytes } from "node:crypto";
 import { chromium } from "playwright-core";
 
 const BASE = (process.env.SONORA_URL ?? "http://localhost:3000").replace(/\/?$/, "/");
@@ -27,6 +30,7 @@ await page.goto(BASE);
 await page.screenshot({ path: `${out}01-start.png`, fullPage: true });
 const isStatic = (await page.getByTestId("storage-note").count()) > 0;
 console.log(`Runtime: ${isStatic ? "static (in-browser engine, localStorage)" : "server (API + JSON file store)"} at ${BASE}`);
+if (isStatic) await accounts();
 await page.getByTestId("start-blank").click();
 await page.waitForURL(/\/studio\/?\?id=/);
 await page.getByTestId("options").waitFor();
@@ -195,4 +199,135 @@ await page.getByTestId("options").waitFor();
 await page.screenshot({ path: `${out}lang-en-q1.png`, fullPage: true });
 
 await browser.close();
+
+/** Static build only: setup → sign-in → admin adds a user → user creates and deletes a project → admin edits and removes the user. */
+async function accounts() {
+  const pw = () => `e2e-${randomBytes(9).toString("base64url")}`; // random per run, never logged
+  const admin = { name: "sonora-admin", pw: pw() };
+  const user = { name: "e2e-user", pw: pw() };
+  const renamed = { name: "e2e-user-renamed", pw: pw() };
+  const signIn = async (who) => {
+    await page.getByTestId("login-screen").waitFor();
+    await page.getByTestId("login-username").fill(who.name);
+    await page.getByTestId("login-password").fill(who.pw);
+    await page.getByTestId("login-submit").click();
+    await page.getByTestId("signed-in-user").waitFor();
+  };
+  const signOut = async () => { await page.getByTestId("logout").click(); await page.getByTestId("login-screen").waitFor(); };
+  const shotLangs = async (name) => {
+    const titles = {};
+    for (const l of ["cs", "de", "en"]) {
+      await page.getByTestId(`lang-${l}`).click();
+      await page.waitForFunction((h) => document.documentElement.lang === h, l === "en" ? "en-GB" : l);
+      titles[l] = (await page.locator("main h1, main h2").first().textContent())?.trim();
+      await page.waitForTimeout(300); // let the language buttons finish their colour transition
+      await page.screenshot({ path: `${out}auth-${l}-${name}.png`, fullPage: true });
+    }
+    new Set(Object.values(titles)).size === 3 ? ok(`${name}: EN/CS/DE switch works (${Object.values(titles).join(" / ")})`) : fail(`${name}: language switch did not change the title`);
+  };
+
+  // 1. One-time setup: nothing else is reachable while no account exists.
+  await page.getByTestId("setup-screen").waitFor().then(() => ok("empty browser shows only the admin setup"), () => fail("setup screen missing"));
+  (await page.getByTestId("nav-projects").count()) ? fail("studio navigation visible before setup") : ok("no studio navigation before setup");
+  await page.goto(at("projects"));
+  await page.getByTestId("setup-screen").waitFor().then(() => ok("/projects also shows the setup"), () => fail("/projects reachable before setup"));
+  await shotLangs("setup");
+  await page.getByTestId("setup-username").fill(admin.name);
+  await page.getByTestId("setup-password").fill(admin.pw);
+  await page.getByTestId("setup-confirm").fill(`${admin.pw}x`);
+  await page.getByTestId("setup-submit").click();
+  (await page.getByTestId("auth-error").textContent()) === "The passwords do not match." ? ok("setup rejects a mismatched confirmation") : fail("mismatch not reported");
+  await page.getByTestId("setup-confirm").fill(admin.pw);
+  await page.getByTestId("setup-submit").click();
+  await page.getByTestId("signed-in-user").waitFor();
+  ok("admin created and signed in");
+  const stored = await page.evaluate(() => Object.values(localStorage).join("\n"));
+  stored.includes(admin.pw) ? fail("password found in localStorage") : ok("password not stored in localStorage (salt + PBKDF2 hash only)");
+  await page.reload();
+  await page.getByTestId("signed-in-user").waitFor().then(() => ok("still signed in after a reload"), () => fail("signed out by a reload"));
+
+  // 2. Sign-in screen: wrong password fails, right one works.
+  await signOut();
+  ok("logout shows the sign-in screen");
+  await page.getByTestId("login-username").fill(admin.name);
+  await page.getByTestId("login-password").fill("definitely-wrong");
+  await page.getByTestId("login-submit").click();
+  (await page.getByTestId("auth-error").textContent()) === "Wrong username or password." ? ok("wrong password rejected") : fail("wrong password not rejected");
+  await shotLangs("login");
+  await signIn(admin);
+  ok("admin signed in");
+
+  // 3. Administration: add a user.
+  await page.getByTestId("nav-admin").click();
+  await page.waitForURL(/\/admin\/?$/);
+  await page.getByTestId("admin").waitFor();
+  (await page.getByTestId("last-admin").count()) ? ok("the only admin has no Remove button") : fail("last admin can be removed");
+  await page.getByTestId("add-username").fill(user.name);
+  await page.getByTestId("add-password").fill(user.pw);
+  await page.getByTestId("add-user").click();
+  await page.getByTestId(`user-${user.name}`).waitFor().then(() => ok(`admin added “${user.name}” (role: user)`), () => fail("user not added"));
+  await shotLangs("admin");
+  await signOut();
+
+  // 4. The user: no admin, own project, delete it.
+  await signIn(user);
+  (await page.getByTestId("nav-admin").count()) ? fail("regular user sees Administration") : ok("regular user has no Administration link");
+  await page.goto(at("admin"));
+  await page.getByTestId("admin-denied").waitFor().then(() => ok("regular user opening /admin/ is refused"), () => fail("regular user reached administration"));
+  await page.goto(at("projects"));
+  await page.getByText("No projects yet.").waitFor().then(() => ok("user sees none of the admin's projects"), () => fail("user sees other projects"));
+  await page.goto(BASE);
+  await page.getByTestId("start-blank").click();
+  await page.waitForURL(/\/studio\/?\?id=/);
+  await page.getByTestId("options").waitFor();
+  await page.goto(at("projects"));
+  await page.getByTestId("project-card").first().waitFor();
+  ok(`user created a project (${await page.getByTestId("project-card").count()} card)`);
+  await page.getByTestId("delete-project").first().click();
+  const question = await page.getByTestId("delete-project-confirm").innerText();
+  /cannot be undone/.test(question) ? ok(`delete asks first: “${question.split("\n")[0]}”`) : fail("no delete confirmation");
+  await page.screenshot({ path: `${out}auth-en-delete-confirm.png`, fullPage: true });
+  await page.getByTestId("delete-project-yes").click();
+  await page.getByTestId("project-deleted").waitFor();
+  (await page.getByTestId("project-card").count()) === 0 ? ok("project deleted") : fail("project still listed");
+  await page.reload();
+  await page.getByText("No projects yet.").waitFor().then(() => ok("deletion survives a reload"), () => fail("deleted project came back"));
+  await page.goto(BASE);
+  await page.getByTestId("start-blank").click(); // a second project, removed with the user below
+  await page.waitForURL(/\/studio\/?\?id=/);
+  await page.getByTestId("options").waitFor();
+  await signOut();
+
+  // 5. Admin edits (rename + new password) and removes the user.
+  await signIn(admin);
+  await page.goto(at("admin"));
+  await page.getByTestId(`user-${user.name}`).getByTestId("edit-user").click();
+  await page.getByTestId("edit-username").fill(renamed.name);
+  await page.getByTestId("edit-password").fill(renamed.pw);
+  await page.getByTestId("save-user").click();
+  await page.getByTestId(`user-${renamed.name}`).waitFor().then(() => ok("admin renamed the user and set a new password"), () => fail("edit failed"));
+  await signOut();
+  await page.getByTestId("login-username").fill(user.name);
+  await page.getByTestId("login-password").fill(user.pw);
+  await page.getByTestId("login-submit").click();
+  await page.getByTestId("auth-error").waitFor().then(() => ok("old name/password no longer work"), () => fail("old credentials still work"));
+  await signIn(renamed);
+  ok("new name/password work");
+  await signOut();
+  await signIn(admin);
+  await page.goto(at("admin"));
+  await page.getByTestId(`user-${renamed.name}`).getByTestId("remove-user").click();
+  const removeQ = await page.getByTestId("remove-user-confirm").innerText();
+  /projects/.test(removeQ) ? ok(`remove asks first and mentions projects: “${removeQ.split("\n")[0]}”`) : fail("remove confirmation does not mention projects");
+  await page.screenshot({ path: `${out}auth-en-remove-confirm.png`, fullPage: true });
+  await page.getByTestId("remove-user-yes").click();
+  await page.getByTestId("admin-message").waitFor();
+  (await page.getByTestId(`user-${renamed.name}`).count()) === 0 ? ok("user removed") : fail("user still listed");
+  const db = await page.evaluate(() => JSON.parse(localStorage.getItem("sonora:db:v1") ?? "{}"));
+  const orphans = (db.projects ?? []).filter((p) => p.ownerId !== db.users?.[0]?.id).length;
+  orphans === 0 ? ok("the removed user's projects were deleted with the account") : fail(`${orphans} project(s) left from the removed user`);
+  await page.goto(BASE);
+  await page.getByTestId("start-blank").waitFor();
+}
+
 console.log(process.exitCode ? "UI e2e failed." : "UI e2e passed. Screenshots in tests/e2e/output/.");

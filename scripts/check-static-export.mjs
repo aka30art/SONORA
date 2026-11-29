@@ -9,7 +9,7 @@ import path from "node:path";
 const out = path.resolve(process.argv[2] ?? "out");
 const base = process.argv[3] ?? process.env.SONORA_BASE_PATH ?? "/SONORA";
 const problems = [];
-for (const f of ["index.html", "404.html", "studio/index.html", "project/index.html", "projects/index.html"]) {
+for (const f of ["index.html", "404.html", "studio/index.html", "project/index.html", "projects/index.html", "admin/index.html"]) {
   if (!existsSync(path.join(out, f))) problems.push(`missing ${f}`);
 }
 if (existsSync(path.join(out, "api"))) problems.push("an api/ folder was exported; the static build must not depend on API routes");
