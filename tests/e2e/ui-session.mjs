@@ -66,9 +66,15 @@ const tail2 = () => page.getByTestId("options").evaluate((el) => [...el.children
 const optionIds = () => page.getByTestId("options").evaluate((el) => [...el.querySelectorAll(":scope > button[data-testid^='option-']")].map((c) => c.getAttribute("data-testid")).filter((t) => t !== "option-refresh"));
 const PICK = { genre: ["mg-trap"], subgenre: ["g-dark-trap", "sg-cinematic-trap"], tempo: ["t-142-halftime"], instrumentation: ["i-felt-piano", "i-analogue-pads"], drums: ["d-punchy-kick-clap", "d-rolling-hats", "d-rimshot-shaker"], melodicIdentity: ["m-bell-motif"], bass: ["b-long-808", "b-saturated-sub"], atmosphere: ["a-nocturnal", "a-melancholic"], arrangement: ["ar-atmos-intro", "ar-drums-hook", "ar-mid-breakdown"], soundDesign: ["s-vinyl", "s-risers", "s-tape-stop"], harmony: ["h-aeolian"], productionAesthetic: ["p-warm-tape"], melodicArrangement: ["ma-counter-piano"], mixing: ["x-clean-transients", "x-wide-top"], energy: ["e-peak-release"], finalDirection: ["f-instrumental-only"] };
 const ORDER = Object.keys(PICK);
-for (let i = 0; i < 15; i++) {
+let maxNumber = 0;
+for (let i = 0; i < 20; i++) {
   if (!(await page.getByTestId("options").isVisible().catch(() => false))) break;
   const number = await page.getByTestId("question-number").textContent();
+  maxNumber = Math.max(maxNumber, Number(/\d+/.exec(number)[0]));
+  if (!/ of up to 20$/.test(number)) fail(`question number reads “${number}”`);
+  const counterText = await page.getByTestId("question-counter").textContent();
+  if (!/^\d+ \/ 20$/.test(counterText)) fail(`counter reads “${counterText}”`);
+  if (i === 15) { await page.screenshot({ path: `${out}counter-20-q16.png` }); ok(`${number}: asked beyond question 15, counter “${counterText}”`); }
   const cards = await page.locator('[data-testid^="option-"]').count();
   if (cards < 13) fail(`${number}: only ${cards} cards`);
   const [beforeLast, lastId] = await tail2();
@@ -105,14 +111,14 @@ for (let i = 0; i < 15; i++) {
   }
   if (!picked) await page.locator('[data-testid^="option-"]').first().click();
   await page.waitForTimeout(150);
-  if (await page.getByTestId("confirm").isDisabled()) fail(`${number}: confirm disabled after selection`);
+  await page.waitForFunction(() => !document.querySelector('[data-testid="confirm"]')?.disabled, null, { timeout: 5000 }).catch(() => fail(`${number}: confirm disabled after selection`));
   if (i === 0) await page.screenshot({ path: `${out}03-pending.png`, fullPage: true });
   await page.getByTestId("confirm").scrollIntoViewIfNeeded();
   await page.getByTestId("confirm").click();
   await page.waitForTimeout(300);
   if (await page.getByTestId("question-section").count()) {
     const y = await headingInView();
-    y !== null ? (i < 2 || i === 14 ? ok(`after Confirm on ${number}: next heading at y=${Math.round(y)} in the viewport`) : null) : fail(`after Confirm on ${number}: next heading not at the top of the viewport`);
+    y !== null ? (i < 2 || i >= 14 ? ok(`after Confirm on ${number}: next heading at y=${Math.round(y)} in the viewport`) : null) : fail(`after Confirm on ${number}: next heading not at the top of the viewport`);
     if (i === 0) {
       await page.screenshot({ path: `${out}viewport-after-confirm.png` });
       const subs = await page.locator('[data-testid^="option-g-"], [data-testid^="option-sg-"]').count();
@@ -124,6 +130,7 @@ for (let i = 0; i < 15; i++) {
     box && box.y >= -20 && box.y < 160 ? ok("questioning finished: the review is scrolled to the top") : fail(`review not at the top (y=${box?.y})`);
   }
 }
+maxNumber === 16 ? ok(`full Blank Canvas walk asked ${maxNumber} questions (all 16 categories, cap 20)`) : fail(`walk asked ${maxNumber} questions`);
 await page.screenshot({ path: `${out}04-blueprint-review.png`, fullPage: true });
 await page.getByTestId("build-prompt").click();
 await page.getByTestId("delivery").waitFor();
@@ -158,7 +165,7 @@ await page.getByTestId("keep-traits").click();
 await page.getByTestId("options").waitFor();
 await page.screenshot({ path: `${out}08-reference-question.png`, fullPage: true });
 (await page.locator('[data-testid^="option-mg-"]').count()) ? fail("Reference-Led asked main genre after the analysis was kept") : ok("Reference-Led did not ask genre first (analysis first, kept traits)");
-for (let i = 0; i < 15; i++) {
+for (let i = 0; i < 20; i++) {
   if (!(await page.getByTestId("options").isVisible().catch(() => false))) break;
   await page.locator('[data-testid^="option-"]').first().click();
   await page.waitForTimeout(120);
@@ -189,8 +196,8 @@ ok(`project page loads, survives refresh, and legacy /projects/:id redirects`);
 
 // Language switch: EN / CS / DE. The interface changes; the SUNO prompt and its count label do not.
 const LANGS = {
-  cs: { html: "cs", nav: "Nový beat", confirm: "Potvrdit a zamknout", commands: "Příkazy", qc: "KONTROLA KVALITY", copy: "Kopírovat prompt" },
-  de: { html: "de", nav: "Neuer Beat", confirm: "Bestätigen und sperren", commands: "Befehle", qc: "QUALITÄTSKONTROLLE", copy: "Prompt kopieren" },
+  cs: { html: "cs", nav: "Nový beat", confirm: "Potvrdit a zamknout", commands: "Příkazy", qc: "KONTROLA KVALITY", copy: "Kopírovat prompt", qn: "Otázka 1 z max. 20" },
+  de: { html: "de", nav: "Neuer Beat", confirm: "Bestätigen und sperren", commands: "Befehle", qc: "QUALITÄTSKONTROLLE", copy: "Prompt kopieren", qn: "Frage 1 von max. 20" },
 };
 const ENGLISH_CHROME = ["Confirm and lock", "Skip question", "Blueprint review", "Single choice", "Recommended", "Commands", "Prompt Desk", "Copy prompt", "Production Identity", "Producer's Final Notes", "recommended.", "Previously locked", "Show different options"];
 const leftovers = async () => { const body = (await page.locator("main").innerText()).replace(/Characters: [\d,]+ \/ 1,000/g, ""); return ENGLISH_CHROME.filter((w) => body.includes(w)); };
@@ -215,6 +222,8 @@ for (const [l, x] of Object.entries(LANGS)) {
   !/Show different options/.test(refreshText) ? ok(`${l}: refresh card “${refreshText.split("\n")[0]}”`) : fail(`${l}: refresh card in English`);
   const summary = (await page.getByTestId("option-mg-trap").getByTestId("option-summary").textContent()) ?? "";
   summary && summary !== enSummary && summary.split(/\s+/).length >= 20 ? ok(`${l}: plain-language card copy (${summary.split(/\s+/).length} words): “${summary.slice(0, 70)}…”`) : fail(`${l}: card copy missing or English`);
+  const qn = await page.getByTestId("question-number").textContent();
+  qn === x.qn ? ok(`${l}: “${qn}”`) : fail(`${l}: question number reads “${qn}”`);
   const confirmText = await page.getByTestId("confirm").textContent();
   confirmText === x.confirm ? ok(`${l}: “${confirmText}” button`) : fail(`${l}: confirm button reads “${confirmText}”`);
   await page.screenshot({ path: `${out}lang-${l}-q1.png`, fullPage: true });

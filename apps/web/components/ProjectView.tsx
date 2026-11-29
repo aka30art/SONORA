@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { diffBlueprints, diffPrompts, type Project, type ProjectStatus, type PromptVersion } from "@sonora/blueprint";
+import { MAX_QUESTIONS, diffBlueprints, diffPrompts, type Project, type ProjectStatus, type PromptVersion } from "@sonora/blueprint";
 import { canCopy, verifyStylePrompt } from "@sonora/verifier";
 import { Section, Tag } from "./bits";
 import { ConfirmButton } from "./Confirm";
@@ -71,7 +71,7 @@ export function ProjectView({ initial }: { initial: Detail }) {
             <li key={s.id} className="flex flex-wrap items-center gap-3">
               <Link className="hover:underline" href={studioHref(s.id)}>{fmt(s.createdAt, locale)}</Link>
               <Tag>{t(s.mode === "reference_led" ? "start.card.ref.title" : "start.card.blank.title")}</Tag>
-              <span className="mono text-xs text-steel">{s.questionsAsked} / 15 · {t(`phase.${s.phase}` as UiKey)}</span>
+              <span className="mono text-xs text-steel">{s.questionsAsked} / {MAX_QUESTIONS} · {t(`phase.${s.phase}` as UiKey)}</span>
               {s.references.length > 0 && <span className="text-xs text-steel">{s.references.join("; ")}</span>}
             </li>
           ))}

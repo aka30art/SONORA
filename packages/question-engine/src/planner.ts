@@ -42,7 +42,7 @@ function delegated(s: SessionState, c: CategoryId): boolean {
 export function planNext(s: SessionState): PlanResult {
   const scores: PlanResult["scores"] = [];
   if (s.openQuestion) return { category: null, reason: "One question at a time: a question is already open.", stop: "question-open", scores };
-  if (s.questionsAsked >= MAX_QUESTIONS) return { category: null, reason: "Fifteen questions asked — the hard cap.", stop: "cap", scores };
+  if (s.questionsAsked >= MAX_QUESTIONS) return { category: null, reason: "Twenty questions asked — the hard cap.", stop: "cap", scores };
 
   // Refinement re-asks reopened fields first.
   for (const c of s.refinementQueue) {
@@ -86,6 +86,9 @@ export function planNext(s: SessionState): PlanResult {
     scores.push({ category: c, score: Number(score.toFixed(3)), ...(skip ? { skippedBecause: skip } : {}) });
   }
   const open = scores.filter((x) => !x.skippedBecause).sort((a, b) => b.score - a.score);
+  // Final Direction is always the last question: asked once nothing else is left (or on the last slot).
+  const fd = open.findIndex((x) => x.category === "finalDirection");
+  if (fd >= 0 && open.length > 1 && s.questionsAsked < MAX_QUESTIONS - 1) open.push(...open.splice(fd, 1));
   const top = open[0];
   if (!top) return { category: null, reason: "Nothing left that would materially improve the prompt.", stop: "no-material-gain", scores };
   const reason = !refLed && !genreKnown && top.category === "genre"

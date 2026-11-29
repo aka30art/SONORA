@@ -20,8 +20,8 @@ describe("reducer rules", () => {
     expect(() => applyEvent(initialState(), { type: "QuestionAsked", at, question: q("q1", "genre", 11) })).toThrow(/min-12-options/);
   });
   it("cannot create question 16", () => {
-    const s = { ...initialState(), questionsAsked: 15 };
-    expect(() => applyEvent(s, { type: "QuestionAsked", at, question: q("q16") })).toThrow(/max-15-questions/);
+    const s = { ...initialState(), questionsAsked: 20 };
+    expect(() => applyEvent(s, { type: "QuestionAsked", at, question: q("q21") })).toThrow(/max-questions/);
   });
   it("never locks on selection — only on DecisionConfirmed", () => {
     let s = applyEvent(initialState(), { type: "QuestionAsked", at, question: q("q1") });

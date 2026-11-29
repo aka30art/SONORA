@@ -144,13 +144,13 @@ export const UI = {
 
   // question card
   "q.eyebrow": t("Questionnaire", "Dotazník", "Fragebogen"),
-  "q.capTitle": t("Fifteen questions asked", "Položeno 15 otázek", "15 Fragen gestellt"),
+  "q.capTitle": t("Twenty questions asked", "Položeno 20 otázek", "20 Fragen gestellt"),
   "q.noOpen": t("No open question", "Žádná otevřená otázka", "Keine offene Frage"),
   "q.next": t("Next question", "Další otázka", "Nächste Frage"),
   "q.review": t("Blueprint review", "Přehled plánu", "Bauplan-Übersicht"),
   "q.single": t("Single choice", "Jedna možnost", "Einzelauswahl"),
   "q.multi": t("Multi · up to {n}", "Více možností · max. {n}", "Mehrfachauswahl · bis zu {n}"),
-  "q.number": t("Q{n} of up to 15", "Otázka {n} z max. 15", "Frage {n} von max. 15"),
+  "q.number": t("Q{n} of up to 20", "Otázka {n} z max. 20", "Frage {n} von max. 20"),
   "q.refinement": t("Refinement", "Úprava", "Verfeinerung"),
   "q.pending": t("Pending", "Čeká", "Offen"),
   "q.alwaysAvailable": t("Always available", "Vždy k dispozici", "Immer verfügbar"),

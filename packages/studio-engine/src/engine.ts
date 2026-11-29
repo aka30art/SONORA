@@ -316,7 +316,7 @@ export function dispatch(session: StudioSession, cmd: Command, env: Env = defaul
       return { session: emit(session, [{ type: "RecommendationRejected", at, category: cmd.category }]) };
     case "UNLOCK": {
       const next = emit(session, [{ type: "DecisionUnlocked", at, category: cmd.category, reason: cmd.reason ?? "unlocked in Blueprint review", requeue: s.questionsAsked < MAX_QUESTIONS }]);
-      return { session: next, message: s.questionsAsked < MAX_QUESTIONS ? "Unlocked. Continue to reopen its question." : "Unlocked. The 15-question cap is reached, so accept the recommendation or edit it manually." };
+      return { session: next, message: s.questionsAsked < MAX_QUESTIONS ? "Unlocked. Continue to reopen its question." : "Unlocked. The 20-question cap is reached, so accept the recommendation or edit it manually." };
     }
     case "NEXT_QUESTION": {
       let next = session;
