@@ -84,6 +84,8 @@ export function impliedMains(s: SessionState): string[] {
 }
 
 const cap = (s: string) => (s ? s[0]!.toUpperCase() + s.slice(1) : s);
+/** True when capitalising the first letter would create a (case-sensitive) name match that the original text does not have. */
+const capMakesName = (s: string, names: readonly NameEntry[]) => names.length > 0 && filterNames(cap(s), names).removed.length > filterNames(s, names).removed.length;
 const list = (xs: string[]) => xs.join(", ");
 
 export function isInstrumentalRequested(s: SessionState): boolean {
@@ -103,9 +105,15 @@ function render(s: SessionState, levels: Record<ClauseGroup, Level>, names: read
   const subs = phrases(F.subgenre, levels.identity, names, removed);
   const mains = phrases(F.genre, levels.identity, names, removed, implied);
   const genre = levels.identity >= 2 ? [...subs, ...mains].slice(0, 1) : [...subs, ...mains];
-  const identity = genre.length
-    ? `${cap(genre.length > 1 ? `${genre.slice(0, -1).join(", ")} and ${genre[genre.length - 1]} hybrid` : genre[0]!)} ${instrumental ? "instrumental" : "beat"}, original composition`
-    : `Original ${instrumental ? "instrumental" : "beat"} composition`;
+  const kind = instrumental ? "instrumental" : "beat";
+  const genreText = genre.length > 1 ? `${genre.slice(0, -1).join(", ")} and ${genre[genre.length - 1]} hybrid` : (genre[0] ?? "");
+  // Capitalising can turn a genre word into a case-sensitive name ("future house" → "Future house"),
+  // which the name filter would then strip. Lead with "Original" instead so the genre survives intact.
+  const identity = !genre.length
+    ? `Original ${kind} composition`
+    : capMakesName(genreText, names)
+      ? `Original ${genreText} ${kind} composition`
+      : `${cap(genreText)} ${kind}, original composition`;
   const tempo = phrases(F.tempo, levels.tempo, names, removed);
   sentences.push([identity, ...tempo].join(", "));
 
@@ -141,7 +149,7 @@ function render(s: SessionState, levels: Record<ClauseGroup, Level>, names: read
 
   const direction = phrases(F.finalDirection, levels.direction, names, removed, [INSTRUMENTAL_OPTION_ID])
     .filter((p) => !/\b(instrumental only|no vocals|without vocals)\b/i.test(p));
-  if (direction.length) sentences.push(cap(list(direction)));
+  if (direction.length) sentences.push(capMakesName(list(direction), names) ? `Also ${list(direction)}` : cap(list(direction)));
 
   let text = sentences.map((x) => x.replace(/[.\s]+$/, "")).filter(Boolean).join(". ") + ".";
   if (instrumental) text += ` ${INSTRUMENTAL_CLAUSE}`;
