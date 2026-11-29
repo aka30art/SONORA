@@ -16,8 +16,9 @@ import { projectHref } from "@/lib/routes";
 import { LockIcon, Section, Tag } from "./bits";
 import { SYMPTOM_OPTIONS } from "./symptoms";
 import { questionPrompt, useI18n } from "@/lib/i18n";
+import { RANDOMISER_MODES, newSeed } from "@/lib/seed";
 
-type Panel = "question" | "reference" | "blueprint" | "prompt" | "refine" | "variations" | "qc" | "manual" | "producer" | "refmode";
+type Panel = "question" | "reference" | "blueprint" | "prompt" | "refine" | "variations" | "qc" | "manual" | "producer" | "refmode" | "randomiser";
 type Cmd = Record<string, unknown> & { type: string };
 
 /** `id` is the stable English command id used for test ids; labels and hints are translated. */
@@ -31,11 +32,12 @@ const COMMANDS: { id: string; label: UiKey; hint: UiKey; panel?: Panel; cmd?: Cm
   { id: "prompt-refinement", label: "cmd.refine", hint: "hint.refine", panel: "refine" },
   { id: "prompt-variations", label: "cmd.variations", hint: "hint.variations", panel: "variations" },
   { id: "quality-control", label: "cmd.qc", hint: "hint.qc", cmd: { type: "QUALITY_CONTROL" } },
+  { id: "randomiser", label: "cmd.randomiser", hint: "hint.randomiser", panel: "randomiser" },
   { id: "reset", label: "cmd.reset", hint: "hint.reset" },
 ];
 
 function pickPanel(v: SessionView, cmd?: Cmd): Panel {
-  if (cmd?.type === "SUNO_PROMPT" && v.session.phase === "delivered") return "prompt";
+  if ((cmd?.type === "SUNO_PROMPT" || cmd?.type === "RANDOMISE") && v.session.phase === "delivered") return "prompt";
   if (cmd?.type === "QUALITY_CONTROL") return "qc";
   if (cmd?.type === "PROMPT_VARIATIONS") return "variations";
   if (cmd?.type === "BEAT_BLUEPRINT") return "blueprint";
@@ -46,12 +48,25 @@ function pickPanel(v: SessionView, cmd?: Cmd): Panel {
   return "blueprint";
 }
 
+/** One-shot message handed over from the start page (e.g. the Randomiser summary). */
+function takeHandoffMessage(id: string): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    return window.sessionStorage.getItem(`sonora:message:${id}`);
+  } catch {
+    return null;
+  }
+}
+
 export function Studio({ initial }: { initial: SessionView }) {
   const [view, setView] = useState(initial);
   const [panel, setPanel] = useState<Panel>(() => pickPanel(initial));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [message, setMessage] = useState<string | null>(initial.message ?? null);
+  const [message, setMessage] = useState<string | null>(() => initial.message ?? takeHandoffMessage(initial.session.id));
+  useEffect(() => {
+    try { window.sessionStorage.removeItem(`sonora:message:${initial.session.id}`); } catch { /* ignore */ }
+  }, [initial.session.id]);
   const [confirmReset, setConfirmReset] = useState(false);
   const [variations, setVariations] = useState<PromptVersion[]>([]);
   const { t, m, locale } = useI18n();
@@ -83,7 +98,7 @@ export function Studio({ initial }: { initial: SessionView }) {
         const nextPanel = pickPanel(v, cmd);
         setPanel(nextPanel);
         if (after && nextPanel === "question" && (after !== before || cmd.type === "REFRESH_OPTIONS")) setScrollTo((x) => ({ target: "question", n: (x?.n ?? 0) + 1 }));
-        else if (before && !after) setScrollTo((x) => ({ target: "main", n: (x?.n ?? 0) + 1 }));
+        else if ((before && !after) || cmd.type === "RANDOMISE") setScrollTo((x) => ({ target: "main", n: (x?.n ?? 0) + 1 }));
       }
       return v;
     } finally { setBusy(false); }
@@ -139,6 +154,7 @@ export function Studio({ initial }: { initial: SessionView }) {
         {panel === "manual" && <ManualPanel view={view} busy={busy} send={send} />}
         {panel === "producer" && <ProducerPanel view={view} busy={busy} send={send} />}
         {panel === "refmode" && <ReferenceModePanel busy={busy} send={send} />}
+        {panel === "randomiser" && <RandomiserPanel view={view} busy={busy} send={send} />}
         {confirmReset && (
           <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-4" role="dialog" aria-modal="true">
             <div className="panel max-w-md space-y-4 p-6">
@@ -334,6 +350,27 @@ function ReferencePanel({ view, busy, send }: P) {
             </label>
           );
         })}
+      </div>
+    </Section>
+  );
+}
+
+/* ---------- Randomiser ---------- */
+function RandomiserPanel({ view, busy, send }: P) {
+  const { t } = useI18n();
+  const kept = CATEGORY_IDS.filter((c) => view.session.fields[c].state === "locked").length;
+  return (
+    <Section eyebrow={t("rnd.eyebrow")} title={t("rnd.title")}>
+      <p className="-mt-2 mb-2 text-sm text-steel">{t("rnd.sessionBody")}</p>
+      {kept > 0 && <p className="mb-3 text-xs text-cyan" data-testid="randomiser-kept">{t("rnd.kept", { n: kept })}</p>}
+      <div className="grid gap-2 sm:grid-cols-3" data-testid="randomiser-modes">
+        {RANDOMISER_MODES.map((mode) => (
+          <div key={mode} className="flex flex-col rounded-lg border border-graphite-raised p-3">
+            <span className="font-medium">{t(`rnd.${mode}`)}</span>
+            <span className="mt-1 flex-1 text-xs leading-relaxed text-steel">{t(`rnd.${mode}Body`)}</span>
+            <button className="btn btn-primary mt-3" data-testid={`randomise-${mode}`} disabled={busy} onClick={() => void send({ type: "RANDOMISE", mode, seed: newSeed() })}>{t("rnd.roll", { mode: t(`rnd.${mode}`) })}</button>
+          </div>
+        ))}
       </div>
     </Section>
   );

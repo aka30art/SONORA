@@ -2,7 +2,7 @@ import {
   CATEGORIES, CATEGORY_IDS, MAX_QUESTIONS, RuleViolation, applyEvent, diffBlueprints, diffPrompts, initialState, isCategoryId, snapshotFields,
   type CategoryId, type FieldValue, type PromptVersion, type SessionEvent, type SessionState,
 } from "@sonora/blueprint";
-import { CATALOGUE, buildQuestion, conflictingIds, conflictsWithin, familyScore, parseDirectInstruction, planNext, refreshOptions, sessionFamilies, type CatalogueOption } from "@sonora/question-engine";
+import { CATALOGUE, FAMILY_LABEL, randomiseBlueprint, rerollSeed, tagClashes, type RandomPlan, type RandomiserMode, buildQuestion, conflictingIds, conflictsWithin, familyScore, parseDirectInstruction, planNext, refreshOptions, sessionFamilies, type CatalogueOption } from "@sonora/question-engine";
 import { analyseReferences, forbiddenNames } from "@sonora/reference-analysis";
 import { blueprintView, buildDelivery, qualityControl, compileSunoPrompt, recommendSettings, type Delivery, type QcReport, type BlueprintSectionView } from "@sonora/prompt-compiler";
 import { diagnose } from "./refinement";
@@ -27,7 +27,7 @@ export interface StudioSession {
 }
 
 export type Command =
-  | { type: "NEW_BEAT"; projectId: string; input?: string; mode?: "auto" | "blank_canvas" | "reference_led" }
+  | { type: "NEW_BEAT"; projectId: string; input?: string; mode?: "auto" | "blank_canvas" | "reference_led"; randomiser?: boolean }
   | { type: "PRODUCER_MODE"; enabled: boolean; scope?: "session" | CategoryId[] }
   | { type: "MANUAL_MODE"; enabled: boolean }
   | { type: "REFERENCE_MODE"; input: string }
@@ -51,12 +51,60 @@ export type Command =
   | { type: "REJECT_RECOMMENDATION"; category: CategoryId }
   | { type: "UNLOCK"; category: CategoryId; reason?: string }
   | { type: "NEXT_QUESTION" }
-  | { type: "PROMOTE_VARIATION"; variation: PromptVersion };
+  | { type: "PROMOTE_VARIATION"; variation: PromptVersion }
+  // RANDOMISER: fill and lock every department that is not locked yet, then build the prompt.
+  | { type: "RANDOMISE"; mode: RandomiserMode; seed: number; versionNumber?: number };
 
 export const STUDIO_COMMANDS = [
   "NEW BEAT", "PRODUCER MODE", "MANUAL MODE", "REFERENCE MODE", "BEAT BLUEPRINT",
-  "SUNO PROMPT", "PROMPT REFINEMENT", "PROMPT VARIATIONS", "QUALITY CONTROL", "RESET",
+  "SUNO PROMPT", "PROMPT REFINEMENT", "PROMPT VARIATIONS", "QUALITY CONTROL", "RANDOMISER", "RESET",
 ] as const;
+
+/** QC warnings that make a Perfect roll incoherent (Perfect re-rolls until none remain). */
+const PERFECT_REJECTS = new Set(["conflict", "hat-rate", "feel", "harmony-mood", "two-bass-leads", "crowded", "lofi-vs-crisp", "genre-mismatch", "808-ambient", "electronic-in-organic"]);
+
+/** Apply a randomiser plan: recommendation + explicit acceptance per department (the same lock path as “Accept”). */
+function applyPlan(session: StudioSession, plan: RandomPlan, at: string): StudioSession {
+  const s = session.state;
+  const events: SessionEvent[] = [];
+  if (s.pendingMapping) events.push({ type: "DirectMappingRejected", at });
+  const filled = new Set(plan.picks.map((p) => p.category));
+  if (s.openQuestion && !filled.has(s.openQuestion.category)) events.push({ type: "QuestionSkipped", at, questionId: s.openQuestion.id });
+  const reason = (u: boolean) => plan.mode === "perfect" ? "Randomiser: in-family pick." : plan.mode === "chaos" ? "Randomiser: random pick." : u ? "Randomiser: deliberate contrast pick." : "Randomiser: in-family pick.";
+  for (const p of plan.picks) {
+    const opts = p.optionIds.map((id) => CATALOGUE[p.category].find((o) => o.id === id)!);
+    events.push({
+      type: "RecommendationProposed", at, category: p.category, reason: reason(p.unusual),
+      value: { selections: opts.map((o) => ({ optionId: o.id, label: o.label, clause: o.clause, short: o.short })) },
+      provenance: [{ kind: "randomiser", mode: plan.mode, seed: plan.seed, ...(p.unusual ? { unusual: true } : {}) }],
+    });
+    events.push({ type: "DecisionConfirmed", at, category: p.category, source: "recommendation" });
+  }
+  return emit(session, events);
+}
+
+/** Lower is better. Perfect: QC coherence warnings ×10, opposed tags (slow/fast, soft/aggressive, dark/bright…) ×3; both: +1 outside 850–950. */
+function trial(session: StudioSession, plan: RandomPlan, at: string, coherence: boolean): number {
+  const st = applyPlan(session, plan, at).state;
+  const warn = coherence ? qualityControl(st, null).issues.filter((i) => PERFECT_REJECTS.has(i.code)).length * 10 + tagClashes(plan.picks.flatMap((p) => p.optionIds)) * 3 : 0;
+  const n = compileSunoPrompt(st).verification.count;
+  return warn + (n >= 850 && n <= 950 ? 0 : 1);
+}
+
+function randomiserMessage(plan: RandomPlan, total: number): string {
+  const fam = plan.families.map((f) => FAMILY_LABEL[f]).join("/") || "no";
+  const pl = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const kept = plan.kept.length ? ` ${pl(plan.kept.length, "locked decision")} kept.` : "";
+  const open = plan.unfilled.length ? ` No suitable option for: ${plan.unfilled.map((c) => CATEGORIES[c].title).join(", ")}.` : "";
+  if (!plan.picks.length) return "Randomiser: every department is already locked, so nothing was rolled. Unlock departments to re-roll them.";
+  const odd0 = plan.picks.filter((p) => p.unusual).length === 0;
+  if (plan.mode === "perfect" || (plan.mode === "surprise" && odd0)) return `Randomiser · ${plan.mode === "perfect" ? "Perfect" : "Surprise"} (seed ${plan.seed}): ${pl(plan.picks.length, "department")} locked from options that suit the ${fam} family.${kept}${open} Prompt built.`;
+  if (plan.mode === "surprise") {
+    const odd = plan.picks.filter((p) => p.unusual).map((p) => CATEGORIES[p.category].title);
+    return `Randomiser · Surprise (seed ${plan.seed}): ${plan.picks.length - odd.length} of ${plan.picks.length} departments follow the ${fam} family; ${odd.length} deliberately borrow from ${FAMILY_LABEL[plan.contrast!]}: ${odd.join(", ")}.${kept}${open} Prompt built.`;
+  }
+  return `Randomiser · Chaos (seed ${plan.seed}): ${pl(plan.picks.length, "department")} picked at random, ignoring families and compatibility.${kept} Nothing was corrected; Quality Control lists the clashes. Prompt built.`;
+}
 
 export interface CommandResult {
   session: StudioSession;
@@ -153,6 +201,8 @@ export function dispatch(session: StudioSession, cmd: Command, env: Env = defaul
         if (p.values.length) next = emit(next, [{ type: "DirectMappingProposed", at, mapping: { text: concept, categories: p.values.map((v) => v.category), unmapped: p.unmapped }, values: p.values }]);
       }
       // Blank Canvas asks Q1 at once. Reference-Led shows the analysis first; the user keeps traits, then continues.
+      // A fresh randomised beat asks nothing: RANDOMISE follows at once.
+      if (cmd.randomiser) return { session: next, message: "Randomiser: fresh beat." };
       if (!refLed || !references.length) next = advance(next, env);
       return { session: next, message: refLed && references.length ? "Reference-Led: review the initial direction, keep the traits you want, then continue." : "Blank Canvas: nothing assumed." };
     }
@@ -244,6 +294,29 @@ export function dispatch(session: StudioSession, cmd: Command, env: Env = defaul
       const open = cmd.variation.variation?.openCategories ?? [];
       const events: SessionEvent[] = open.map((c) => ({ type: "LockedValueRestored" as const, at, category: c, value: cmd.variation.blueprintSnapshot[c]?.value!, provenance: [{ kind: "variation" as const, parentVersionId: cmd.variation.parentVersionId ?? cmd.variation.id }] })).filter((e) => !!e.value);
       return { session: emit(session, events), message: "Variation promoted: its varied fields are now your locked decisions." };
+    }
+    case "RANDOMISE": {
+      const seed = Math.abs(Math.trunc(cmd.seed)) >>> 0;
+      let plan = randomiseBlueprint(s, cmd.mode, seed);
+      // Deterministic re-rolls (rerollSeed(seed, 1), (seed, 2), …). Perfect: until QC raises no coherence warning and the
+      // prompt sits in the 850–950 band. Surprise: a few tries for the band only (its contrast picks are
+      // never swapped for coherent ones). Chaos: never re-rolled.
+      if (cmd.mode !== "chaos") {
+        const coherence = cmd.mode === "perfect";
+        const tries = coherence ? 40 : 8;
+        let best = { plan, score: trial(session, plan, at, coherence) };
+        for (let k = 1; k < tries && best.score > 0; k++) {
+          const p = randomiseBlueprint(s, cmd.mode, rerollSeed(seed, k));
+          const sc = trial(session, p, at, coherence);
+          if (sc < best.score) best = { plan: { ...p, seed }, score: sc };
+        }
+        plan = best.plan;
+      }
+      if (!plan.picks.length) return { session, message: randomiserMessage(plan, CATEGORY_IDS.length) };
+      let next = applyPlan({ ...session, meta: { ...session.meta, pendingRefinement: undefined } }, plan, at);
+      if (next.state.phase === "questioning" && !next.state.openQuestion) next = emit(next, [{ type: "PhaseChanged", at, phase: "review" }]);
+      const built = dispatch(next, { type: "SUNO_PROMPT", versionNumber: cmd.versionNumber ?? 1 }, env);
+      return { ...built, message: randomiserMessage(plan, CATEGORY_IDS.length) };
     }
     case "QUALITY_CONTROL": {
       const names = namesFor(s);

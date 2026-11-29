@@ -301,7 +301,7 @@ describe("compiler guarantees", () => {
 
 describe("commands", () => {
   it("defines all ten master-prompt commands", () => {
-    expect(STUDIO_COMMANDS).toEqual(["NEW BEAT", "PRODUCER MODE", "MANUAL MODE", "REFERENCE MODE", "BEAT BLUEPRINT", "SUNO PROMPT", "PROMPT REFINEMENT", "PROMPT VARIATIONS", "QUALITY CONTROL", "RESET"]);
+    expect(STUDIO_COMMANDS).toEqual(["NEW BEAT", "PRODUCER MODE", "MANUAL MODE", "REFERENCE MODE", "BEAT BLUEPRINT", "SUNO PROMPT", "PROMPT REFINEMENT", "PROMPT VARIATIONS", "QUALITY CONTROL", "RANDOMISER", "RESET"]);
   });
   it("BEAT BLUEPRINT splits confirmed from recommended; QUALITY CONTROL covers all domains", () => {
     const env = testEnv();

@@ -18,7 +18,7 @@ import { chromium } from "playwright-core";
 
 const BASE = (process.env.SONORA_URL ?? "http://localhost:3000").replace(/\/?$/, "/");
 const at = (p) => new URL(p, BASE).toString();
-const COMMANDS = ["NEW BEAT", "PRODUCER MODE", "MANUAL MODE", "REFERENCE MODE", "BEAT BLUEPRINT", "SUNO PROMPT", "PROMPT REFINEMENT", "PROMPT VARIATIONS", "QUALITY CONTROL", "RESET"];
+const COMMANDS = ["NEW BEAT", "PRODUCER MODE", "MANUAL MODE", "REFERENCE MODE", "BEAT BLUEPRINT", "SUNO PROMPT", "PROMPT REFINEMENT", "PROMPT VARIATIONS", "QUALITY CONTROL", "RANDOMISER", "RESET"];
 const out = new URL("./output/", import.meta.url).pathname;
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? "/usr/bin/google-chrome", args: ["--no-sandbox"] });
@@ -37,7 +37,7 @@ await page.waitForURL(/\/studio\/?\?id=/);
 await page.getByTestId("options").waitFor();
 const rail = await page.getByRole("navigation", { name: "Studio commands" }).textContent();
 const missing = COMMANDS.filter((c) => !rail.includes(c));
-missing.length ? fail(`commands missing: ${missing.join(", ")}`) : ok("all 10 commands present");
+missing.length ? fail(`commands missing: ${missing.join(", ")}`) : ok(`all ${COMMANDS.length} commands present`);
 
 // Hard refresh of the studio URL keeps the session (static file + saved state).
 const studioUrl = page.url();
@@ -256,8 +256,65 @@ await page.getByTestId("start-blank").click();
 await page.getByTestId("options").waitFor();
 await page.screenshot({ path: `${out}lang-en-q1.png`, fullPage: true });
 
+await randomiser();
 await deleteFromList();
 await browser.close();
+
+/** RANDOMISER: the picker on the start page, one fresh beat per mode, and the rail panel inside a session. */
+async function randomiser() {
+  await page.goto(BASE);
+  await page.getByTestId("lang-en").click();
+  await page.getByTestId("start-randomiser").waitFor();
+  await page.getByTestId("start-randomiser").scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${out}randomiser-picker-start.png` });
+  for (const mode of ["perfect", "surprise", "chaos"]) {
+    await page.goto(BASE);
+    await page.getByTestId(`start-random-${mode}`).click();
+    await page.waitForURL(/\/studio\/?\?id=/);
+    await page.getByTestId("delivery").waitFor();
+    const text = (await page.getByTestId("prompt-text").textContent()) ?? "";
+    const label = await page.getByTestId("char-count").textContent();
+    const n = Array.from(text.normalize("NFC").trim()).length;
+    const msg = (await page.getByTestId("message").textContent()) ?? "";
+    const name = `${mode[0].toUpperCase()}${mode.slice(1)}`;
+    label === `Characters: ${n} / 1,000` && n <= 1000 ? ok(`Randomiser ${name}: “${label}”, ${msg.slice(0, 60)}…`) : fail(`Randomiser ${name}: label “${label}” for ${n}`);
+    msg.startsWith(`Randomiser · ${name} (seed `) ? null : fail(`Randomiser ${name}: message “${msg}”`);
+    (await page.getByTestId("question-counter").textContent()) === "0 / 20" ? null : fail(`Randomiser ${name}: questions were asked`);
+    if (/weirdness|style influence|variety|\d+\s*%/i.test(text)) fail(`Randomiser ${name}: settings inside the prompt`);
+    await page.screenshot({ path: `${out}randomiser-${mode}-result.png`, fullPage: true });
+  }
+  // Inside a session: Main Genre locked by hand, then RANDOMISER keeps it.
+  await page.goto(BASE);
+  await page.getByTestId("start-blank").click();
+  await page.getByTestId("options").waitFor();
+  await page.getByTestId("option-mg-jazz").click();
+  await page.waitForFunction(() => !document.querySelector('[data-testid="confirm"]')?.disabled);
+  await page.getByTestId("confirm").click();
+  await page.waitForFunction(() => document.querySelector('[data-testid="question-number"]')?.textContent?.startsWith("Q2"));
+  await page.getByTestId("cmd-randomiser").click();
+  await page.getByTestId("randomiser-modes").waitFor();
+  (await page.getByTestId("randomiser-kept").textContent())?.includes("1") ? ok("Randomiser panel: 1 locked decision kept") : fail("randomiser panel kept count");
+  await page.screenshot({ path: `${out}randomiser-panel-session.png` });
+  await page.getByTestId("randomise-perfect").click();
+  await page.getByTestId("delivery").waitFor();
+  (await page.locator('[data-testid="bp-genre"]').innerText()).includes("Jazz") ? ok("Randomiser in a session kept the locked Main Genre (Jazz)") : fail("locked genre not kept");
+  const pairs = [["cs", "Dokonalý"], ["de", "Perfekt"]];
+  for (const [l, word] of pairs) {
+    await page.getByTestId(`lang-${l}`).click();
+    await page.waitForFunction((h) => document.documentElement.lang === h, l);
+    const label = await page.getByTestId("char-count").textContent();
+    /^Characters: \d+ \/ 1,000$/.test(label) && (await page.getByTestId("message").textContent()).includes(word) ? ok(`${l}: randomiser message translated, count label unchanged`) : fail(`${l}: randomiser result not translated`);
+  }
+  for (const [l, word] of pairs) {
+    await page.goto(BASE);
+    await page.getByTestId(`lang-${l}`).click();
+    await page.waitForFunction((h) => document.documentElement.lang === h, l);
+    await page.getByTestId("start-randomiser").scrollIntoViewIfNeeded();
+    (await page.getByTestId("start-random-perfect").textContent()).includes(word) ? ok(`${l}: randomiser picker translated`) : fail(`${l}: picker not translated`);
+    await page.screenshot({ path: `${out}randomiser-picker-${l}.png` });
+  }
+  await page.getByTestId("lang-en").click();
+}
 
 /** Static only: a browser that ran the accounts build. Every project shows with no sign-in and can be deleted. */
 async function legacyAccountsData() {
